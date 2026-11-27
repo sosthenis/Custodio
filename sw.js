@@ -1,0 +1,16 @@
+/* Custodio · sw.js — guarda o app neste aparelho para funcionar sem internet. Versão gerada no build. */
+const V = 'custodio-b6eb1fa989';
+const FILES = ["./", "assets/Ementa_CGC_2026-2.pdf", "assets/Lista_Exercicios_CGC_2026-2.pdf", "assets/Notas_de_Aula_CGC_v06-11-2026.pdf", "assets/slides0.jpg", "assets/slides1.jpg", "assets/slides2.jpg", "assets/slides3.jpg", "assets/slides4.jpg", "assets/slides5.jpg", "assets/slides6.jpg", "assets/slides7.jpg", "assets/slides8.jpg", "core.js", "data/lista.json", "data/notas.json", "data/resolucoes.json", "ex.js", "icons/icon-180.png", "icons/icon-192.png", "icons/icon-32.png", "icons/icon-512.png", "icons/icon.svg", "icons/maskable-512.png", "index.html", "io.js", "manifest.webmanifest", "pwa.js", "runtime.js", "solvers.js", "styles.css", "views.js"];
+self.addEventListener('install', (e) => { e.waitUntil(caches.open(V).then((c) => c.addAll(FILES))); });
+self.addEventListener('activate', (e) => {
+  e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k.startsWith('custodio-') && k !== V).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
+});
+self.addEventListener('message', (e) => { if (e.data && e.data.type === 'SKIP_WAITING') self.skipWaiting(); });
+self.addEventListener('fetch', (e) => {
+  const r = e.request; if (r.method !== 'GET') return;
+  const u = new URL(r.url); if (u.origin !== self.location.origin) return;
+  e.respondWith(caches.open(V).then((c) => c.match(r, { ignoreSearch: true }).then((hit) => hit || fetch(r).then((res) => {
+    if (res.ok && res.type === 'basic' && !r.headers.has('range')) c.put(r, res.clone());
+    return res;
+  }).catch(() => (r.mode === 'navigate' ? c.match('./') : Response.error())))));
+});

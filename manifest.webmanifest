@@ -1,0 +1,35 @@
+{
+ "name": "Custodio · Controle e Gestão de Custos",
+ "short_name": "Custodio",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#F6F9FD",
+ "theme_color": "#0A3D91",
+ "lang": "pt-BR",
+ "dir": "ltr",
+ "categories": [
+  "education",
+  "productivity"
+ ],
+ "description": "Exercícios resolvidos, soluções, teoria, ementa, artigo e LLMs da disciplina Controle e Gestão de Custos (PPAC-PROF/UFC, turma COGERH 2026.2).",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

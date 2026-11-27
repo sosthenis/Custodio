@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Custodio · Controle e Gestão de Custos</title>
+<meta name="description" content="Exercícios resolvidos, soluções, teoria, ementa, artigo e LLMs da disciplina Controle e Gestão de Custos (PPAC-PROF/UFC, turma COGERH 2026.2).">
+<meta name="theme-color" content="#0A3D91">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Custodio">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/icon-32.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="dash-root">
+<div class="cu-app" id="cu-app">
+  <header class="cu-band">
+    <svg class="cu-wave cu-w1" viewBox="0 0 2400 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 26 C 200 6, 400 6, 600 26 S 1000 46, 1200 26 S 1600 6, 1800 26 S 2200 46, 2400 26 V46 H0 Z"/></svg>
+    <svg class="cu-wave cu-w2" viewBox="0 0 2400 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 32 C 150 18, 450 18, 600 32 S 1050 46, 1200 32 S 1650 18, 1800 32 S 2250 46, 2400 32 V46 H0 Z"/></svg>
+    <div class="cu-band-in">
+      <div class="cu-brand-l">
+        <div class="cu-eyebrow">PPAC-PROF/UFC · Controle e Gestão de Custos (EHP714-A) · Turma COGERH 2026.2</div>
+        <h1 class="cu-h1" id="titulo">Custodio</h1>
+        <p class="cu-sub">Exercícios resolvidos, soluções, teoria, ementa, artigo e LLMs da disciplina num só lugar.</p>
+      </div>
+      <div class="cu-sign" id="assinatura">
+        <svg class="cu-logo" viewBox="0 0 48 48" width="46" height="46" role="img" aria-label="Logo do Custodio">
+          <rect x="1" y="1" width="46" height="46" rx="12" fill="#ffffff"/>
+          <path d="M35.5 15.2a14 14 0 1 0 0 17.6" fill="none" stroke="#0A3D91" stroke-width="4.6" stroke-linecap="round"/>
+          <rect x="18.6" y="25.6" width="3.8" height="6.6" rx="1.2" fill="#3B82D6"/>
+          <rect x="24" y="21.4" width="3.8" height="10.8" rx="1.2" fill="#1E63C6"/>
+          <rect x="29.4" y="17.2" width="3.8" height="15" rx="1.2" fill="#0A3D91"/>
+        </svg>
+        <div class="cu-sign-t"><b>Custodio</b><span>design do sistema: por @Sosthenis</span></div>
+      </div>
+    </div>
+    <nav class="cu-tabs" aria-label="Áreas do Custodio">
+      <button type="button" class="cu-tab on" data-tab="inicio" aria-selected="true">Início</button>
+      <button type="button" class="cu-tab" data-tab="exercicios" aria-selected="false">Exercícios</button>
+      <button type="button" class="cu-tab" data-tab="solucoes" aria-selected="false">Soluções</button>
+      <button type="button" class="cu-tab" data-tab="teoria" aria-selected="false">Teoria</button>
+      <button type="button" class="cu-tab" data-tab="disciplina" aria-selected="false">Disciplina</button>
+      <button type="button" class="cu-tab" data-tab="artigo" aria-selected="false">Artigo</button>
+      <button type="button" class="cu-tab" data-tab="llms" aria-selected="false">LLMs</button>
+      <button type="button" class="cu-tab" data-tab="importar" aria-selected="false">Importar e exportar</button>
+    </nav>
+  </header>
+
+  <div class="cu-banner" id="pwa-banner" hidden><span>Há uma versão nova do Custodio.</span><button type="button" class="cu-btn cu-sm" id="pwa-atualizar">Atualizar agora</button><button type="button" class="cu-btn cu-ghost cu-sm" id="pwa-depois">Depois</button></div>
+  <div class="cu-msg" data-draw="msg" aria-live="polite"></div>
+
+  <main class="cu-main">
+    <!-- ============ INÍCIO ============ -->
+    <section class="cu-sec" id="inicio">
+      <p class="cu-lede" id="resumo-inicio">Você já marcou <b data-draw="n-estudadas" data-source="estudo" data-field="estudadas" data-row="0" class="dash-skeleton">—</b> de <b data-draw="n-total" data-source="estudo" data-field="total" data-row="0" class="dash-skeleton">—</b> questões como estudadas, tem <b data-draw="n-solucoes" data-source="estudo" data-field="solucoes" data-row="0" class="dash-skeleton">—</b> soluções salvas além da lista e <b data-draw="n-importados" data-source="estudo" data-field="importados" data-row="0" class="dash-skeleton">—</b> documentos importados.</p>
+      <div class="cu-home">
+        <div class="cu-card cu-pad">
+          <h2 class="cu-sec-h">Como usar</h2>
+          <ol class="cu-how">
+            <li><b>Exercícios</b>: leia o enunciado original, tente resolver, confira no teste rápido e siga a resolução. O modo estudo mostra um passo por vez.</li>
+            <li><b>Soluções</b>: o ambiente próprio de soluções. Ficam ali as 21 da lista e tudo o que você resolver com as calculadoras ou com uma LLM.</li>
+            <li><b>Importar</b>: envie um PDF, DOCX ou texto. Exercícios são separados e têm o tema identificado, sem resolver nada; você resolve quando quiser (calculadora ou LLM) e salva em Soluções. Teoria vai para a biblioteca.</li>
+            <li><b>Teoria</b>: os 87 slides das Notas de Aula, com busca, e os documentos que você importar.</li>
+            <li><b>Artigo</b>: o roteiro da ementa passo a passo, com rascunho salvo e checklist.</li>
+            <li><b>LLMs</b>: monte o pedido com as convenções da disciplina e leve ao Claude, ao ChatGPT ou ao Gemini; a resposta volta para Soluções.</li>
+            <li><b>Seus dados</b>: ficam só neste aparelho, neste navegador. Faça uma cópia de segurança de vez em quando e troque soluções com a turma em Importar e exportar.</li>
+          </ol>
+        </div>
+        <div class="cu-card cu-pad">
+          <h2 class="cu-sec-h">Próxima aula</h2>
+          <div data-draw="proxima" class="cu-next dash-skeleton">—</div>
+          <h2 class="cu-sec-h" style="margin-top:16px">Acervo original</h2>
+          <ul class="cu-links">
+            <li><a href="assets/Lista_Exercicios_CGC_2026-2.pdf" target="_blank" rel="noopener">Lista de Exercícios (PDF, 17 p.)</a></li>
+            <li><a href="assets/Notas_de_Aula_CGC_v06-11-2026.pdf" target="_blank" rel="noopener">Notas de Aula v. 06/11/2026 (PDF, 87 slides)</a></li>
+            <li><a href="assets/Ementa_CGC_2026-2.pdf" target="_blank" rel="noopener">Ementa e plano de aula (PDF, 5 p.)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="cu-card cu-pad cu-mt" id="instalar">
+        <h2 class="cu-sec-h">Instalar o Custodio</h2>
+        <div class="cu-row"><button type="button" class="cu-btn" id="pwa-instalar" hidden>Instalar neste aparelho</button><span class="cu-foot" id="pwa-inst-status"></span></div>
+        <ul class="cu-ul">
+          <li><b>Android (Chrome):</b> menu ⋮ e depois <i>Instalar app</i> ou <i>Adicionar à tela inicial</i>.</li>
+          <li><b>iPhone e iPad (Safari):</b> botão Compartilhar e depois <i>Adicionar à Tela de Início</i>.</li>
+          <li><b>Computador (Chrome ou Edge):</b> ícone de instalar na barra de endereço, ou o botão acima quando aparecer.</li>
+        </ul>
+        <p class="cu-foot"><span id="pwa-off-status">Verificando o uso sem internet…</span> Seus dados (soluções, progresso, rascunho do artigo) ficam só neste aparelho: faça cópia de segurança em Importar e exportar.</p>
+      </div>
+      <div class="cu-card cu-pad cu-mt">
+        <h2 class="cu-sec-h">Para confirmar com os professores</h2>
+        <ul class="cu-conf" data-draw="confirmar" data-source="resolucoes"></ul>
+        <p class="cu-foot">Resolução comentada para estudo, não oficial. Convenções das Notas de Aula (06/11/2026); onde os slides não tratam do tema, Martins e Padoveze.</p>
+      </div>
+      <div data-draw="blocos-inicio" data-source="lista resolucoes" class="cu-mt"></div>
+    </section>
+
+    <!-- ============ EXERCÍCIOS ============ -->
+    <section class="cu-sec" id="exercicios" hidden>
+      <div class="cu-toolbar">
+        <label class="cu-switch"><input type="checkbox" id="modo-estudo"><span class="cu-k"></span>Modo estudo</label>
+        <span class="cu-foot">Esconde respostas e mostra a resolução um passo por vez.</span>
+      </div>
+      <div class="cu-ex">
+        <nav class="cu-rail" data-draw="ex-rail" data-source="lista" aria-label="Questões"></nav>
+        <div class="cu-ex-main" data-draw="ex-main" data-source="lista resolucoes"></div>
+      </div>
+    </section>
+
+    <!-- ============ SOLUÇÕES ============ -->
+    <section class="cu-sec" id="solucoes" hidden>
+      <div class="cu-toolbar">
+        <label class="cu-fld">Mostrar
+          <select class="dash-select" id="sol-filtro" aria-label="Filtrar soluções">
+            <option value="todas">Todas</option>
+            <option value="lista">Lista oficial resolvida</option>
+            <option value="salvas">Salvas (calculadoras, LLMs, importadas)</option>
+          </select>
+        </label>
+        <label class="cu-fld cu-grow">Buscar <input type="search" id="sol-busca" placeholder="tema, código, palavra…" autocomplete="off"></label>
+        <button type="button" class="cu-btn" id="sol-nova">Nova solução com calculadora</button>
+      </div>
+      <div class="cu-two">
+        <div class="cu-sol-list" data-draw="sol-list" data-source="resolucoes solucoes"></div>
+        <div class="cu-sol-view" data-draw="sol-view" data-source="resolucoes solucoes lista"></div>
+      </div>
+      <details class="cu-card cu-pad cu-mt" id="quadro-resumo">
+        <summary>Quadro-resumo das respostas da lista</summary>
+        <div class="cu-tblw cu-mt"><table class="cu-table" data-source="resolucoes" data-row-key="code"><thead><tr><th data-field="code">Questão</th><th data-field="resposta">Resposta</th></tr></thead><tbody data-draw="quadro"></tbody></table></div>
+      </details>
+    </section>
+
+    <!-- ============ TEORIA ============ -->
+    <section class="cu-sec" id="teoria" hidden>
+      <div class="cu-toolbar">
+        <label class="cu-fld">Seção
+          <select class="dash-select" id="teo-secao" aria-label="Seção das notas de aula">
+            <option value="">Todas as seções</option>
+            <option value="0">Abertura</option>
+            <option value="1">1. Introdução</option>
+            <option value="2">2. Métodos de custeamento</option>
+            <option value="3">3. Formação do preço de venda</option>
+            <option value="4">4. Análise custo/volume/lucro</option>
+            <option value="5">5. Decisões especiais</option>
+            <option value="6">6. Custo padrão</option>
+            <option value="7">7. Contabilidade divisional</option>
+            <option value="8">8. Gestão estratégica de custos</option>
+            <option value="9">9. Elaboração de artigos</option>
+            <option value="imp">Documentos importados</option>
+          </select>
+        </label>
+        <label class="cu-fld cu-grow">Buscar na teoria <input type="search" id="teo-busca" placeholder="ex.: margem de segurança, ABC, preço de transferência" autocomplete="off"></label>
+      </div>
+      <div class="cu-two cu-two-teo">
+        <div class="cu-teo-list" data-draw="teo-list" data-source="notas importados"></div>
+        <div class="cu-teo-view" data-draw="teo-view" data-source="notas importados"></div>
+      </div>
+      <p class="cu-foot cu-mt">Texto dos slides: camada de texto do PDF; os slides em que o conteúdo é imagem (diagramas, tabelas) foram transcritos lendo a imagem e estão marcados como tal. A imagem de cada slide aparece ao lado do texto.</p>
+    </section>
+
+    <!-- ============ DISCIPLINA (EMENTA) ============ -->
+    <section class="cu-sec" id="disciplina" hidden>
+      <div class="cu-card cu-pad">
+        <h2 class="cu-h2">Controle e Gestão de Custos (EHP714-A) · 48 h/a</h2>
+        <p class="cu-meta">UFC · FEAAC · Programa de Pós-Graduação em Administração e Controladoria Profissional (PPAC-PROF) · Turma COGERH (Gestão de Recursos Hídricos) 2026.2 · Período: 06/11/2026 a 28/02/2027 · Professores: Dr. Hugo Santana de Figueirêdo Junior e Dra. Jackeline Lucas Souza · <a href="assets/Ementa_CGC_2026-2.pdf" target="_blank" rel="noopener">ementa original (PDF)</a></p>
+        <h3 class="cu-h3">Ementa</h3>
+        <p>Introdução. Métodos de Custeamento. Formação do Preço de Venda. Análise Custo/Volume/Lucro. Decisões Especiais. Contabilidade Divisional. Custo Padrão. Gestão estratégica de Custos. Elaboração de Artigo Científico.</p>
+        <h3 class="cu-h3">Objetivo geral</h3>
+        <p>Compreender os fundamentos teóricos e práticos do controle e da gestão de custos, desenvolvendo uma visão crítica sobre os processos de formação, apuração, análise e controle dos custos, bem como a capacidade de aplicar esses conhecimentos na tomada de decisões organizacionais, integrando-os a outras áreas do conhecimento e estimulando a pesquisa em organizações públicas e privadas.</p>
+        <h3 class="cu-h3">Programa</h3>
+        <ol class="cu-ol">
+          <li>Apresentação do programa da disciplina. Da contabilidade de custos à gestão de custos. Conceito de gastos, despesas, custos, investimentos, perdas. Classificações e comportamento dos custos.</li>
+          <li>Métodos de Custeamento: direto/variável e absorção – direcionadores de rateio, Activity Based Costing (ABC) e Unidade de Esforço de Produção (UEP).</li>
+          <li>Formação de preço de venda: funções de custo e mercado.</li>
+          <li>Análise Custo/Volume/Lucro: margem de contribuição, mark-up, margem de segurança e pontos de equilíbrio.</li>
+          <li>Decisões especiais: modelos de margem de contribuição e de análise incremental, custos de oportunidade, perdidos e imputados.</li>
+          <li>Contabilidade Divisional: centros de responsabilidade (custo, lucro, investimento) e preços de transferência.</li>
+          <li>Custo Padrão: finalidade, construção e análise de variações.</li>
+          <li>Gestão Estratégica de Custos: cadeia de valor, posicionamento estratégico, direcionadores de custo estruturais e de execução, Just in Time, Activity Based Management (ABM) e teoria das restrições.</li>
+        </ol>
+        <p>Anexo: nota sobre elaboração de artigos científicos, com aplicação em Controle e Gestão de Custos.</p>
+        <h3 class="cu-h3">Metodologia</h3>
+        <p>Leitura crítica, reflexão e discussão dos temas indicados no acervo bibliográfico nacional e internacional, mediante: aulas expositivas dialogadas, complementadas com palestras de convidados externos; exercícios aplicados na sala de aula, ilustrados com exemplos da COGERH; apresentação e elaboração de um trabalho final no formato de artigo científico teórico-empírico ou aplicado.</p>
+        <h3 class="cu-h3">Avaliação</h3>
+        <ul class="cu-ul">
+          <li>20% participação individual (qualidade das perguntas, contribuições aos temas discutidos, envolvimento em sala de aula);</li>
+          <li>30% apresentação em duplas durante seminário sobre artigos de um ou mais temas da disciplina (base para artigo próprio);</li>
+          <li>50% artigo escrito e apresentado em duplas.</li>
+        </ul>
+        <p>A versão final do artigo pode ser entregue em até 15 dias após a última sessão de aula.</p>
+      </div>
+
+      <div class="cu-card cu-pad cu-mt">
+        <h3 class="cu-h3">Plano de aula 2026/2027 (sexta-feira)</h3>
+        <div class="cu-tblw"><table class="cu-table">
+          <thead><tr><th>Data</th><th>Conteúdo</th><th>Prof.</th></tr></thead>
+          <tbody>
+            <tr><td>06/11/2026</td><td>Apresentação do programa, professor, alunos e formação de grupos; Introdução; Métodos de custeamento</td><td>Hugo</td></tr>
+            <tr><td>13/11/2026</td><td>Formação de preço de venda; Análise custo/volume/lucro; Nota sobre elaboração de artigos</td><td>Jackeline</td></tr>
+            <tr class="cu-off"><td>20/11/2026</td><td>Feriado nacional</td><td></td></tr>
+            <tr class="cu-off"><td>27/11/2026</td><td>Sem aula</td><td></td></tr>
+            <tr class="cu-off"><td>04/12/2026</td><td>Sem aula</td><td></td></tr>
+            <tr><td>11/12/2026</td><td>Decisões especiais; Contabilidade divisional; Custo padrão</td><td>Hugo</td></tr>
+            <tr><td>18/12/2026</td><td>Gestão estratégica de custos; Convidados externos</td><td>Hugo</td></tr>
+            <tr class="cu-off"><td>25/12/2026</td><td>Feriado nacional</td><td></td></tr>
+            <tr><td>08/01/2027</td><td>Seminário sobre artigos temáticos I – proposta de artigos</td><td>Hugo/Jackeline</td></tr>
+            <tr><td>15/01/2027</td><td>Seminário sobre artigos temáticos II – proposta de artigos</td><td>Hugo/Jackeline</td></tr>
+            <tr><td>22/01/2027</td><td>Seminário sobre artigos temáticos III – resumos preliminares estendidos</td><td>Hugo/Jackeline</td></tr>
+            <tr><td>29/01/2027</td><td>Convidados externos; Seminário sobre artigos temáticos IV – resumos preliminares estendidos</td><td>Jackeline</td></tr>
+            <tr><td>05/02/2027</td><td>Seminário sobre artigos temáticos V – texto dos artigos</td><td>Jackeline</td></tr>
+            <tr><td>12/02/2027</td><td>Seminário sobre artigos temáticos VI – texto dos artigos</td><td>Jackeline</td></tr>
+            <tr><td>19/02/2027</td><td>Seminário de apresentação dos artigos</td><td>Hugo/Jackeline</td></tr>
+            <tr><td>26/02/2027</td><td>Seminário de apresentação dos artigos; Conclusão</td><td>Hugo/Jackeline</td></tr>
+          </tbody>
+        </table></div>
+        <p class="cu-foot">* Sujeito a alterações conforme o andamento do curso (nota da ementa).</p>
+      </div>
+
+      <div class="cu-card cu-pad cu-mt" id="bibliografia">
+        <h3 class="cu-h3">Bibliografia</h3>
+        <p class="cu-foot">Links marcados <span class="cu-tag ok">página</span> foram conferidos e levam à obra; <span class="cu-tag">busca</span> abre uma busca pelo título (Google Livros ou Google Acadêmico) e não garante acesso ao texto.</p>
+        <h4 class="cu-h4">Básica</h4>
+        <ul class="cu-refs">
+          <li>ATKINSON, A. A.; KAPLAN, R. S.; MATSUMARA, E. M.; YOUNG, S. M. (2015). <i>Contabilidade Gerencial</i>. 4ª ed. São Paulo: Atlas. <a class="cu-tag" href="https://www.google.com/search?tbm=bks&amp;q=Atkinson+Kaplan+Contabilidade+Gerencial+4+ed+Atlas" target="_blank" rel="noopener">busca</a></li>
+          <li>BLOCHER, E. J.; CHEN, K. H.; COKINS, G.; LIN, T. W. (2007). <i>Gestão Estratégica de Custos</i>. Tradução da 3ª ed. São Paulo: McGraw-Hill. <a class="cu-tag" href="https://www.google.com/search?tbm=bks&amp;q=Blocher+Gest%C3%A3o+Estrat%C3%A9gica+de+Custos+McGraw-Hill" target="_blank" rel="noopener">busca</a></li>
+          <li>BORNIA, A. C. (2010). <i>Análise gerencial de custos: aplicação em empresas modernas</i>. 3ª ed. São Paulo: Atlas. <a class="cu-tag" href="https://www.google.com/search?tbm=bks&amp;q=Bornia+An%C3%A1lise+gerencial+de+custos+aplica%C3%A7%C3%A3o+em+empresas+modernas" target="_blank" rel="noopener">busca</a></li>
+          <li>FERREIRA, J. A. S. (2007). <i>Contabilidade de custos</i>. São Paulo: Pearson Prentice Hall. <a class="cu-tag" href="https://www.google.com/search?tbm=bks&amp;q=Ferreira+Contabilidade+de+custos+Pearson+Prentice+Hall+2007" target="_blank" rel="noopener">busca</a></li>
+          <li>GARRISON, R. H.; NOREEN, E. W.; BREWER, P. C. (2021). <i>Managerial Accounting</i>. McGraw-Hill. <a class="cu-tag" href="https://www.google.com/search?tbm=bks&amp;q=Garrison+Noreen+Brewer+Managerial+Accounting" target="_blank" rel="noopener">busca</a></li>
+          <li>GOLDRATT, E. M.; COX, J. (2002). <i>A meta: um processo de melhoria contínua</i>. 2ª ed. São Paulo: Nobel. <a class="cu-tag" href="https://www.google.com/search?tbm=bks&amp;q=Goldratt+Cox+A+meta+processo+de+melhoria+cont%C3%ADnua+Nobel" target="_blank" rel="noopener">busca</a></li>
+          <li>MARTINS, E. (2025). <i>Contabilidade de custos</i>. 12ª ed. São Paulo: GEN Atlas. <a class="cu-tag ok" href="https://www.martinsfontespaulista.com.br/contabilidade-de-custos-1126727/p" target="_blank" rel="noopener">página (12ª ed., 2025)</a> <a class="cu-tag" href="https://www.google.com/search?tbm=bks&amp;q=isbn:9786559776542" target="_blank" rel="noopener">busca</a></li>
+          <li>NOREEN, E.; SMITH, D.; MACKEY, J. T. (1996). <i>A Teoria das Restrições e Suas Implicações na Contabilidade Gerencial</i>. São Paulo: Educator. <a class="cu-tag" href="https://www.google.com/search?tbm=bks&amp;q=Noreen+Smith+Mackey+Teoria+das+Restri%C3%A7%C3%B5es+Contabilidade+Gerencial" target="_blank" rel="noopener">busca</a></li>
+          <li>PADOVEZE, C. L. (2012). <i>Contabilidade Gerencial</i>. Curitiba: IESDE Brasil. <a class="cu-tag" href="https://www.google.com/search?tbm=bks&amp;q=Padoveze+Contabilidade+Gerencial+IESDE+2012" target="_blank" rel="noopener">busca</a></li>
+          <li>PORTER, M. (1998). <i>On Competition</i>. Boston, MA: Harvard Business School Publishing. <a class="cu-tag" href="https://www.google.com/search?tbm=bks&amp;q=Porter+On+Competition+1998" target="_blank" rel="noopener">busca</a></li>
+          <li>SHANK, J. K.; GOVINDARAJAN, V. (1997). <i>A revolução dos custos</i>. Rio de Janeiro: Campus. <a class="cu-tag" href="https://www.google.com/search?tbm=bks&amp;q=Shank+Govindarajan+A+revolu%C3%A7%C3%A3o+dos+custos" target="_blank" rel="noopener">busca</a></li>
+          <li>WARREN, C. S.; REEVE, J. M.; FESS, P. E. (2008). <i>Contabilidade Gerencial</i>. Tradução da 6ª ed. norte-americana. São Paulo: Pioneira Thompson Learning. <a class="cu-tag" href="https://www.google.com/search?tbm=bks&amp;q=Warren+Reeve+Fess+Contabilidade+Gerencial" target="_blank" rel="noopener">busca</a></li>
+          <li>Artigos diversos sobre Controle e Gestão de Custos, em eventos e periódicos, preferencialmente listados pela CAPES nos estratos MB e B. <a class="cu-tag ok" href="https://periodicos-adm.com/" target="_blank" rel="noopener">periodicos-adm.com (indicado na ementa)</a></li>
+        </ul>
+        <h4 class="cu-h4">Complementar</h4>
+        <ul class="cu-refs">
+          <li>BORJA, A. (2014). <i>Six things to do before writing your manuscript</i>. <a class="cu-tag ok" href="https://www.jsg.utexas.edu/flemings/files/Six-things-to-do-before-writing-your-manuscript.pdf" target="_blank" rel="noopener">página (PDF da ementa)</a> <a class="cu-tag ok" href="https://www.elsevier.com/connect/six-things-to-do-before-writing-your-manuscript" target="_blank" rel="noopener">Elsevier Connect</a></li>
+          <li>BORJA, A. (2021). <i>11 steps to structuring a science paper editors will take seriously</i>. <a class="cu-tag ok" href="https://www.elsevier.com/connect/11-steps-to-structuring-a-science-paper-editors-will-take-seriously" target="_blank" rel="noopener">página</a></li>
+          <li>COPELAND, T.; KOLLER, T.; MURRIN, J. (2000). <i>Valuation: Measuring and Managing the value of companies</i>. 3rd ed. New York: Wiley/McKinsey. <a class="cu-tag" href="https://www.google.com/search?tbm=bks&amp;q=Copeland+Koller+Murrin+Valuation+3rd+edition" target="_blank" rel="noopener">busca</a></li>
+          <li>KAPLAN, R. S.; ANDERSON, S. R. (2007). <i>Time-Driven Activity-Based Costing</i>. Boston: Harvard Business School Press. <a class="cu-tag ok" href="https://www.hbs.edu/faculty/Pages/item.aspx?num=23236" target="_blank" rel="noopener">página (HBS)</a> <a class="cu-tag ok" href="https://www.library.hbs.edu/working-knowledge/adding-time-to-activity-based-costing" target="_blank" rel="noopener">entrevista (HBS Working Knowledge)</a></li>
+          <li>KAPLAN, R.; NORTON, D. (2001). <i>Organização orientada para a estratégia</i>. Rio de Janeiro: Campus. <a class="cu-tag" href="https://www.google.com/search?tbm=bks&amp;q=Kaplan+Norton+Organiza%C3%A7%C3%A3o+orientada+para+a+estrat%C3%A9gia" target="_blank" rel="noopener">busca</a></li>
+          <li>LESZINSKI, R.; MARN, M. V. (1997). Setting Value, not Price. <i>The McKinsey Quarterly</i>, n. 1. <a class="cu-tag ok" href="https://www.mckinsey.com/business-functions/growth-marketing-and-sales/our-insights/setting-value-not-price" target="_blank" rel="noopener">página (McKinsey)</a></li>
+          <li>YIN, R. K. (2015). <i>Estudo de Caso: Planejamento e Métodos</i>. Porto Alegre: Bookman. <a class="cu-tag" href="https://www.google.com/search?tbm=bks&amp;q=Yin+Estudo+de+caso+planejamento+e+m%C3%A9todos+Bookman" target="_blank" rel="noopener">busca</a></li>
+        </ul>
+        <h4 class="cu-h4">Onde procurar artigos</h4>
+        <ul class="cu-refs">
+          <li><a href="https://scholar.google.com/scholar?q=gest%C3%A3o+de+custos+setor+p%C3%BAblico+saneamento" target="_blank" rel="noopener">Google Acadêmico</a> · <a href="https://www.periodicos.capes.gov.br/" target="_blank" rel="noopener">Portal de Periódicos CAPES</a> · <a href="https://www.spell.org.br/" target="_blank" rel="noopener">SPELL</a> · <a href="https://www.scielo.br/" target="_blank" rel="noopener">SciELO Brasil</a></li>
+          <li>Guia de autores citado no slide 86: <a href="http://www.emeraldgrouppublishing.com/products/journals/author_guidelines.htm?id=jadee" target="_blank" rel="noopener">Emerald (JADEE)</a>. Link do slide; pode estar desatualizado.</li>
+        </ul>
+        <p class="cu-foot">Nota da ementa: a bibliografia é sugestiva; autores e trabalhos recentes em anais, periódicos, teses e dissertações devem ser pesquisados.</p>
+      </div>
+    </section>
+
+    <!-- ============ ARTIGO ============ -->
+    <section class="cu-sec" id="artigo" hidden>
+      <div class="cu-card cu-pad">
+        <h2 class="cu-h2">Artigo da disciplina: roteiro teórico-empírico</h2>
+        <p>A ementa pede um artigo científico teórico-empírico ou aplicado, escrito e apresentado em duplas (50% da nota), com seminários de proposta (08 e 15/01), resumo estendido (22 e 29/01) e texto (05 e 12/02), apresentação em 19 e 26/02 e versão final até 15 dias após a última aula. O roteiro da ementa tem sete partes; cada uma tem aqui o que a ementa pede, dicas dos slides 82–87 (Borja, 2014) e espaço para o rascunho.</p>
+        <p class="cu-foot">O que está marcado <span class="cu-tag">sugestão</span> é do Custodio, não da ementa nem dos slides. O rascunho fica salvo só neste aparelho.</p>
+        <div class="cu-steps" role="tablist" aria-label="Partes do artigo">
+          <button type="button" class="cu-step on" data-art="antes">0. Antes de escrever</button>
+          <button type="button" class="cu-step" data-art="congruencia">1. Quadro de congruência</button>
+          <button type="button" class="cu-step" data-art="introducao">2. Introdução</button>
+          <button type="button" class="cu-step" data-art="referencial">3. Referencial teórico</button>
+          <button type="button" class="cu-step" data-art="metodologia">4. Metodologia</button>
+          <button type="button" class="cu-step" data-art="resultados">5. Resultados</button>
+          <button type="button" class="cu-step" data-art="conclusao">6. Conclusão</button>
+          <button type="button" class="cu-step" data-art="referencias">7. Referências</button>
+          <button type="button" class="cu-step" data-art="resumo">Resumo</button>
+        </div>
+      </div>
+
+      <div class="cu-art" data-art-p="antes">
+        <div class="cu-card cu-pad">
+          <h3 class="cu-h3">Antes de escrever (slide 83, Borja 2014)</h3>
+          <ul class="cu-check">
+            <li><label><input type="checkbox" data-chk="a1"> Originalidade: qual lacuna da literatura o trabalho preenche? É novo, atual, traz solução para problema difícil?</label></li>
+            <li><label><input type="checkbox" data-chk="a2"> Tipo de artigo: pesquisa completa, comunicação rápida, revisão de literatura ou conceitual.</label></li>
+            <li><label><input type="checkbox" data-chk="a3"> Periódico ou evento escolhido: tema, editores, exigência e classificação, prazo, tempo de avaliação, referências usadas.</label></li>
+            <li><label><input type="checkbox" data-chk="a4"> Guia aos autores lido: páginas, palavras, formatação.</label></li>
+            <li><label><input type="checkbox" data-chk="a5"> Estrutura exigida pelo periódico/evento conferida.</label></li>
+            <li><label><input type="checkbox" data-chk="a6"> Ética: acordo entre autores, envolvimento real de cada um, citações sem plágio, integridade dos dados, comitê de ética se houver pessoas.</label></li>
+          </ul>
+          <h3 class="cu-h3">Ordem de escrita recomendada (slide 84)</h3>
+          <ol class="cu-ol cu-check">
+            <li><label><input type="checkbox" data-chk="o0"> Esboço geral, com a estrutura e os tópicos de cada seção</label></li>
+            <li><label><input type="checkbox" data-chk="o1"> Tabelas e figuras</label></li>
+            <li><label><input type="checkbox" data-chk="o2"> Metodologia</label></li>
+            <li><label><input type="checkbox" data-chk="o3"> Resultados</label></li>
+            <li><label><input type="checkbox" data-chk="o4"> Discussão dos resultados</label></li>
+            <li><label><input type="checkbox" data-chk="o5"> Conclusão clara</label></li>
+            <li><label><input type="checkbox" data-chk="o6"> Introdução (do geral para o particular)</label></li>
+            <li><label><input type="checkbox" data-chk="o7"> Resumo</label></li>
+            <li><label><input type="checkbox" data-chk="o8"> Título conciso e atrativo</label></li>
+            <li><label><input type="checkbox" data-chk="o9"> Palavras-chave</label></li>
+            <li><label><input type="checkbox" data-chk="o10"> Agradecimentos</label></li>
+            <li><label><input type="checkbox" data-chk="o11"> Revisão das referências</label></li>
+            <li><label><input type="checkbox" data-chk="o12"> Carta de apresentação ao editor</label></li>
+          </ol>
+          <h3 class="cu-h3">Ideias de tema ligadas à COGERH <span class="cu-tag">sugestão</span></h3>
+          <ul class="cu-ul">
+            <li>Custo do metro cúbico aduzido por sistema hídrico: custeio por absorção × variável e o que cada um diz para a tarifa.</li>
+            <li>Energia em estações elevatórias: custo-padrão de kWh/m³ e análise das variações (preço da energia × consumo).</li>
+            <li>ABC ou TDABC aplicados às atividades de operação, vistos de quem opera as estruturas (sem tratar a manutenção como objeto próprio).</li>
+            <li>Gerências regionais como centros de responsabilidade e preços de transferência internos entre unidades.</li>
+            <li>Ponto de equilíbrio e margem de segurança da cobrança pelo uso da água em um sistema.</li>
+            <li>Gestão estratégica de custos na cadeia de valor da água bruta (cadeia de valor, direcionadores estruturais e de execução).</li>
+          </ul>
+          <p class="cu-foot">Use dados que você esteja autorizado a usar. Dados internos da COGERH podem exigir autorização da empresa.</p>
+        </div>
+      </div>
+
+      <div class="cu-art" data-art-p="congruencia" hidden>
+        <div class="cu-card cu-pad">
+          <h3 class="cu-h3">1. Quadro de congruência</h3>
+          <p>Primeiro item do roteiro da ementa. O quadro amarra problema, objetivos, teoria e método: cada objetivo específico precisa de base teórica e de procedimento de coleta e análise. <span class="cu-tag">sugestão</span> Preencha uma linha por objetivo específico.</p>
+          <div class="cu-form2">
+            <label>Título provisório<input type="text" data-art-f="cq_titulo" autocomplete="off"></label>
+            <label>Questão-problema<textarea rows="2" data-art-f="cq_problema"></textarea></label>
+            <label>Objetivo geral<textarea rows="2" data-art-f="cq_geral"></textarea></label>
+          </div>
+          <div class="cu-tblw cu-mt"><table class="cu-table cu-cq">
+            <thead><tr><th>Objetivo específico</th><th>Base teórica (autores, conceitos)</th><th>Método / técnica</th><th>Fonte e instrumento de coleta</th><th>Resultado esperado</th></tr></thead>
+            <tbody>
+              <tr><td><textarea rows="3" data-art-f="cq_1a"></textarea></td><td><textarea rows="3" data-art-f="cq_1b"></textarea></td><td><textarea rows="3" data-art-f="cq_1c"></textarea></td><td><textarea rows="3" data-art-f="cq_1d"></textarea></td><td><textarea rows="3" data-art-f="cq_1e"></textarea></td></tr>
+              <tr><td><textarea rows="3" data-art-f="cq_2a"></textarea></td><td><textarea rows="3" data-art-f="cq_2b"></textarea></td><td><textarea rows="3" data-art-f="cq_2c"></textarea></td><td><textarea rows="3" data-art-f="cq_2d"></textarea></td><td><textarea rows="3" data-art-f="cq_2e"></textarea></td></tr>
+              <tr><td><textarea rows="3" data-art-f="cq_3a"></textarea></td><td><textarea rows="3" data-art-f="cq_3b"></textarea></td><td><textarea rows="3" data-art-f="cq_3c"></textarea></td><td><textarea rows="3" data-art-f="cq_3d"></textarea></td><td><textarea rows="3" data-art-f="cq_3e"></textarea></td></tr>
+            </tbody>
+          </table></div>
+          <ul class="cu-check cu-mt">
+            <li><label><input type="checkbox" data-chk="c1"> Cada objetivo específico responde a uma parte da questão-problema.</label></li>
+            <li><label><input type="checkbox" data-chk="c2"> Cada objetivo tem autores que o sustentam e um procedimento que o atende.</label></li>
+            <li><label><input type="checkbox" data-chk="c3"> Nenhum procedimento ficou sem objetivo (método que não serve a nada).</label></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="cu-art" data-art-p="introducao" hidden>
+        <div class="cu-card cu-pad">
+          <h3 class="cu-h3">2. Introdução</h3>
+          <p><b>A ementa pede:</b> contextualização, justificativa, questão-problema, objetivos e síntese metodológica.</p>
+          <p><b>Slide 85:</b> contexto, motivação, lacuna na literatura (originalidade científica) e objetivos (geral e específicos). <b>Slide 84:</b> escreva ou revise a introdução depois dos resultados e da discussão, indo do geral para o particular.</p>
+          <ul class="cu-check">
+            <li><label><input type="checkbox" data-chk="i1"> Contextualização</label></li><li><label><input type="checkbox" data-chk="i2"> Justificativa (por que importa, para quem)</label></li><li><label><input type="checkbox" data-chk="i3"> Lacuna na literatura</label></li><li><label><input type="checkbox" data-chk="i4"> Questão-problema explícita</label></li><li><label><input type="checkbox" data-chk="i5"> Objetivo geral e específicos</label></li><li><label><input type="checkbox" data-chk="i6"> Síntese metodológica</label></li>
+          </ul>
+          <label class="cu-draft">Rascunho da introdução<textarea rows="12" data-art-f="introducao"></textarea></label>
+          <p class="cu-foot">Palavras: <span data-draw="wc" data-for="introducao">—</span></p>
+        </div>
+      </div>
+
+      <div class="cu-art" data-art-p="referencial" hidden>
+        <div class="cu-card cu-pad">
+          <h3 class="cu-h3">3. Referencial teórico ou revisão da literatura</h3>
+          <p><b>A ementa pede:</b> tópicos principais contemplando objetivos (geral e específicos), metodologia e resultados dos autores.</p>
+          <p><b>Slide 85:</b> não revisar conceitos básicos, só os relevantes para mostrar a originalidade do trabalho, sob aspectos teóricos e empíricos. <span class="cu-tag">sugestão</span> Organize os tópicos pelos objetivos do quadro de congruência e, para cada estudo anterior, registre objetivo, método e resultado: é isso que você vai confrontar na seção de resultados.</p>
+          <ul class="cu-check">
+            <li><label><input type="checkbox" data-chk="r1"> Tópicos ligados aos objetivos</label></li><li><label><input type="checkbox" data-chk="r2"> Estudos anteriores com objetivo, método e resultado</label></li><li><label><input type="checkbox" data-chk="r3"> Lacuna fica evidente ao fim da revisão</label></li>
+          </ul>
+          <label class="cu-draft">Rascunho do referencial<textarea rows="12" data-art-f="referencial"></textarea></label>
+          <p class="cu-foot">Palavras: <span data-draw="wc" data-for="referencial">—</span></p>
+        </div>
+      </div>
+
+      <div class="cu-art" data-art-p="metodologia" hidden>
+        <div class="cu-card cu-pad">
+          <h3 class="cu-h3">4. Metodologia</h3>
+          <p><b>A ementa pede:</b> metodologia completa, distribuída em tipologia, procedimentos, período e instrumentos de coleta, de acordo com os objetivos propostos.</p>
+          <p><b>Slide 85:</b> seleção do objeto e da amostra, etapas explicadas para que a pesquisa possa ser replicada, referência a aplicações anteriores e classificação quanto ao tipo. Para estudo de caso, a ementa indica Yin (2015).</p>
+          <ul class="cu-check">
+            <li><label><input type="checkbox" data-chk="m1"> Tipologia (abordagem, objetivo, procedimento)</label></li><li><label><input type="checkbox" data-chk="m2"> Objeto e amostra</label></li><li><label><input type="checkbox" data-chk="m3"> Período</label></li><li><label><input type="checkbox" data-chk="m4"> Instrumentos e fontes de coleta</label></li><li><label><input type="checkbox" data-chk="m5"> Técnica de análise ligada a cada objetivo</label></li><li><label><input type="checkbox" data-chk="m6"> Dá para outra pessoa replicar</label></li>
+          </ul>
+          <label class="cu-draft">Rascunho da metodologia<textarea rows="12" data-art-f="metodologia"></textarea></label>
+          <p class="cu-foot">Palavras: <span data-draw="wc" data-for="metodologia">—</span></p>
+        </div>
+      </div>
+
+      <div class="cu-art" data-art-p="resultados" hidden>
+        <div class="cu-card cu-pad">
+          <h3 class="cu-h3">5. Resultados</h3>
+          <p><b>A ementa pede:</b> confronto dos estudos anteriores e da base teórica com os achados.</p>
+          <p><b>Slide 85:</b> resultados = tabulação e explicação dos achados; discussão = comparação com trabalhos anteriores e limitações metodológicas. <b>Slide 84:</b> prepare tabelas e figuras antes de escrever.</p>
+          <ul class="cu-check">
+            <li><label><input type="checkbox" data-chk="s1"> Tabelas e figuras prontas e numeradas</label></li><li><label><input type="checkbox" data-chk="s2"> Cada achado responde a um objetivo</label></li><li><label><input type="checkbox" data-chk="s3"> Achados confrontados com os autores do referencial</label></li><li><label><input type="checkbox" data-chk="s4"> Limitações declaradas</label></li>
+          </ul>
+          <label class="cu-draft">Rascunho dos resultados<textarea rows="12" data-art-f="resultados"></textarea></label>
+          <p class="cu-foot">Palavras: <span data-draw="wc" data-for="resultados">—</span></p>
+        </div>
+      </div>
+
+      <div class="cu-art" data-art-p="conclusao" hidden>
+        <div class="cu-card cu-pad">
+          <h3 class="cu-h3">6. Conclusão</h3>
+          <p><b>A ementa pede:</b> avaliação do alcance dos objetivos, limitações, contribuições e propostas para pesquisas futuras.</p>
+          <p><b>Slide 85:</b> objetivos alcançados versus planejado, implicações práticas, recomendações e possíveis trabalhos adicionais.</p>
+          <ul class="cu-check">
+            <li><label><input type="checkbox" data-chk="k1"> Alcance de cada objetivo</label></li><li><label><input type="checkbox" data-chk="k2"> Limitações</label></li><li><label><input type="checkbox" data-chk="k3"> Contribuições (teóricas e práticas)</label></li><li><label><input type="checkbox" data-chk="k4"> Pesquisas futuras</label></li>
+          </ul>
+          <label class="cu-draft">Rascunho da conclusão<textarea rows="10" data-art-f="conclusao"></textarea></label>
+          <p class="cu-foot">Palavras: <span data-draw="wc" data-for="conclusao">—</span></p>
+        </div>
+      </div>
+
+      <div class="cu-art" data-art-p="referencias" hidden>
+        <div class="cu-card cu-pad">
+          <h3 class="cu-h3">7. Referências</h3>
+          <p><b>Slide 85:</b> até uns 30 trabalhos, alguns do próprio periódico ou evento onde se pretende publicar, na norma exigida, todas citadas no texto. A ementa pede autores e trabalhos recentes, de anais, periódicos, teses e dissertações, além da bibliografia sugerida.</p>
+          <ul class="cu-check">
+            <li><label><input type="checkbox" data-chk="f1"> Todas as referências citadas no texto, e todas as citações listadas</label></li><li><label><input type="checkbox" data-chk="f2"> Norma do periódico/evento (ou ABNT)</label></li><li><label><input type="checkbox" data-chk="f3"> Trabalhos recentes incluídos</label></li><li><label><input type="checkbox" data-chk="f4"> Pelo menos um trabalho do próprio periódico/evento</label></li>
+          </ul>
+          <label class="cu-draft">Lista de referências (uma por linha)<textarea rows="12" data-art-f="referencias"></textarea></label>
+          <p class="cu-foot">Referências: <span data-draw="wc" data-for="referencias" data-mode="linhas">—</span></p>
+        </div>
+      </div>
+
+      <div class="cu-art" data-art-p="resumo" hidden>
+        <div class="cu-card cu-pad">
+          <h3 class="cu-h3">Resumo (slides 86–87)</h3>
+          <p>Entre 100 e 250 palavras, com uma ou mais frases para cada parte. Palavras-chave: 3 a 5, normalmente fora do título.</p>
+          <div class="cu-form2">
+            <label>Introdução: contexto, motivação e objetivo geral<textarea rows="2" data-art-f="rs_intro"></textarea></label>
+            <label>Originalidade: a lacuna teórica ou empírica<textarea rows="2" data-art-f="rs_lacuna"></textarea></label>
+            <label>Metodologia: como a pesquisa foi feita<textarea rows="2" data-art-f="rs_metodo"></textarea></label>
+            <label>Resultados: principais achados ligados ao objetivo<textarea rows="2" data-art-f="rs_result"></textarea></label>
+            <label>Implicações científicas (e limitações)<textarea rows="2" data-art-f="rs_cient"></textarea></label>
+            <label>Implicações práticas e sociais<textarea rows="2" data-art-f="rs_prat"></textarea></label>
+            <label>Palavras-chave (separe por ;)<input type="text" data-art-f="rs_chaves" autocomplete="off"></label>
+          </div>
+          <p class="cu-foot">Total do resumo: <b data-draw="wc" data-for="resumo">—</b> palavras (alvo: 100 a 250).</p>
+        </div>
+      </div>
+
+      <div class="cu-card cu-pad cu-mt cu-row">
+        <button type="button" class="cu-btn" id="art-salvar">Salvar rascunho</button>
+        <button type="button" class="cu-btn cu-ghost" id="art-pdf">Exportar o artigo em PDF</button>
+        <button type="button" class="cu-btn cu-ghost" id="art-llm">Pedir revisão desta parte a uma LLM</button>
+        <span class="cu-foot" data-draw="art-status">—</span>
+      </div>
+    </section>
+
+    <!-- ============ LLMs ============ -->
+    <section class="cu-sec" id="llms" hidden>
+      <div class="cu-card cu-pad">
+        <h2 class="cu-h2">Conectar a sua LLM</h2>
+        <p>Escolha a sua preferida. O Custodio monta o pedido completo (enunciado, dados e convenções da disciplina), você leva à LLM e cola a resposta de volta; ela entra em Soluções.</p>
+        <p class="cu-foot">Sem chave de API: o Custodio não guarda chaves nem fala sozinho com as LLMs. Cada pessoa usa a própria conta, inclusive gratuita, e nada do que você escreve aqui sai do aparelho sem você copiar ou abrir a LLM.</p>
+        <div class="cu-llms">
+          <label class="cu-llm"><input type="radio" name="llm-pref" value="claude"><span class="cu-llm-n">Claude</span><span class="cu-foot">Anthropic · abre já com o pedido escrito</span></label>
+          <label class="cu-llm"><input type="radio" name="llm-pref" value="chatgpt"><span class="cu-llm-n">ChatGPT (GPT)</span><span class="cu-foot">OpenAI · abre já com o pedido escrito</span></label>
+          <label class="cu-llm"><input type="radio" name="llm-pref" value="gemini"><span class="cu-llm-n">Gemini</span><span class="cu-foot">Google · copie o pedido e cole ao abrir</span></label>
+        </div>
+      </div>
+      <div class="cu-card cu-pad cu-mt">
+        <h3 class="cu-h3">1. Montar o pedido</h3>
+        <div class="cu-form2">
+          <label>Tarefa
+            <select class="dash-select" id="llm-tarefa">
+              <option value="resolver">Resolver exercício de forma didática</option>
+              <option value="conferir">Conferir uma solução (a do Custodio ou a minha)</option>
+              <option value="explicar">Explicar um conceito dos slides</option>
+              <option value="quiz">Gerar questões de estudo com gabarito</option>
+              <option value="artigo">Revisar uma parte do artigo</option>
+              <option value="livre">Pedido livre</option>
+            </select>
+          </label>
+          <label>Sobre
+            <select class="dash-select" id="llm-contexto" data-draw="llm-contexto" data-source="lista importados notas"></select>
+          </label>
+          <label class="cu-span2">Complemento (opcional)<textarea rows="3" id="llm-extra" placeholder="ex.: quero a resolução em tabela; destaque onde o enunciado é ambíguo"></textarea></label>
+          <label class="cu-chk2"><input type="checkbox" id="llm-word"> Pedir a resposta também em arquivo Word, como no prompt dos professores (p. 17 da lista)</label>
+        </div>
+        <div class="cu-row cu-mt"><button type="button" class="cu-btn" id="llm-gerar">Gerar pedido</button></div>
+        <label class="cu-draft cu-mt">Pedido pronto<textarea rows="12" id="llm-prompt" placeholder="Clique em Gerar pedido."></textarea></label>
+        <div class="cu-row cu-mt"><button type="button" class="cu-btn cu-ghost" id="llm-copiar">Copiar</button><span data-draw="llm-abrir" class="cu-row">—</span></div>
+      </div>
+      <div class="cu-card cu-pad cu-mt">
+        <h3 class="cu-h3">2. Trazer a resposta para Soluções</h3>
+        <div class="cu-form2">
+          <label>Título<input type="text" id="llm-titulo" autocomplete="off" placeholder="ex.: V.2 resolvido pelo Claude"></label>
+          <label>LLM usada
+            <select class="dash-select" id="llm-qual"><option value="Claude">Claude</option><option value="ChatGPT">ChatGPT</option><option value="Gemini">Gemini</option><option value="Outra">Outra</option></select>
+          </label>
+          <label class="cu-span2">Resposta da LLM<textarea rows="10" id="llm-resposta" placeholder="Cole aqui a resposta."></textarea></label>
+        </div>
+        <div class="cu-row cu-mt"><button type="button" class="cu-btn" id="llm-salvar">Salvar em Soluções</button><span class="cu-foot">Conferir números em código ou nas calculadoras antes de confiar: LLM também erra conta.</span></div>
+      </div>
+    </section>
+
+    <!-- ============ IMPORTAR E EXPORTAR ============ -->
+    <section class="cu-sec" id="importar" hidden>
+      <div class="cu-card cu-pad">
+        <h2 class="cu-h2">Importar material</h2>
+        <p>PDF com texto, DOCX, PPTX ou TXT. O <b>.doc</b> antigo (Word 97–2003) é lido de forma aproximada: se sair estranho, salve como DOCX ou PDF. PDF escaneado (só imagem) não tem texto para ler: cole o texto abaixo.</p>
+        <div class="cu-form2">
+          <label>Arquivo<input type="file" id="imp-arquivo" accept=".pdf,.docx,.doc,.pptx,.txt,.md"></label>
+          <label>Título<input type="text" id="imp-titulo" autocomplete="off" placeholder="ex.: Lista 2 – custo padrão"></label>
+          <fieldset class="cu-span2 cu-radio"><legend>O material é</legend>
+            <label><input type="radio" name="imp-tipo" value="exercicio" checked> Exercícios: o Custodio separa os itens e identifica o tema; só resolve quando você clicar em Resolver, e você salva em Soluções</label>
+            <label><input type="radio" name="imp-tipo" value="teoria"> Teoria: entra na biblioteca da aba Teoria, com busca</label>
+          </fieldset>
+          <label class="cu-span2">Ou cole o texto<textarea rows="5" id="imp-texto" placeholder="Cole aqui o enunciado ou o texto de teoria."></textarea></label>
+          <label class="cu-chk2"><input type="checkbox" id="imp-guardar" checked> Guardar também o arquivo original neste aparelho (para abrir depois)</label>
+        </div>
+        <div class="cu-row cu-mt"><button type="button" class="cu-btn" id="imp-ler">Ler e processar</button><span data-draw="imp-status" class="cu-foot">—</span></div>
+      </div>
+      <div data-draw="imp-itens" class="cu-mt"></div>
+      <div class="cu-card cu-pad cu-mt">
+        <h3 class="cu-h3">Documentos importados</h3>
+        <div data-draw="imp-docs" data-source="importados"></div>
+      </div>
+      <div class="cu-card cu-pad cu-mt" id="seus-dados">
+        <h2 class="cu-h2">Seus dados e a turma</h2>
+        <p>Tudo o que você faz no Custodio fica guardado <b>só neste aparelho</b>, neste navegador. Ninguém da turma vê, e o celular e o computador não se sincronizam sozinhos. Se você limpar os dados do navegador, perde o que não tiver copiado.</p>
+        <div class="cu-form2">
+          <label>Seu nome (vai nas soluções que você enviar)<input type="text" id="pac-nome" autocomplete="name" placeholder="ex.: Maria (dupla 3)"></label>
+          <div class="cu-row" style="align-self:end"><button type="button" class="cu-btn" id="pac-exportar">Gerar pacote de soluções para a turma</button></div>
+          <label>Arquivo do Custodio (.json): cópia de segurança ou pacote de soluções<input type="file" id="dados-arquivo" accept=".json,application/json"></label>
+          <div class="cu-row" style="align-self:end"><button type="button" class="cu-btn cu-ghost" id="dados-importar">Importar arquivo do Custodio</button></div>
+        </div>
+        <p class="cu-foot" id="dados-status">Para levar tudo a outro aparelho: gere a "Cópia de segurança dos meus dados" (abaixo) num aparelho e use "Importar arquivo do Custodio" no outro. Importar nunca apaga nada: só acrescenta ou atualiza.</p>
+      </div>
+      <div class="cu-card cu-pad cu-mt">
+        <h2 class="cu-h2">Exportar em PDF</h2>
+        <div class="cu-exp">
+          <button type="button" class="cu-btn cu-ghost" data-exp="lista">Lista completa resolvida (21 questões)</button>
+          <button type="button" class="cu-btn cu-ghost" data-exp="resumo">Quadro-resumo das respostas</button>
+          <button type="button" class="cu-btn cu-ghost" data-exp="salvas">Todas as soluções salvas</button>
+          <button type="button" class="cu-btn cu-ghost" data-exp="teoria">Teoria: texto dos 87 slides</button>
+          <button type="button" class="cu-btn cu-ghost" data-exp="artigo">Rascunho do artigo</button>
+          <button type="button" class="cu-btn cu-ghost" data-exp="backup">Cópia de segurança dos meus dados (JSON)</button>
+        </div>
+        <p class="cu-foot">Para exportar uma questão ou uma solução só, use o botão dentro dela. Os PDFs originais da disciplina estão na aba Início. A cópia de segurança (JSON) leva soluções, documentos importados (texto), rascunho do artigo, progresso e preferências; os arquivos originais importados não vão nela.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="cu-footer">Custodio · design do sistema: por @Sosthenis · material da disciplina dos Profs. Hugo Santana de Figueirêdo Junior e Jackeline Lucas Souza (PPAC-PROF/UFC, 2026.2) · resoluções para estudo, não oficiais · versão aplicativo: seus dados ficam neste aparelho</footer>
+</div>
+</div>
+<noscript><p style="padding:20px;font-family:system-ui">O Custodio precisa de JavaScript ativado.</p></noscript>
+<script src="runtime.js"></script>
+<script src="io.js"></script>
+<script src="solvers.js"></script>
+<script src="core.js"></script>
+<script src="ex.js"></script>
+<script src="views.js"></script>
+<script src="pwa.js"></script>
+</body>
+</html>
