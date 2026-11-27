@@ -11,7 +11,13 @@
   window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); deferred = e; const b = $('pwa-instalar'); if (b) b.hidden = false; });
   window.addEventListener('appinstalled', () => { deferred = null; const b = $('pwa-instalar'); if (b) b.hidden = true; setInst('Custodio instalado. Abra pelo ícone.'); });
   const bi = $('pwa-instalar');
-  if (bi) bi.addEventListener('click', async () => { if (!deferred) return; deferred.prompt(); try { await deferred.userChoice; } catch (e) { /* cancelado */ } deferred = null; bi.hidden = true; });
+  async function instalar() {
+    if (!deferred) return 'indisponivel'; const ev = deferred; deferred = null; ev.prompt(); let r = 'dismissed';
+    try { r = (await ev.userChoice).outcome; } catch (e) { /* cancelado */ }
+    const b = $('pwa-instalar'); if (b) b.hidden = true; return r;
+  }
+  if (bi) bi.addEventListener('click', () => { instalar(); });
+  window.CUP = { podeInstalar: () => !!deferred, instalar, standalone };
   if (standalone()) setInst('Você está usando o Custodio instalado.');
 
   // ---------- sem internet e atualização

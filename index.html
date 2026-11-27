@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Custodio · Controle e Gestão de Custos</title>
 <meta name="description" content="Exercícios resolvidos, soluções, teoria, ementa, artigo e LLMs da disciplina Controle e Gestão de Custos (PPAC-PROF/UFC, turma COGERH 2026.2).">
-<meta name="theme-color" content="#0A3D91">
+<meta name="theme-color" content="#FFFFFF">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Custodio">
@@ -18,37 +18,41 @@
 <body>
 <div id="dash-root">
 <div class="cu-app" id="cu-app">
-  <header class="cu-band">
-    <svg class="cu-wave cu-w1" viewBox="0 0 2400 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 26 C 200 6, 400 6, 600 26 S 1000 46, 1200 26 S 1600 6, 1800 26 S 2200 46, 2400 26 V46 H0 Z"/></svg>
-    <svg class="cu-wave cu-w2" viewBox="0 0 2400 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 32 C 150 18, 450 18, 600 32 S 1050 46, 1200 32 S 1650 18, 1800 32 S 2250 46, 2400 32 V46 H0 Z"/></svg>
-    <div class="cu-band-in">
-      <div class="cu-brand-l">
-        <div class="cu-eyebrow">PPAC-PROF/UFC · Controle e Gestão de Custos (EHP714-A) · Turma COGERH 2026.2</div>
-        <h1 class="cu-h1" id="titulo">Custodio</h1>
-        <p class="cu-sub">Exercícios resolvidos, soluções, teoria, ementa, artigo e LLMs da disciplina num só lugar.</p>
-      </div>
-      <div class="cu-sign" id="assinatura">
-        <svg class="cu-logo" viewBox="0 0 48 48" width="46" height="46" role="img" aria-label="Logo do Custodio">
-          <rect x="1" y="1" width="46" height="46" rx="12" fill="#ffffff"/>
-          <path d="M35.5 15.2a14 14 0 1 0 0 17.6" fill="none" stroke="#0A3D91" stroke-width="4.6" stroke-linecap="round"/>
-          <rect x="18.6" y="25.6" width="3.8" height="6.6" rx="1.2" fill="#3B82D6"/>
-          <rect x="24" y="21.4" width="3.8" height="10.8" rx="1.2" fill="#1E63C6"/>
-          <rect x="29.4" y="17.2" width="3.8" height="15" rx="1.2" fill="#0A3D91"/>
-        </svg>
-        <div class="cu-sign-t"><b>Custodio</b><span>design do sistema: por @Sosthenis</span></div>
+  <header class="cx-bar">
+    <div class="cx-bar-in">
+      <button type="button" class="cx-brand cu-tab-home" aria-label="Custodio: ir para o Início">
+        <svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true"><rect x="1" y="1" width="46" height="46" rx="14" fill="#1F4FD6"/><path d="M35.5 15.2a14 14 0 1 0 0 17.6" fill="none" stroke="#FFFFFF" stroke-width="4.6" stroke-linecap="round"/><rect x="18.6" y="25.6" width="3.8" height="6.6" rx="1.2" fill="#BFD2FF"/><rect x="24" y="21.4" width="3.8" height="10.8" rx="1.2" fill="#E3ECFF"/><rect x="29.4" y="17.2" width="3.8" height="15" rx="1.2" fill="#FFFFFF"/></svg>
+        <span>Custodio</span>
+      </button>
+      <nav class="cx-nav" aria-label="Áreas do Custodio">
+        <button type="button" class="cu-tab on" data-tab="inicio" aria-selected="true">Início</button>
+        <button type="button" class="cu-tab" data-tab="exercicios" aria-selected="false">Exercícios</button>
+        <button type="button" class="cu-tab" data-tab="solucoes" aria-selected="false">Soluções</button>
+        <button type="button" class="cu-tab" data-tab="teoria" aria-selected="false">Teoria</button>
+        <button type="button" class="cu-tab" data-tab="disciplina" aria-selected="false">Disciplina</button>
+        <button type="button" class="cu-tab" data-tab="artigo" aria-selected="false">Artigo</button>
+        <button type="button" class="cu-tab" data-tab="llms" aria-selected="false">LLMs</button>
+        <button type="button" class="cu-tab" data-tab="importar" aria-selected="false">Importar</button>
+      </nav>
+      <div class="cx-me">
+        <span class="cx-sig">design do sistema<br>por <b>@Sosthenis</b></span>
+        <button type="button" class="cx-avatar" data-draw="avatar" aria-label="Sua conta e este aparelho"></button>
       </div>
     </div>
-    <nav class="cu-tabs" aria-label="Áreas do Custodio">
-      <button type="button" class="cu-tab on" data-tab="inicio" aria-selected="true">Início</button>
-      <button type="button" class="cu-tab" data-tab="exercicios" aria-selected="false">Exercícios</button>
-      <button type="button" class="cu-tab" data-tab="solucoes" aria-selected="false">Soluções</button>
-      <button type="button" class="cu-tab" data-tab="teoria" aria-selected="false">Teoria</button>
-      <button type="button" class="cu-tab" data-tab="disciplina" aria-selected="false">Disciplina</button>
-      <button type="button" class="cu-tab" data-tab="artigo" aria-selected="false">Artigo</button>
-      <button type="button" class="cu-tab" data-tab="llms" aria-selected="false">LLMs</button>
-      <button type="button" class="cu-tab" data-tab="importar" aria-selected="false">Importar e exportar</button>
-    </nav>
   </header>
+  <nav class="cx-dock" aria-label="Navegação principal">
+    <button type="button" class="cu-tab on" data-tab="inicio"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>Início</button>
+    <button type="button" class="cu-tab" data-tab="exercicios"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2"/></svg>Exercícios</button>
+    <button type="button" class="cu-tab" data-tab="solucoes"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>Soluções</button>
+    <button type="button" class="cu-tab" data-tab="teoria"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/></svg>Teoria</button>
+    <button type="button" class="cx-mais" aria-expanded="false" aria-controls="cx-mais-menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="5" cy="12" r="1.2"/><circle cx="12" cy="12" r="1.2"/><circle cx="19" cy="12" r="1.2"/></svg>Mais</button>
+  </nav>
+  <div class="cx-mais-menu" id="cx-mais-menu" hidden>
+    <button type="button" class="cu-tab" data-tab="disciplina">Disciplina</button>
+    <button type="button" class="cu-tab" data-tab="artigo">Artigo</button>
+    <button type="button" class="cu-tab" data-tab="llms">LLMs</button>
+    <button type="button" class="cu-tab" data-tab="importar">Importar e exportar</button>
+  </div>
 
   <div class="cu-banner" id="pwa-banner" hidden><span>Há uma versão nova do Custodio.</span><button type="button" class="cu-btn cu-sm" id="pwa-atualizar">Atualizar agora</button><button type="button" class="cu-btn cu-ghost cu-sm" id="pwa-depois">Depois</button></div>
   <div class="cu-msg" data-draw="msg" aria-live="polite"></div>
@@ -56,47 +60,58 @@
   <main class="cu-main">
     <!-- ============ INÍCIO ============ -->
     <section class="cu-sec" id="inicio">
-      <p class="cu-lede" id="resumo-inicio">Você já marcou <b data-draw="n-estudadas" data-source="estudo" data-field="estudadas" data-row="0" class="dash-skeleton">—</b> de <b data-draw="n-total" data-source="estudo" data-field="total" data-row="0" class="dash-skeleton">—</b> questões como estudadas, tem <b data-draw="n-solucoes" data-source="estudo" data-field="solucoes" data-row="0" class="dash-skeleton">—</b> soluções salvas além da lista e <b data-draw="n-importados" data-source="estudo" data-field="importados" data-row="0" class="dash-skeleton">—</b> documentos importados.</p>
-      <div class="cu-home">
-        <div class="cu-card cu-pad">
-          <h2 class="cu-sec-h">Como usar</h2>
-          <ol class="cu-how">
-            <li><b>Exercícios</b>: leia o enunciado original, tente resolver, confira no teste rápido e siga a resolução. O modo estudo mostra um passo por vez.</li>
-            <li><b>Soluções</b>: o ambiente próprio de soluções. Ficam ali as 21 da lista e tudo o que você resolver com as calculadoras ou com uma LLM.</li>
-            <li><b>Importar</b>: envie um PDF, DOCX ou texto. Exercícios são separados e têm o tema identificado, sem resolver nada; você resolve quando quiser (calculadora ou LLM) e salva em Soluções. Teoria vai para a biblioteca.</li>
-            <li><b>Teoria</b>: os 87 slides das Notas de Aula, com busca, e os documentos que você importar.</li>
-            <li><b>Artigo</b>: o roteiro da ementa passo a passo, com rascunho salvo e checklist.</li>
-            <li><b>LLMs</b>: monte o pedido com as convenções da disciplina e leve ao Claude, ao ChatGPT ou ao Gemini; a resposta volta para Soluções.</li>
-            <li><b>Seus dados</b>: ficam só neste aparelho, neste navegador. Faça uma cópia de segurança de vez em quando e troque soluções com a turma em Importar e exportar.</li>
-          </ol>
-        </div>
-        <div class="cu-card cu-pad">
-          <h2 class="cu-sec-h">Próxima aula</h2>
-          <div data-draw="proxima" class="cu-next dash-skeleton">—</div>
-          <h2 class="cu-sec-h" style="margin-top:16px">Acervo original</h2>
-          <ul class="cu-links">
-            <li><a href="assets/Lista_Exercicios_CGC_2026-2.pdf" target="_blank" rel="noopener">Lista de Exercícios (PDF, 17 p.)</a></li>
-            <li><a href="assets/Notas_de_Aula_CGC_v06-11-2026.pdf" target="_blank" rel="noopener">Notas de Aula v. 06/11/2026 (PDF, 87 slides)</a></li>
-            <li><a href="assets/Ementa_CGC_2026-2.pdf" target="_blank" rel="noopener">Ementa e plano de aula (PDF, 5 p.)</a></li>
+      <div class="cx-row">
+        <div class="cx-hero" data-draw="hero" data-source="progresso lista"><p>Carregando…</p></div>
+        <section class="cx-card cx-hoje" aria-labelledby="hoje-h">
+          <h2 id="hoje-h">Para hoje</h2>
+          <div data-draw="hoje" style="display:grid;gap:10px"></div>
+        </section>
+      </div>
+
+      <section class="cx-sec" aria-labelledby="blocos-h">
+        <div class="cx-sec-h"><h2 id="blocos-h">Blocos da lista</h2><button type="button" class="cx-link" data-abrir="exercicios">Ver as 21 questões</button></div>
+        <div class="cx-blocos" data-draw="blocos-c" data-source="lista progresso"></div>
+      </section>
+
+      <div class="cx-grid3">
+        <section class="cx-card">
+          <h2>Pergunte a uma LLM</h2>
+          <p>O pedido já vai com o enunciado e as convenções da disciplina.</p>
+          <div class="cx-pills">
+            <button type="button" class="cx-pill dark" data-llm-pick="claude">Claude</button>
+            <button type="button" class="cx-pill" data-llm-pick="chatgpt">ChatGPT</button>
+            <button type="button" class="cx-pill" data-llm-pick="gemini">Gemini</button>
+          </div>
+        </section>
+        <section class="cx-card">
+          <h2>Material da disciplina</h2>
+          <ul class="cx-files">
+            <li><a href="assets/Lista_Exercicios_CGC_2026-2.pdf" target="_blank" rel="noopener"><span class="cx-ico" aria-hidden="true">PDF</span>Lista de Exercícios (17 p.)</a></li>
+            <li><a href="assets/Notas_de_Aula_CGC_v06-11-2026.pdf" target="_blank" rel="noopener"><span class="cx-ico" aria-hidden="true">PDF</span>Notas de Aula (87 slides)</a></li>
+            <li><a href="assets/Ementa_CGC_2026-2.pdf" target="_blank" rel="noopener"><span class="cx-ico" aria-hidden="true">PDF</span>Ementa e plano de aula</a></li>
           </ul>
-        </div>
+        </section>
+        <section class="cx-card cx-warm" id="instalar">
+          <h2>Leve no celular e no computador</h2>
+          <p>Instale o Custodio, baixe tudo para usar sem internet e, no computador, escolha uma pasta para os arquivos.</p>
+          <p style="font-size:13px"><span id="pwa-off-status">Verificando o uso sem internet…</span> <span id="pwa-inst-status"></span></p>
+          <div class="cx-pills">
+            <button type="button" class="cx-btn" id="cx-config">Configurar este aparelho</button>
+            <button type="button" class="cx-btn ghost" id="pwa-instalar" hidden>Instalar</button>
+          </div>
+        </section>
       </div>
-      <div class="cu-card cu-pad cu-mt" id="instalar">
-        <h2 class="cu-sec-h">Instalar o Custodio</h2>
-        <div class="cu-row"><button type="button" class="cu-btn" id="pwa-instalar" hidden>Instalar neste aparelho</button><span class="cu-foot" id="pwa-inst-status"></span></div>
-        <ul class="cu-ul">
-          <li><b>Android (Chrome):</b> menu ⋮ e depois <i>Instalar app</i> ou <i>Adicionar à tela inicial</i>.</li>
-          <li><b>iPhone e iPad (Safari):</b> botão Compartilhar e depois <i>Adicionar à Tela de Início</i>.</li>
-          <li><b>Computador (Chrome ou Edge):</b> ícone de instalar na barra de endereço, ou o botão acima quando aparecer.</li>
-        </ul>
-        <p class="cu-foot"><span id="pwa-off-status">Verificando o uso sem internet…</span> Seus dados (soluções, progresso, rascunho do artigo) ficam só neste aparelho: faça cópia de segurança em Importar e exportar.</p>
-      </div>
-      <div class="cu-card cu-pad cu-mt">
-        <h2 class="cu-sec-h">Para confirmar com os professores</h2>
+
+      <section class="cx-card cx-wide" id="turma" aria-labelledby="turma-h">
+        <h2 id="turma-h">Turma e sincronização</h2>
+        <div data-draw="turma"><p class="cu-foot">Carregando…</p></div>
+      </section>
+
+      <details class="cx-card cx-wide cx-confirm">
+        <summary>Pontos a confirmar com os professores</summary>
         <ul class="cu-conf" data-draw="confirmar" data-source="resolucoes"></ul>
-        <p class="cu-foot">Resolução comentada para estudo, não oficial. Convenções das Notas de Aula (06/11/2026); onde os slides não tratam do tema, Martins e Padoveze.</p>
-      </div>
-      <div data-draw="blocos-inicio" data-source="lista resolucoes" class="cu-mt"></div>
+      </details>
+      <p class="cx-note">Resolução comentada para estudo, não oficial. Convenções das Notas de Aula (06/11/2026); onde os slides não tratam do tema, Martins e Padoveze.</p>
     </section>
 
     <!-- ============ EXERCÍCIOS ============ -->
@@ -516,13 +531,14 @@
       </div>
       <div class="cu-card cu-pad cu-mt" id="seus-dados">
         <h2 class="cu-h2">Seus dados e a turma</h2>
-        <p>Tudo o que você faz no Custodio fica guardado <b>só neste aparelho</b>, neste navegador. Ninguém da turma vê, e o celular e o computador não se sincronizam sozinhos. Se você limpar os dados do navegador, perde o que não tiver copiado.</p>
+        <p>Tudo o que você faz no Custodio fica guardado primeiro <b>neste aparelho</b>. Se você entrar com Google e for aprovado (Início → Turma e sincronização), suas soluções vão para a turma e seu progresso, artigo e documentos sincronizam entre os seus aparelhos. Sem entrar, nada sai daqui; nesse caso, se você limpar os dados do navegador, perde o que não tiver copiado. Os arquivos originais importados (PDF, DOCX) ficam só no aparelho em que foram importados.</p>
         <div class="cu-form2">
           <label>Seu nome (vai nas soluções que você enviar)<input type="text" id="pac-nome" autocomplete="name" placeholder="ex.: Maria (dupla 3)"></label>
           <div class="cu-row" style="align-self:end"><button type="button" class="cu-btn" id="pac-exportar">Gerar pacote de soluções para a turma</button></div>
           <label>Arquivo do Custodio (.json): cópia de segurança ou pacote de soluções<input type="file" id="dados-arquivo" accept=".json,application/json"></label>
           <div class="cu-row" style="align-self:end"><button type="button" class="cu-btn cu-ghost" id="dados-importar">Importar arquivo do Custodio</button></div>
         </div>
+        <div data-draw="pasta" style="margin-top:12px"></div>
         <p class="cu-foot" id="dados-status">Para levar tudo a outro aparelho: gere a "Cópia de segurança dos meus dados" (abaixo) num aparelho e use "Importar arquivo do Custodio" no outro. Importar nunca apaga nada: só acrescenta ou atualiza.</p>
       </div>
       <div class="cu-card cu-pad cu-mt">
@@ -535,11 +551,71 @@
           <button type="button" class="cu-btn cu-ghost" data-exp="artigo">Rascunho do artigo</button>
           <button type="button" class="cu-btn cu-ghost" data-exp="backup">Cópia de segurança dos meus dados (JSON)</button>
         </div>
-        <p class="cu-foot">Para exportar uma questão ou uma solução só, use o botão dentro dela. Os PDFs originais da disciplina estão na aba Início. A cópia de segurança (JSON) leva soluções, documentos importados (texto), rascunho do artigo, progresso e preferências; os arquivos originais importados não vão nela.</p>
+        <p class="cu-foot">Para exportar uma questão ou uma solução só, use o botão dentro dela. Os PDFs originais da disciplina estão no Início. A cópia de segurança (JSON) leva soluções, documentos importados (texto), rascunho do artigo, progresso e preferências; os arquivos originais importados não vão nela.</p>
       </div>
     </section>
   </main>
-  <footer class="cu-footer">Custodio · design do sistema: por @Sosthenis · material da disciplina dos Profs. Hugo Santana de Figueirêdo Junior e Jackeline Lucas Souza (PPAC-PROF/UFC, 2026.2) · resoluções para estudo, não oficiais · versão aplicativo: seus dados ficam neste aparelho</footer>
+  <div class="cx-wiz-back" id="cx-wiz" hidden>
+    <div class="cx-wiz" role="dialog" aria-modal="true" aria-labelledby="cx-wiz-h">
+      <div class="cx-wiz-top"><span class="cx-wiz-step" id="cx-wiz-passo">Passo 1 de 4</span><span class="cx-dots" id="cx-wiz-dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
+
+      <div data-wstep="conta">
+        <h2 id="cx-wiz-h">Bem-vindo ao Custodio</h2>
+        <p>Entre na sua conta. Com ela, suas soluções vão para a turma e seus dados acompanham você no celular e no computador. O acesso é aprovado pelo administrador da turma.</p>
+        <div id="cx-conta-form" class="cx-form" style="margin-top:14px">
+          <div class="cx-seg" role="group" aria-label="Entrar ou criar conta"><button type="button" class="on" data-modo="entrar">Entrar</button><button type="button" data-modo="criar">Criar conta</button></div>
+          <label id="cx-nome-l" hidden>Seu nome<input type="text" id="cx-nome" autocomplete="name"></label>
+          <label>E-mail<input type="email" id="cx-email" autocomplete="email" inputmode="email"></label>
+          <label>Senha<input type="password" id="cx-senha" autocomplete="current-password"></label>
+          <button type="button" class="cx-btn blue" id="cx-conta-ok">Entrar</button>
+          <button type="button" class="cx-link" id="cx-esqueci" style="justify-self:start">Esqueci minha senha</button>
+          <div class="cx-or">ou</div>
+          <button type="button" class="cx-btn ghost" id="cx-google">Entrar com Google</button>
+        </div>
+        <div class="cx-st" id="cx-conta-st" role="status" style="margin-top:12px"></div>
+        <div id="cx-conta-verif" class="cx-pills" hidden><button type="button" class="cx-btn blue" id="cx-ja">Já confirmei o e-mail</button><button type="button" class="cx-btn ghost" id="cx-reenviar">Reenviar e-mail</button></div>
+      </div>
+
+      <div data-wstep="instalar" hidden>
+        <h2>Instale o Custodio</h2>
+        <p>Instalado, ele abre pelo ícone, em janela própria, como um aplicativo.</p>
+        <button type="button" class="cx-btn blue" id="cx-inst-btn" hidden>Instalar neste aparelho</button>
+        <div class="cx-plat" data-plat="instalado" hidden><b>Pronto:</b> você já está usando o Custodio instalado.</div>
+        <div class="cx-plat" data-plat="ios" hidden><b>No iPhone ou iPad</b> (Safari):<ol><li>Toque no botão Compartilhar (o quadrado com a seta para cima).</li><li>Escolha <b>Adicionar à Tela de Início</b>.</li><li>Toque em <b>Adicionar</b>. O ícone do Custodio aparece na tela inicial.</li></ol></div>
+        <div class="cx-plat" data-plat="android" hidden><b>No Android</b> (Chrome):<ol><li>Toque no menu ⋮ no canto de cima.</li><li>Escolha <b>Instalar app</b> ou <b>Adicionar à tela inicial</b>.</li></ol></div>
+        <div class="cx-plat" data-plat="desktop" hidden><b>No computador</b> (Chrome ou Edge): clique no ícone de instalar, na ponta direita da barra de endereço, ou no menu do navegador em <b>Instalar Custodio</b>. No Edge, marque também <b>Criar atalho na área de trabalho</b>, se aparecer.</div>
+        <div class="cx-plat" data-plat="firefox" hidden><b>No Firefox</b> não dá para instalar como aplicativo. Abra este mesmo endereço no Chrome ou no Edge para instalar. Aqui o Custodio funciona normalmente pelo navegador.</div>
+        <div class="cx-st" id="cx-inst-st" role="status"></div>
+      </div>
+
+      <div data-wstep="baixar" hidden>
+        <h2>Baixe tudo para usar sem internet</h2>
+        <p>A lista resolvida, os 87 slides, os PDFs da disciplina e o próprio aplicativo ficam guardados neste aparelho.</p>
+        <button type="button" class="cx-btn blue" id="cx-baixar-btn">Baixar tudo</button>
+        <div class="cx-prog" aria-hidden="true"><i id="cx-prog"></i></div>
+        <div class="cx-st" id="cx-baixar-st" role="status"></div>
+      </div>
+
+      <div data-wstep="pasta" hidden>
+        <h2>Escolha uma pasta no computador</h2>
+        <p>O Custodio cria nela as pastas <b>Material da disciplina</b>, <b>Exportações</b> e <b>Cópias de segurança</b>. Os PDFs que você exportar e uma cópia diária dos seus dados vão para lá. Sugestão: crie a pasta <b>Custodio</b> dentro de Documentos.</p>
+        <button type="button" class="cx-btn blue" id="cx-pasta-btn">Escolher a pasta</button>
+        <div class="cx-st" id="cx-pasta-st" role="status"></div>
+      </div>
+
+      <div data-wstep="pronto" hidden>
+        <h2>Tudo pronto</h2>
+        <ul class="cx-done" id="cx-resumo"></ul>
+        <p style="font-size:14px">Você pode refazer qualquer passo em Início → <b>Configurar este aparelho</b>.</p>
+      </div>
+
+      <div class="cx-wiz-nav">
+        <button type="button" class="cx-link" id="cx-wiz-depois">Agora não</button>
+        <span class="cx-pills" style="margin:0"><button type="button" class="cx-btn ghost" id="cx-wiz-voltar">Voltar</button><button type="button" class="cx-btn blue" id="cx-wiz-seguir">Continuar</button></span>
+      </div>
+    </div>
+  </div>
+  <footer class="cu-footer">Custodio · design do sistema: por @Sosthenis · material da disciplina dos Profs. Hugo Santana de Figueirêdo Junior e Jackeline Lucas Souza (PPAC-PROF/UFC, 2026.2) · resoluções para estudo, não oficiais · versão aplicativo</footer>
 </div>
 </div>
 <noscript><p style="padding:20px;font-family:system-ui">O Custodio precisa de JavaScript ativado.</p></noscript>
@@ -549,6 +625,12 @@
 <script src="core.js"></script>
 <script src="ex.js"></script>
 <script src="views.js"></script>
+<script src="vendor/fb.js"></script>
+<script src="cloud-config.js"></script>
+<script src="cloud.js"></script>
+<script src="folder.js"></script>
+<script src="home-c.js"></script>
 <script src="pwa.js"></script>
+<script src="wizard.js"></script>
 </body>
 </html>

@@ -60,7 +60,7 @@
   const nova = document.getElementById('sol-nova'); if (nova) nova.addEventListener('click', () => { CU.state.sol = { kind: 'nova', n: Date.now() }; dash.draw('sol-view'); dash.draw('sol-list'); });
   CU.solItems = () => {
     const R = CU.parse('resolucoes').rows.map((r) => ({ kind: 'lista', id: r.code, titulo: r.code + ' · ' + r.titulo, sub: r.curta, busca: CU.fold(r.code + ' ' + r.titulo + ' ' + r.resposta) }));
-    const S = rowsOf('solucoes').slice().sort((a, b) => String(b.criadoEm).localeCompare(String(a.criadoEm))).map((r) => ({ kind: 'salva', id: r.id, titulo: r.titulo || '(sem título)', sub: [r.metodo === 'llm' ? 'LLM: ' + (r.llm || '') : 'Calculadora', r.tema || '', r.enviadoPor ? 'de ' + r.enviadoPor : '', CU.when(r.criadoEm)].filter(Boolean).join(' · '), busca: CU.fold([r.titulo, r.tema, r.resposta, r.enunciado].join(' ')) }));
+    const S = rowsOf('solucoes').slice().sort((a, b) => String(b.criadoEm).localeCompare(String(a.criadoEm))).map((r) => ({ kind: 'salva', id: r.id, mine: !r.autorUid || !window.CUC || r.autorUid === CUC.uid(), titulo: r.titulo || '(sem título)', sub: [r.metodo === 'llm' ? 'LLM: ' + (r.llm || '') : 'Calculadora', r.tema || '', r.enviadoPor ? 'de ' + r.enviadoPor : (r.autorNome && window.CUC && r.autorUid !== CUC.uid() ? 'de ' + r.autorNome : ''), CU.when(r.criadoEm)].filter(Boolean).join(' · '), busca: CU.fold([r.titulo, r.tema, r.resposta, r.enunciado, r.autorNome, r.enviadoPor].join(' ')) }));
     return { R, S };
   };
   dash.draw('sol-list', (el) => {
@@ -68,21 +68,21 @@
     const f = val('sol-filtro') || 'todas', q = CU.fold(val('sol-busca')).split(/\s+/).filter(Boolean); const { R, S } = CU.solItems();
     const ok = (it) => q.every((t) => it.busca.includes(t)); const cur = CU.state.sol || { kind: 'lista', id: 'I.1' };
     const li = (it) => `<button type="button" class="cu-li ${cur.kind === it.kind && cur.id === it.id ? 'on' : ''}" data-k="${it.kind}" data-id="${esc(it.id)}"><span class="t">${esc(it.titulo)}</span><span class="s">${esc(it.sub || '')}</span></button>`;
-    let h = ''; if (f !== 'lista') { const s = S.filter(ok); h += `<div class="cu-grp">Salvas (${s.length})</div>` + (s.map(li).join('') || '<p class="cu-foot">Nenhuma ainda. Use "Nova solução com calculadora", importe exercícios ou traga uma resposta de LLM.</p>'); }
+    let h = ''; if (f !== 'lista') { const s = S.filter(ok); const mi = s.filter((x) => x.mine), ot = s.filter((x) => !x.mine); h += `<div class="cu-grp">Minhas salvas (${mi.length})</div>` + (mi.map(li).join('') || '<p class="cu-foot">Nenhuma ainda. Use "Nova solução com calculadora", importe exercícios ou traga uma resposta de LLM.</p>'); if (ot.length || (window.CUC && CUC.isMember())) h += `<div class="cu-grp">Da turma (${ot.length})</div>` + (ot.map(li).join('') || '<p class="cu-foot">Nenhuma solução de colegas ainda.</p>'); }
     if (f !== 'salvas') { const s = R.filter(ok); h += `<div class="cu-grp">Lista oficial resolvida (${s.length})</div>` + s.map(li).join(''); }
     el.innerHTML = h; el.querySelectorAll('.cu-li').forEach((b) => (b.onclick = () => { CU.state.sol = { kind: b.dataset.k, id: b.dataset.id }; dash.draw('sol-view'); dash.draw('sol-list'); }));
   });
   function viewSalva(el, r) {
     const bl = parseJ(r.blocos, null);
-    el.innerHTML = `<div class="cu-card cu-pad" id="solucao"><div class="cu-crumb">${esc(r.metodo === 'llm' ? 'Resposta de LLM (' + (r.llm || '') + ')' : 'Calculadora: ' + (r.tema || ''))} · ${esc(CU.when(r.criadoEm))}${r.enviadoPor ? ' · enviada por ' + esc(r.enviadoPor) : ''}</div><h2 class="cu-h2">${esc(r.titulo)}</h2>
+    el.innerHTML = `<div class="cu-card cu-pad" id="solucao"><div class="cu-crumb">${esc(r.metodo === 'llm' ? 'Resposta de LLM (' + (r.llm || '') + ')' : 'Calculadora: ' + (r.tema || ''))} · ${esc(CU.when(r.criadoEm))}${r.enviadoPor ? ' · enviada por ' + esc(r.enviadoPor) : ''}${r.autorNome ? ' · por ' + esc(r.autorNome) : ''}</div><h2 class="cu-h2">${esc(r.titulo)}</h2>
       ${r.lidosDoTexto ? `<p class="cu-foot">Campos lidos automaticamente do enunciado: ${esc(r.lidosDoTexto)}. Os demais foram digitados ou conferidos por você.</p>` : ''}
       ${r.enunciado ? `<div class="cu-sec-h cu-mt">Enunciado</div><div class="cu-imp-txt">${esc(r.enunciado)}</div>` : ''}
       <div class="cu-sec-h cu-mt">Solução</div><div class="cu-sol" data-source="solucoes" data-where="id=${encodeURIComponent(r.id)}" data-field="${bl ? 'blocos' : 'resposta'}">${bl ? bl.map(CU.blockHTML).join('') : `<div class="cu-teo-text">${esc(r.resposta || '')}</div>`}</div>
       ${r.metodo === 'llm' ? '<div class="cu-box note cu-mt"><b class="lb">Atenção</b>Resposta gerada por LLM e colada aqui. Confira as contas numa calculadora do Custodio antes de usar.</div>' : ''}
-      <div class="cu-row cu-mt"><button type="button" class="cu-btn cu-ghost" data-pdf>Exportar em PDF</button><button type="button" class="cu-btn cu-ghost" data-llm>Levar a uma LLM para conferir</button><button type="button" class="cu-btn cu-danger" data-del>Excluir</button></div></div>`;
+      <div class="cu-row cu-mt"><button type="button" class="cu-btn cu-ghost" data-pdf>Exportar em PDF</button><button type="button" class="cu-btn cu-ghost" data-llm>Levar a uma LLM para conferir</button>${!CU.podeExcluir || CU.podeExcluir(r) ? '<button type="button" class="cu-btn cu-danger" data-del>Excluir</button>' : ''}</div></div>`;
     el.querySelector('[data-pdf]').onclick = () => { const pdf = new CU.PDF(r.titulo); pdf.h1(r.titulo); pdf.small((r.metodo === 'llm' ? 'Resposta de LLM: ' + (r.llm || '') : 'Calculadora do Custodio: ' + (r.tema || '')) + ' · ' + CU.when(r.criadoEm)); if (r.enunciado) { pdf.h2('Enunciado'); pdf.text(r.enunciado); } pdf.h2('Solução'); if (bl) CU.blocksToPDF(pdf, bl); else pdf.text(r.resposta || ''); CU.download('Custodio_solucao.pdf', pdf.bytes()); };
     el.querySelector('[data-llm]').onclick = () => CU.levarLLM('sol:' + r.id, 'conferir');
-    el.querySelector('[data-del]').onclick = async (ev) => { const b = ev.currentTarget; if (b.dataset.sure !== '1') { b.dataset.sure = '1'; b.textContent = 'Confirmar exclusão'; return; } try { await CU.delShared('solucoes', r.id); CU.state.sol = { kind: 'lista', id: 'I.1' }; CU.say('Solução excluída.', 'ok'); dash.draw('sol-view'); dash.draw('sol-list'); } catch (e) { CU.saveErr(e); } };
+    if (el.querySelector('[data-del]')) el.querySelector('[data-del]').onclick = async (ev) => { const b = ev.currentTarget; if (b.dataset.sure !== '1') { b.dataset.sure = '1'; b.textContent = 'Confirmar exclusão'; return; } try { await CU.delShared('solucoes', r.id); CU.state.sol = { kind: 'lista', id: 'I.1' }; CU.say('Solução excluída.', 'ok'); dash.draw('sol-view'); dash.draw('sol-list'); } catch (e) { CU.saveErr(e); } };
   }
   function viewLista(el, code) {
     const x = CU.byCode('lista')[code], r = CU.byCode('resolucoes')[code]; if (!x || !r) { el.innerHTML = '<p class="cu-foot">Carregando…</p>'; return; }
@@ -161,12 +161,12 @@
   async function saveArt() {
     clearTimeout(tSave); if (ART.saving) return; ART.saving = true; dash.draw('art-status');
     const campos = {}; fields().forEach((f) => (campos[f.dataset.artF] = f.value)); const marc = {}; checks().forEach((c) => { if (c.checked) marc[c.dataset.chk] = true; });
-    try { await CU.saveMine('artigo', 'rascunho', { campos: JSON.stringify(campos), check: JSON.stringify(marc), em: new Date().toISOString() }); ART.dirty = false; ART.at = new Date(); ART.err = null; } catch (e) { ART.err = e && e.message ? e.message : 'falhou'; }
+    try { const em = new Date().toISOString(); ART.shownEm = em; await CU.saveMine('artigo', 'rascunho', { campos: JSON.stringify(campos), check: JSON.stringify(marc), em }); ART.dirty = false; ART.at = new Date(); ART.err = null; } catch (e) { ART.err = e && e.message ? e.message : 'falhou'; }
     ART.saving = false; dash.draw('art-status');
   }
   dash.onData(() => {
-    if (ART.loaded || ART.dirty) return; const d = dash.data('artigo'); if (d.status !== 'ok') return; ART.loaded = true;
-    const r = (d.data || []).find((x) => x.id === 'rascunho'); if (!r) return; const campos = parseJ(r.campos, {}), marc = parseJ(r.check, {});
+    if (ART.dirty || ART.saving) return; const d = dash.data('artigo'); if (d.status !== 'ok') return;
+    const r = (d.data || []).find((x) => x.id === 'rascunho'); ART.loaded = true; if (!r || r.em === ART.shownEm) return; if (ART.shownEm && document.activeElement && document.activeElement.matches && document.activeElement.matches('[data-art-f]')) return; ART.shownEm = r.em; const campos = parseJ(r.campos, {}), marc = parseJ(r.check, {});
     fields().forEach((f) => { if (campos[f.dataset.artF] != null && document.activeElement !== f) f.value = campos[f.dataset.artF]; }); checks().forEach((c) => { c.checked = !!marc[c.dataset.chk]; });
     ART.at = r.em ? new Date(r.em) : null; dash.draw('wc'); dash.draw('art-status');
   });

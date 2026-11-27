@@ -60,18 +60,26 @@
   const rebuild = (ds) => { const rows = []; recs.forEach((r) => { if (r.ds === ds) rows.push(Object.assign({ id: r.id }, r.data)); }); D[ds] = { status: 'ok', data: rows }; };
   const askPersist = () => { if (persistAsked) return; persistAsked = true; try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {}); } catch (e) { /* sem suporte */ } };
   const clean = (d) => JSON.parse(JSON.stringify(d));
-  async function putDoc(path, data) {
-    const pp = parsePath(path); if (!pp || !SAVED.includes(pp.ds) || !pp.id) throw new Error('caminho inválido: ' + path);
-    const rec = { path, ds: pp.ds, id: pp.id, data: clean(data) };
+  // ganchos da nuvem (cloud.js): beforePut(ds,id,data)->data, afterPut(rec), afterDel(rec)
+  const hooks = {};
+  async function putDoc(path, data, opts) {
+    opts = opts || {}; const pp = parsePath(path); if (!pp || !SAVED.includes(pp.ds) || !pp.id) throw new Error('caminho inválido: ' + path);
+    let d = clean(data); if (!opts.remote && hooks.beforePut) { try { d = hooks.beforePut(pp.ds, pp.id, d) || d; } catch (e) { console.error('[Custodio] beforePut', e); } }
+    const rec = { path, ds: pp.ds, id: pp.id, data: d, t: opts.t || Date.now(), sy: !!opts.remote };
     if (idb) await req('docs', 'readwrite', (s) => s.put(rec));
     recs.set(path, rec); rebuild(pp.ds); schedule(); askPersist();
+    if (!opts.remote && hooks.afterPut) { try { hooks.afterPut(Object.assign({}, rec)); } catch (e) { console.error('[Custodio] afterPut', e); } }
+    return rec;
   }
-  async function delDoc(path) {
-    const pp = parsePath(path); if (!pp) return; const old = recs.get(path);
+  async function delDoc(path, opts) {
+    opts = opts || {}; const pp = parsePath(path); if (!pp) return; const old = recs.get(path);
     if (idb) await req('docs', 'readwrite', (s) => s.delete(path));
     recs.delete(path); rebuild(pp.ds); schedule();
     if (old && old.data && old.data.assetId) { try { await delAsset(old.data.assetId); } catch (e) { /* arquivo já não existia */ } }
+    if (old && !opts.remote && hooks.afterDel) { try { hooks.afterDel(Object.assign({}, old)); } catch (e) { console.error('[Custodio] afterDel', e); } }
   }
+  async function markSynced(path, t) { const r = recs.get(path); if (!r) return; r.sy = true; if (t) r.t = t; if (idb) await req('docs', 'readwrite', (s) => s.put(r)); }
+  const allRecs = () => [...recs.values()].map((r) => Object.assign({}, r, { data: clean(r.data) }));
   const newId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
   const dbApi = {
     doc: (p) => ({ set: (d) => putDoc(p, d), delete: () => delDoc(p), get: async () => { const r = recs.get(p); return r ? clean(r.data) : null; } }),
@@ -87,6 +95,9 @@
   const getAsset = (id) => (idb ? req('assets', 'readonly', (s) => s.get(id)) : Promise.resolve(memAssets.get(id)));
   const delAsset = (id) => (idb ? req('assets', 'readwrite', (s) => s.delete(id)) : Promise.resolve(memAssets.delete(id)));
   const hasAsset = async (id) => !!(await getAsset(id));
+  // pequenos valores do aparelho (ex.: a pasta escolhida), na mesma base dos arquivos
+  const kvGet = async (k) => { const r = await getAsset('__' + k); return r ? r.v : undefined; };
+  const kvSet = (k, v) => (idb ? req('assets', 'readwrite', (s) => s.put({ id: '__' + k, v })) : Promise.resolve(memAssets.set('__' + k, { id: '__' + k, v })));
   document.addEventListener('click', async (ev) => {
     const a = ev.target && ev.target.closest && ev.target.closest('[data-asset]'); if (!a) return; ev.preventDefault();
     const win = window.open('', '_blank'); let rec = null; try { rec = await getAsset(a.dataset.asset); } catch (e) { rec = null; }
@@ -101,6 +112,10 @@
   const dlApi = {
     save: async ({ filename, data }) => {
       const ext = String(filename).split('.').pop().toLowerCase(); const blob = data instanceof Blob ? data : new Blob([data], { type: MIME[ext] || 'application/octet-stream' });
+      if (window.CUF && CUF.pronto()) {
+        const pasta = /backup/i.test(filename) ? CUF.SUB.bak : CUF.SUB.exp;
+        try { await CUF.salvar(pasta, filename, blob); if (window.CU && CU.say) CU.say(`Salvo na pasta ${CUF.nome()} / ${pasta}: ${filename}`, 'ok'); return { status: 'saved', pasta }; } catch (e) { console.warn('[Custodio] pasta indisponível, usando download:', e); }
+      }
       const url = URL.createObjectURL(blob); const a = document.createElement('a'); a.href = url; a.download = filename; a.rel = 'noopener';
       document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 120000); return { status: 'saved' };
     },
@@ -136,7 +151,7 @@
   async function start() {
     started = true; all();
     idb = await openDB(); volatile = !idb;
-    if (idb) { try { const xs = await req('docs', 'readonly', (s) => s.getAll()); (xs || []).forEach((r) => recs.set(r.path, r)); } catch (e) { console.error('[Custodio] leitura do banco local:', e); } }
+    if (idb) { try { const xs = await req('docs', 'readonly', (s) => s.getAll()); (xs || []).forEach((r) => { if (!r.t) r.t = Date.parse((r.data && (r.data.em || r.data.criadoEm)) || '') || 1; recs.set(r.path, r); }); } catch (e) { console.error('[Custodio] leitura do banco local:', e); } }
     SAVED.forEach(rebuild); all();
     await Promise.all(Object.entries(STATIC).map(async ([k, u]) => {
       try { const r = await fetch(u); if (!r.ok) throw new Error('HTTP ' + r.status); D[k] = { status: 'ok', data: await r.json() }; } catch (e) { D[k] = { status: 'error', data: [], message: String(e.message || e) }; console.error('[Custodio] ' + u, e); }
@@ -146,5 +161,5 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else setTimeout(start, 0);
 
-  window.CUR = { ready, importData, exportAll, exportPacote, rows, isVolatile: () => volatile, download: dlApi.save };
+  window.CUR = { ready, importData, exportAll, exportPacote, rows, isVolatile: () => volatile, download: dlApi.save, hooks, PATH, putDoc, delDoc, markSynced, allRecs, parsePath, redraw: schedule, kvGet, kvSet };
 })();
