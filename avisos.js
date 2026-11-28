@@ -1,0 +1,79 @@
+/* Custodio · avisos.js — ponte com o Apps Script da conta do Custodio: registro de acessos, inscrição nos e-mails,
+   novidades da turma para o boletim, painel de acessos do administrador e boletim do dia. Sem o endereço do script, tudo fica desligado. */
+(function () {
+  'use strict';
+  const CU = window.CU, esc = CU.esc, CFG = window.CUSTODIO_CLOUD || {};
+  const URL_SCRIPT = CFG.appsScript || '';
+  const hoje = () => new Date().toISOString().slice(0, 10);
+  const lget = (k) => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+  const lset = (k, v) => { try { localStorage.setItem(k, v); } catch (e) { /* */ } };
+
+  async function post(acao, dados) {
+    if (!URL_SCRIPT || !window.CUC) return { ok: false, erro: 'sem-script' };
+    const token = await CUC.token(); if (!token) return { ok: false, erro: 'sem-login' };
+    try {
+      const r = await fetch(URL_SCRIPT, { method: 'POST', body: JSON.stringify(Object.assign({ acao, token }, dados || {})) }); // text/plain: sem pré-verificação CORS
+      return await r.json();
+    } catch (e) { return { ok: false, erro: String(e.message || e) }; }
+  }
+  const aparelho = () => (/Mobi|Android|iPhone|iPad/i.test(navigator.userAgent) ? 'celular' : 'computador');
+
+  const CUA = window.CUA = {
+    ativo: () => !!URL_SCRIPT,
+    post,
+    evento: (tipo, titulo, autor) => post('evento', { tipo, titulo: String(titulo || '').slice(0, 160), autor: autor || '' }),
+    inscrever: async (receber) => { const r = await post('inscricao', { receber: !!receber }); if (r && r.ok) lset('custodio-email-' + CUC.uid(), receber ? 'sim' : 'nao'); return r; },
+    inscrito: () => lget('custodio-email-' + (window.CUC && CUC.uid())),
+  };
+
+  // registro de acesso: uma vez por dia em cada aparelho, depois do login com e-mail confirmado
+  let enviandoAcesso = false;
+  async function registrarAcesso(S) {
+    if (!URL_SCRIPT || !S.user || !S.user.emailVerified || !['sync', 'pendente'].includes(S.status) || enviandoAcesso) return;
+    const k = 'custodio-acesso-' + S.user.uid; if (lget(k) === hoje()) return;
+    enviandoAcesso = true;
+    const r = await post('acesso', { aparelho: aparelho(), instalado: !!(window.CUP && CUP.standalone && CUP.standalone()), versao: (document.querySelector('meta[name="custodio-versao"]') || {}).content || '' });
+    enviandoAcesso = false;
+    if (r && r.ok) { lset(k, hoje()); if (r.receber) lset('custodio-email-' + S.user.uid, r.receber); cachePainel = null; dash.draw('boletim'); dash.draw('acessos'); }
+  }
+  if (window.CUC && CUC.onChange) CUC.onChange((S) => { registrarAcesso(S); if (S.admin) dash.draw('acessos'); });
+
+  // ---------- painel de acessos (só administrador)
+  let cachePainel = null, cacheEm = 0, carregando = false;
+  dash.draw('acessos', (el) => {
+    const card = el.closest('section'); const S = window.CUC ? CUC.state : {};
+    if (!S.admin) { if (card) card.hidden = true; return; }
+    if (card) card.hidden = false;
+    if (!URL_SCRIPT) { el.innerHTML = '<p>O registro de acessos e os e-mails dependem do Apps Script da conta do Custodio, que ainda não foi ligado. Assim que o endereço dele entrar na configuração, este painel mostra quem entrou e quando.</p>'; return; }
+    const P = cachePainel;
+    if (!P || Date.now() - cacheEm > 120000) { if (!carregando) { carregando = true; post('painel').then((r) => { carregando = false; cachePainel = r; cacheEm = Date.now(); if (r && r.ok && r.hoje && r.hoje.acessos && window.CUN) CUN.add({ id: 'acessos:' + hoje() + ':' + r.hoje.acessos, tipo: 'acesso', titulo: `${r.hoje.acessos} acesso${r.hoje.acessos > 1 ? 's' : ''} hoje (${r.hoje.pessoas} pessoa${r.hoje.pessoas > 1 ? 's' : ''})`, texto: (r.ultimos || []).slice(0, 3).map((a) => a.nome).join(', '), tab: 'inicio', ancora: 'admin-acessos' }); dash.draw('acessos'); }); } if (!P) { el.innerHTML = '<p class="cu-foot">Carregando os acessos…</p>'; return; } }
+    if (!P.ok) { el.innerHTML = `<p class="cu-foot">Não consegui ler o painel agora (${esc(P.erro || 'erro')}).</p><button type="button" class="cu-btn cu-ghost cu-sm" data-rec>Tentar de novo</button>`; el.querySelector('[data-rec]').onclick = () => { cachePainel = null; dash.draw('acessos'); }; return; }
+    el.innerHTML = `<div class="cx-kpis"><div><b>${P.hoje.acessos}</b><span>acessos hoje</span></div><div><b>${P.hoje.pessoas}</b><span>pessoas hoje</span></div><div><b>${P.semana.pessoas}</b><span>pessoas em 7 dias</span></div><div><b>${P.usuarios}</b><span>contas que já entraram</span></div><div><b>${P.inscritos}</b><span>inscritos nos e-mails</span></div></div>
+      <div class="cu-tblw"><table class="cu-table"><thead><tr><th>Quando</th><th>Quem</th><th>Aparelho</th><th>Membro</th></tr></thead><tbody>${(P.ultimos || []).map((a) => `<tr><td>${esc(CU.when(a.quando))}</td><td>${esc(a.nome)}<br><span class="cu-foot">${esc(a.email)}</span></td><td>${esc(a.aparelho)}${a.instalado ? ' · app instalado' : ''}</td><td>${a.membro ? 'sim' : 'pendente'}</td></tr>`).join('') || '<tr><td colspan="4">Nenhum acesso registrado ainda.</td></tr>'}</tbody></table></div>
+      <p class="cu-foot">Resumo diário por e-mail às 21h. ${P.boletim ? `Último boletim: ${esc(P.boletim.data)} para ${esc(String(P.boletim.destinatarios))} inscrito(s).` : 'Nenhum boletim enviado ainda.'} Cota de e-mails restante hoje: ${esc(String(P.cota))}. <button type="button" class="cx-link" data-rec>Atualizar</button></p>`;
+    el.querySelector('[data-rec]').onclick = () => { cachePainel = null; dash.draw('acessos'); };
+  });
+
+  // ---------- boletim do dia (membros) e inscrição nos e-mails
+  let bol = null, bolEm = 0, bolCarregando = false;
+  dash.draw('boletim', (el) => {
+    const card = el.closest('section'); const S = window.CUC ? CUC.state : {};
+    const pode = URL_SCRIPT && S.user && S.user.emailVerified && ['sync', 'pendente'].includes(S.status);
+    if (card) card.hidden = !pode; if (!pode) return;
+    const insc = CUA.inscrito();
+    const opt = `<div class="cx-bv-opt"><span>Receber por e-mail (boletim diário às 6h45 e novidades da turma):</span><button type="button" class="cx-btn sm ${insc === 'sim' ? 'blue' : 'ghost'}" data-rec="1">${insc === 'sim' ? 'Inscrito' : 'Quero receber'}</button>${insc === 'sim' ? '<button type="button" class="cx-btn sm ghost" data-rec="0">Parar de receber</button>' : ''}</div>`;
+    if (!S.member) { el.innerHTML = '<p>Quando seu acesso for aprovado, o boletim do dia aparece aqui.</p>' + opt; ligar(el); return; }
+    if ((!bol || Date.now() - bolEm > 600000) && !bolCarregando) { bolCarregando = true; post('boletim').then((r) => { bolCarregando = false; bol = r; bolEm = Date.now(); if (r && r.ok && r.boletim && window.CUN) CUN.add({ id: 'boletim:' + r.boletim.data, tipo: 'boletim', titulo: 'Boletim do Custodio de ' + r.boletim.data, texto: r.boletim.assunto || '', tab: 'inicio', ancora: 'boletim-card' }); dash.draw('boletim'); }); }
+    const b = bol && bol.ok && bol.boletim;
+    el.innerHTML = (b ? `<p class="cu-foot">${esc(b.data)} · ${esc(b.assunto || '')}</p><div class="cx-bol">${limpar(b.html || '')}</div>` : `<p>${bol ? 'Ainda não há boletim. O primeiro sai às 6h45 do próximo dia útil com notícias.' : 'Carregando o boletim…'}</p>`) + opt;
+    ligar(el);
+  });
+  function ligar(el) { el.querySelectorAll('[data-rec]').forEach((b) => (b.onclick = async () => { b.disabled = true; const r = await CUA.inscrever(b.dataset.rec === '1'); b.disabled = false; CU.say(r && r.ok ? (b.dataset.rec === '1' ? 'Pronto: você vai receber os e-mails do Custodio.' : 'Você não vai mais receber os e-mails.') : 'Não consegui salvar agora. Tente de novo.', r && r.ok ? 'ok' : 'bad'); dash.draw('boletim'); })); }
+  // o boletim vem do e-mail: tira tudo que executa ou carrega coisas e todos os atributos, menos links https
+  function limpar(html) {
+    const root = new DOMParser().parseFromString('<div>' + html + '</div>', 'text/html').body.firstChild;
+    root.querySelectorAll('script,style,iframe,object,embed,form,input,button,select,textarea,svg,img,video,audio,link,meta,base').forEach((n) => n.remove());
+    root.querySelectorAll('*').forEach((c) => { [...c.attributes].forEach((a) => { if (!(c.tagName === 'A' && a.name === 'href' && /^https?:/i.test(a.value))) c.removeAttribute(a.name); }); if (c.tagName === 'A') { c.setAttribute('target', '_blank'); c.setAttribute('rel', 'noopener'); } });
+    return root.innerHTML;
+  }
+})();

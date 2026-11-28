@@ -13,6 +13,11 @@
       function membro() {
         return google() && exists(/databases/$(database)/documents/custodio/$(turma)/membros/$(request.auth.uid));
       }
+      // professor: membro aprovado que o administrador marcou com papel 'professor'
+      function professor() {
+        return membro() && get(/databases/$(database)/documents/custodio/$(turma)/membros/$(request.auth.uid)).data.get('papel', '') == 'professor';
+      }
+      function txt(v, n) { return v is string && v.size() <= n; }
 
       // membros aprovados: só o administrador grava; cada um lê o próprio
       match /membros/{uid} {
@@ -34,6 +39,38 @@
         allow update: if (membro() || admin()) && resource.data.autorUid == request.auth.uid
           && request.resource.data.autorUid == request.auth.uid;
         allow delete: if admin() || (membro() && resource.data.autorUid == request.auth.uid);
+      }
+      // mural da disciplina: professores e administrador publicam; membros leem
+      match /mural/{id} {
+        allow read: if membro() || admin();
+        allow create: if (professor() || admin()) && request.resource.data.autorUid == request.auth.uid
+          && request.resource.data.keys().hasOnly(['tipo', 'titulo', 'texto', 'autorUid', 'autorNome', 'em', 'fixado'])
+          && request.resource.data.tipo in ['aviso', 'noticia', 'exercicio', 'leitura'] && txt(request.resource.data.titulo, 160) && txt(request.resource.data.texto, 6000);
+        allow update: if (admin() || (professor() && resource.data.autorUid == request.auth.uid)) && request.resource.data.autorUid == resource.data.autorUid
+          && request.resource.data.keys().hasOnly(['tipo', 'titulo', 'texto', 'autorUid', 'autorNome', 'em', 'fixado', 'editadoEm'])
+          && txt(request.resource.data.titulo, 160) && txt(request.resource.data.texto, 6000);
+        allow delete: if admin() || (professor() && resource.data.autorUid == request.auth.uid);
+      }
+      // tira-dúvidas: aluno pergunta, professor responde, colegas apoiam ("também tenho essa dúvida")
+      match /duvidas/{id} {
+        allow read: if membro() || admin();
+        allow create: if membro() && request.resource.data.autorUid == request.auth.uid
+          && request.resource.data.keys().hasOnly(['pergunta', 'tema', 'autorUid', 'autorNome', 'em', 'apoios', 'status'])
+          && request.resource.data.status == 'aberta' && request.resource.data.apoios == [] && txt(request.resource.data.pergunta, 1200);
+        allow update: if
+          // professor ou administrador responde
+          ((professor() || admin()) && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['resposta', 'respondidaPor', 'respondidaUid', 'respondidaEm', 'status'])
+            && request.resource.data.respondidaUid == request.auth.uid && txt(request.resource.data.resposta, 6000) && request.resource.data.status in ['respondida', 'em-aula'])
+          // colega apoia ou retira o apoio (só o próprio uid)
+          || (membro() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['apoios'])
+            && ((request.resource.data.apoios.toSet().difference(resource.data.apoios.toSet()) == [request.auth.uid].toSet()
+                 && resource.data.apoios.toSet().difference(request.resource.data.apoios.toSet()).size() == 0)
+              || (resource.data.apoios.toSet().difference(request.resource.data.apoios.toSet()) == [request.auth.uid].toSet()
+                 && request.resource.data.apoios.toSet().difference(resource.data.apoios.toSet()).size() == 0)))
+          // autor corrige a pergunta enquanto está aberta
+          || (membro() && resource.data.autorUid == request.auth.uid && resource.data.status == 'aberta'
+            && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['pergunta', 'tema']) && txt(request.resource.data.pergunta, 1200));
+        allow delete: if admin() || (membro() && resource.data.autorUid == request.auth.uid && resource.data.status == 'aberta');
       }
       // dados privados (progresso, artigo, preferências, documentos importados): só o dono
       match /usuarios/{uid}/docs/{docId} {

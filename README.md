@@ -26,6 +26,13 @@ Na primeira visita, um assistente de 4 ou 5 passos ajuda a:
 
 Dá para pular qualquer passo e voltar depois em **Início → Leve no celular e no computador → Configurar este aparelho**.
 
+## O que há no app
+
+- **Novidades no ícone:** quando chega algo novo (solução de colega, aviso no mural, resposta a uma dúvida, boletim, versão nova), o ícone do Custodio brilha em vermelho e solta estrelas até você clicar nele. A aba do navegador pisca um ponto vermelho e, no app instalado, o sistema mostra um número sobre o ícone, quando permite.
+- **Mural e tira-dúvidas:** os professores publicam avisos, notícias, exercícios extras e leituras; os alunos perguntam, apoiam as dúvidas dos colegas e recebem a resposta. Professores são marcados pelo administrador.
+- **O Custódio:** cumprimenta, pergunta como vai o mestrado (a resposta fica só no seu aparelho), sugere música, evento ou leitura e, de vez em quando, oferece uma missão em forma de história.
+- **Boletim e e-mails** (quando o Apps Script da conta do Custodio estiver ligado): boas-vindas por e-mail, boletim diário às 6h45 para quem se inscrever e resumo diário de acessos para o administrador. O código está em `apps-script/`.
+
 ## Instalar
 
 - **Android (Chrome):** abra o link, menu ⋮ e depois *Instalar app* ou *Adicionar à tela inicial*.

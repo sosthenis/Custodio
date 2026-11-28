@@ -64,6 +64,7 @@
   // ---------- elementos fixos
   document.querySelectorAll('[data-abrir]').forEach((b) => (b.onclick = () => CU.openTab(b.dataset.abrir)));
   document.querySelectorAll('.cu-tab-home').forEach((b) => b.addEventListener('click', () => CU.openTab('inicio')));
+  const bvr = document.getElementById('cx-bv-rever'); if (bvr) bvr.addEventListener('click', () => { if (window.CUB) CUB.abrir(); });
   document.querySelectorAll('[data-llm-pick]').forEach((b) => b.addEventListener('click', () => {
     const r = document.querySelector(`input[name=llm-pref][value="${b.dataset.llmPick}"]`); if (r && !r.checked) { r.checked = true; r.dispatchEvent(new Event('change')); }
     CU.openTab('llms');

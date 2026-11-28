@@ -1,0 +1,82 @@
+/* Custodio · novidades.js — alerta de novidades: o ícone do Custodio brilha em vermelho e solta estrelas até a pessoa clicar.
+   Também: ponto vermelho piscando no ícone da aba, "(n)" no título e número no ícone do app instalado (quando o sistema deixa). */
+(function () {
+  'use strict';
+  const CU = window.CU, esc = CU.esc;
+  const KEY = 'custodio-novidades', KEY_APP = 'custodio-novid-app';
+  // novidades do próprio app (a mais nova primeiro). Cada versão nova acrescenta uma linha aqui.
+  const APP = [
+    { id: 'app:2026-11-28', titulo: 'Custodio de cara nova', texto: 'Alerta de novidades no ícone, boas-vindas, mural dos professores com tira-dúvidas, missões em forma de história e o Custódio conversando com você. O boletim diário por e-mail chega em breve.' },
+  ];
+  const ler = () => { try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch (e) { return []; } };
+  const gravar = (xs) => { try { localStorage.setItem(KEY, JSON.stringify(xs.slice(0, 60))); } catch (e) { /* cheio */ } };
+  const subs = [];
+
+  function add(ev) {
+    if (!ev || !ev.id) return; const xs = ler(); if (xs.some((x) => x.id === ev.id)) return;
+    xs.unshift(Object.assign({ em: new Date().toISOString(), visto: false }, ev)); gravar(xs); efeitos(); subs.forEach((f) => { try { f(); } catch (e) { /* */ } });
+  }
+  const naoVistas = () => ler().filter((x) => !x.visto).length;
+  function marcarVistas() { const xs = ler(); xs.forEach((x) => (x.visto = true)); gravar(xs); efeitos(); }
+
+  // ---------- efeitos
+  const brand = document.querySelector('.cx-brand');
+  if (brand && !brand.querySelector('.cx-fx')) {
+    const fx = document.createElement('span'); fx.className = 'cx-fx'; fx.setAttribute('aria-hidden', 'true');
+    fx.innerHTML = '<b class="cx-fx-ring"></b>' + Array.from({ length: 10 }, (_, k) => `<i style="--a:${k * 36}deg;--d:${(k % 5) * 0.28}s"></i>`).join('') + '<b class="cx-fx-n"></b>';
+    brand.appendChild(fx);
+  }
+  const linkIcon = document.querySelector('link[rel="icon"]'); const iconOrig = linkIcon ? linkIcon.href : '';
+  let iconAlerta = null, pisca = null, aceso = false; const tituloBase = document.title;
+  function gerarIconAlerta() {
+    if (iconAlerta || !iconOrig) return Promise.resolve(iconAlerta);
+    return new Promise((res) => {
+      const img = new Image(); img.onload = () => { try { const c = document.createElement('canvas'); c.width = c.height = 64; const g = c.getContext('2d'); g.drawImage(img, 0, 0, 64, 64); g.beginPath(); g.arc(48, 16, 15, 0, 2 * Math.PI); g.fillStyle = '#FF1E1E'; g.fill(); g.lineWidth = 4; g.strokeStyle = '#FFFFFF'; g.stroke(); iconAlerta = c.toDataURL('image/png'); } catch (e) { iconAlerta = null; } res(iconAlerta); };
+      img.onerror = () => res(null); img.src = iconOrig;
+    });
+  }
+  const calmo = () => window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  async function efeitos() {
+    const n = naoVistas();
+    if (brand) { brand.classList.toggle('cx-alerta', n > 0); const nn = brand.querySelector('.cx-fx-n'); if (nn) nn.textContent = n > 9 ? '9+' : String(n || ''); brand.setAttribute('aria-label', n ? `Custodio: ${n} novidade${n > 1 ? 's' : ''}. Clique para ver.` : 'Custodio: ir para o Início'); }
+    document.title = n ? `(${n}) ${tituloBase}` : tituloBase;
+    try { if (n && navigator.setAppBadge) navigator.setAppBadge(n); else if (!n && navigator.clearAppBadge) navigator.clearAppBadge(); } catch (e) { /* sem suporte */ }
+    if (!linkIcon) return;
+    if (n) {
+      if (pisca) return; pisca = 'gerando'; // chamadas simultâneas não podem criar dois piscas (um desfaria o outro)
+      await gerarIconAlerta(); if (pisca !== 'gerando') return;
+      if (!iconAlerta) { pisca = null; return; }
+      if (calmo()) { linkIcon.href = iconAlerta; pisca = 'calmo'; return; }
+      pisca = setInterval(() => { aceso = !aceso; linkIcon.href = aceso ? iconAlerta : iconOrig; }, 700);
+    } else { if (typeof pisca === 'number') clearInterval(pisca); pisca = null; aceso = false; linkIcon.href = iconOrig; }
+  }
+
+  // ---------- painel
+  let back = null;
+  function abrir() {
+    if (!back) {
+      back = document.createElement('div'); back.className = 'cx-wiz-back'; back.id = 'cx-novid'; back.hidden = true;
+      back.innerHTML = '<div class="cx-wiz cx-novid" role="dialog" aria-modal="true" aria-labelledby="cx-novid-h"><div class="cx-wiz-top"><h2 id="cx-novid-h" tabindex="-1">Novidades</h2><button type="button" class="cx-x" data-fechar aria-label="Fechar">×</button></div><div class="cx-novid-l" data-lista></div><div class="cx-wiz-nav"><span class="cx-foot">As novidades ficam guardadas neste aparelho.</span><button type="button" class="cx-btn blue" data-fechar>Fechar</button></div></div>';
+      (document.querySelector('.cu-app') || document.body).appendChild(back);
+      back.addEventListener('click', (e) => { if (e.target === back || e.target.closest('[data-fechar]')) fechar(); const a = e.target.closest('[data-ir]'); if (a) { const x = ler().find((y) => y.id === a.dataset.ir); fechar(); if (x && x.tab) { CU.openTab(x.tab); if (x.ancora) { const el = document.getElementById(x.ancora); if (el) setTimeout(() => el.scrollIntoView({ behavior: 'smooth', block: 'start' }), 60); } } if (x && x.abrir && window[x.abrir.obj]) window[x.abrir.obj][x.abrir.fn](x.abrir.arg); } });
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && back && !back.hidden) fechar(); });
+    }
+    const xs = ler();
+    back.querySelector('[data-lista]').innerHTML = xs.length ? xs.map((x) => `<div class="cx-novid-i ${x.visto ? '' : 'nova'}"><span class="cx-novid-dot" aria-hidden="true"></span><div><b>${esc(x.titulo)}</b>${x.texto ? `<p>${esc(x.texto)}</p>` : ''}<span class="cx-foot">${esc(CU.when(x.em))}</span></div>${x.tab || x.abrir ? `<button type="button" class="cx-btn ghost sm" data-ir="${esc(x.id)}">Abrir</button>` : ''}</div>`).join('') : '<p>Nada novo por enquanto.</p>';
+    back.hidden = false; const h = back.querySelector('h2'); if (h) h.focus();
+    marcarVistas();
+  }
+  function fechar() { if (back) back.hidden = true; }
+  if (brand) brand.addEventListener('click', (e) => { if (!brand.classList.contains('cx-alerta')) return; e.preventDefault(); e.stopImmediatePropagation(); abrir(); }, true);
+
+  // novidades do próprio app ainda não vistas neste aparelho
+  try {
+    const vistas = JSON.parse(localStorage.getItem(KEY_APP) || '[]');
+    const primeira = !localStorage.getItem(KEY_APP) && !localStorage.getItem('custodio-assistente'); // aparelho novo: o assistente já apresenta o app
+    APP.slice().reverse().forEach((x) => { if (!vistas.includes(x.id)) { if (!primeira) add(Object.assign({ tipo: 'app' }, x)); vistas.push(x.id); } });
+    localStorage.setItem(KEY_APP, JSON.stringify(vistas));
+  } catch (e) { /* */ }
+
+  window.CUN = { add, naoVistas, lista: ler, abrir, marcarVistas, onChange: (f) => subs.push(f) };
+  efeitos();
+})();

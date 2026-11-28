@@ -18,7 +18,7 @@
   }
   const mine = (data) => !data.autorUid || (S.user && data.autorUid === S.user.uid);
 
-  window.CUC = { state: S, uid: () => (S.user ? S.user.uid : null), isMember: () => S.member, isAdmin: () => S.admin };
+  window.CUC = { state: S, uid: () => (S.user ? S.user.uid : null), isMember: () => S.member, isAdmin: () => S.admin, nome: () => nome(), token: async () => null };
   CU.podeExcluir = (r) => !r.autorUid || (S.user && r.autorUid === S.user.uid) || S.admin;
 
   const T = () => `custodio/${CFG.turma}`;
@@ -38,6 +38,8 @@
     const app = FB.initializeApp(CFG.firebase, 'custodio'); auth = FB.getAuth(app); db = FB.getFirestore(app);
   } catch (e) { S.status = 'indisponivel'; S.erro = String(e.message || e); dash.draw('turma', render); return; }
   dash.draw('turma', render);
+  CUC.token = async () => (auth && auth.currentUser ? auth.currentUser.getIdToken() : null);
+  CUC.db = () => db; CUC.path = P;
   FB.getRedirectResult(auth).catch((e) => { if (e && e.code !== 'auth/no-auth-event') setErr(e); });
   window.addEventListener('online', () => { draw(); setTimeout(flush, 1500); }); window.addEventListener('offline', draw);
   setInterval(() => { if (navigator.onLine !== false) flush(); }, 60000);
@@ -54,7 +56,7 @@
     draw();
     if (S.admin) { try { await FB.setDoc(FB.doc(db, P.membro(S.user.uid)), { nome: nome(), email: S.user.email, aprovadoEm: iso(), aprovadoPor: S.user.email, admin: true }, { merge: true }); } catch (e) { setErr(e); } watchAdmin(); }
     unsubAuth.push(FB.onSnapshot(FB.doc(db, P.membro(S.user.uid)), (snap) => {
-      const was = S.member; S.member = snap.exists() || S.admin;
+      const was = S.member; S.member = snap.exists() || S.admin; S.papel = snap.exists() && snap.data() ? snap.data().papel || '' : ''; S.professor = S.papel === 'professor';
       if (S.member && !was) { S.pedidoEm = null; startSync(); } if (!S.member && was) stopSync();
       if (!S.member) pedir();
       S.status = S.member ? 'sync' : 'pendente'; draw();
@@ -90,12 +92,13 @@
 
   // ---------- administrador
   function watchAdmin() {
-    unsubAuth.push(FB.onSnapshot(FB.collection(db, P.pedidos()), (snap) => { const xs = []; snap.forEach((d) => xs.push(Object.assign({ uid: d.id }, d.data()))); S.pend = xs.sort((a, b) => String(a.em).localeCompare(String(b.em))); draw(); }, setErr));
+    unsubAuth.push(FB.onSnapshot(FB.collection(db, P.pedidos()), (snap) => { const xs = []; snap.forEach((d) => xs.push(Object.assign({ uid: d.id }, d.data()))); S.pend = xs.sort((a, b) => String(a.em).localeCompare(String(b.em))); if (window.CUN) S.pend.forEach((p) => CUN.add({ id: 'pedido:' + p.uid, tipo: 'pedido', titulo: 'Pedido de acesso: ' + (p.nome || p.email), texto: p.email || '', tab: 'inicio', ancora: 'turma' })); draw(); }, setErr));
     unsubAuth.push(FB.onSnapshot(FB.collection(db, P.membros()), (snap) => { const xs = []; snap.forEach((d) => xs.push(Object.assign({ uid: d.id }, d.data()))); S.membros = xs.sort((a, b) => String(a.nome).localeCompare(String(b.nome))); draw(); }, setErr));
   }
   CUC.aprovar = async (uid) => { const p = S.pend.find((x) => x.uid === uid); if (!p) return; try { await FB.setDoc(FB.doc(db, P.membro(uid)), { nome: p.nome || '', email: p.email || '', aprovadoEm: iso(), aprovadoPor: S.user.email }); await FB.deleteDoc(FB.doc(db, P.pedido(uid))); CU.say(`${p.nome || p.email} aprovado(a).`, 'ok'); } catch (e) { setErr(e); } };
   CUC.recusar = async (uid) => { try { await FB.deleteDoc(FB.doc(db, P.pedido(uid))); } catch (e) { setErr(e); } };
   CUC.remover = async (uid) => { try { await FB.deleteDoc(FB.doc(db, P.membro(uid))); } catch (e) { setErr(e); } };
+  CUC.papel = async (uid) => { const m = S.membros.find((x) => x.uid === uid); if (!m) return; try { await FB.setDoc(FB.doc(db, P.membro(uid)), { papel: m.papel === 'professor' ? '' : 'professor' }, { merge: true }); CU.say(m.papel === 'professor' ? `${m.nome || m.email} deixou de ser professor(a).` : `${m.nome || m.email} agora é professor(a): pode publicar no mural e responder dúvidas.`, 'ok'); } catch (e) { setErr(e); } };
   CUC.entrar = async () => {
     const prov = new FB.GoogleAuthProvider(); try { prov.setCustomParameters({ prompt: 'select_account' }); } catch (e) { /* opcional */ }
     S.erro = null; draw();
@@ -123,9 +126,20 @@
   function stopSync() { unsubSync.forEach((f) => f()); unsubSync = []; S.on = false; }
   const track = async (key, fn) => { if (inflight.has(key)) return; inflight.add(key); S.enviando++; draw(); try { await fn(); S.ultima = new Date(); S.erro = null; } catch (e) { setErr(e); } finally { inflight.delete(key); S.enviando--; draw(); } };
 
+  const remotos = new Set(); // ids que já existem na turma (para saber o que é solução nova)
+  function avisarNovas(remote) {
+    if (!window.CUN || !S.user) return;
+    const k = 'custodio-sol-visto-' + S.user.uid; let base = 0; try { base = +localStorage.getItem(k) || 0; } catch (e) { /* */ }
+    let max = base;
+    for (const [id, d] of remote) {
+      const t = d._t || 0; if (t > max) max = t;
+      if (base && t > base && d.autorUid && d.autorUid !== S.user.uid) CUN.add({ id: 'sol:' + id, tipo: 'solucao', titulo: (d.autorNome || 'Um colega') + ' compartilhou uma solução', texto: d.titulo || '', tab: 'solucoes' });
+    }
+    try { localStorage.setItem(k, String(max || Date.now())); } catch (e) { /* */ }
+  }
   async function applyShared(snap) {
     const cache = !!(snap.metadata && snap.metadata.fromCache); // sem servidor: só aplica o que veio, não apaga nem reenvia
-    const remote = new Map(); snap.forEach((d) => remote.set(d.id, d.data())); if (!cache) S.turmaN = remote.size;
+    const remote = new Map(); snap.forEach((d) => remote.set(d.id, d.data())); if (!cache) { S.turmaN = remote.size; remotos.clear(); remote.forEach((v, id) => remotos.add(id)); avisarNovas(remote); }
     const locals = CUR.allRecs().filter((r) => r.ds === 'solucoes');
     for (const [id, d] of remote) {
       const t = d._t || 0; const data = Object.assign({}, d); delete data._t; const l = locals.find((r) => r.id === id); const path = CUR.PATH.solucoes + id;
@@ -144,7 +158,9 @@
   function pushShared(l) {
     return track('s:' + l.id, async () => {
       const data = Object.assign({}, l.data, { autorUid: S.user.uid, autorNome: l.data.autorNome || nome() });
-      await FB.setDoc(FB.doc(db, P.sol(l.id)), Object.assign({}, data, { _t: l.t }));
+      const nova = !remotos.has(l.id);
+      await FB.setDoc(FB.doc(db, P.sol(l.id)), Object.assign({}, data, { _t: l.t })); remotos.add(l.id);
+      if (nova && window.CUA) CUA.evento('solucao', data.titulo || '', data.autorNome || nome());
       await CUR.putDoc(l.path, data, { remote: true, t: l.t });
     });
   }
@@ -193,7 +209,7 @@
       h += '<div class="cu-row"><button type="button" class="cu-btn cu-ghost cu-sm" data-c="sair">Sair da conta</button><span class="cu-foot">Suas soluções salvas vão para a turma com o seu nome. Progresso, artigo e documentos importados ficam só para você.</span></div>';
       if (S.admin) {
         h += `<h3 class="cu-h3" style="margin-top:14px">Pedidos de acesso (${S.pend.length})</h3>` + (S.pend.length ? `<div class="cu-tblw"><table class="cu-table"><thead><tr><th>Nome</th><th>E-mail</th><th>Pedido em</th><th></th></tr></thead><tbody>${S.pend.map((p) => `<tr><td>${esc(p.nome)}</td><td>${esc(p.email)}</td><td>${esc(CU.when(p.em))}</td><td><span class="cu-row"><button type="button" class="cu-btn cu-sm" data-c="aprovar" data-u="${esc(p.uid)}">Aprovar</button><button type="button" class="cu-btn cu-ghost cu-sm" data-c="recusar" data-u="${esc(p.uid)}">Recusar</button></span></td></tr>`).join('')}</tbody></table></div>` : '<p class="cu-foot">Nenhum pedido esperando.</p>');
-        h += `<details style="margin-top:10px"><summary class="cu-foot">Membros aprovados (${S.membros.length})</summary><div class="cu-tblw"><table class="cu-table"><thead><tr><th>Nome</th><th>E-mail</th><th>Aprovado em</th><th></th></tr></thead><tbody>${S.membros.map((m) => `<tr><td>${esc(m.nome)}</td><td>${esc(m.email)}</td><td>${esc(CU.when(m.aprovadoEm))}</td><td>${m.uid === S.user.uid ? '<span class="cu-foot">você</span>' : `<button type="button" class="cu-btn cu-danger cu-sm" data-c="remover" data-u="${esc(m.uid)}">Remover</button>`}</td></tr>`).join('')}</tbody></table></div></details>`;
+        h += `<details style="margin-top:10px"><summary class="cu-foot">Membros aprovados (${S.membros.length})</summary><div class="cu-tblw"><table class="cu-table"><thead><tr><th>Nome</th><th>E-mail</th><th>Aprovado em</th><th>Papel</th><th></th></tr></thead><tbody>${S.membros.map((m) => `<tr><td>${esc(m.nome)}</td><td>${esc(m.email)}</td><td>${esc(CU.when(m.aprovadoEm))}</td><td>${m.uid === S.user.uid ? 'administrador' : `<button type="button" class="cu-btn cu-ghost cu-sm" data-c="papel" data-u="${esc(m.uid)}">${m.papel === 'professor' ? 'Professor(a) ✓' : 'Marcar como professor(a)'}</button>`}</td><td>${m.uid === S.user.uid ? '<span class="cu-foot">você</span>' : `<button type="button" class="cu-btn cu-danger cu-sm" data-c="remover" data-u="${esc(m.uid)}">Remover</button>`}</td></tr>`).join('')}</tbody></table></div><p class="cu-foot">Professores publicam no mural e respondem o tira-dúvidas. Peça a eles que criem a conta no Custodio; depois de aprovar, marque aqui.</p></details>`;
       }
     }
     if (S.erro) h += `<p class="cu-foot" style="color:var(--cg-bad)">Atenção: ${esc(S.erro)}</p>`;
@@ -202,7 +218,7 @@
       const c = b.dataset.c, u = b.dataset.u;
       if (c === 'remover' && b.dataset.sure !== '1') { b.dataset.sure = '1'; b.textContent = 'Confirmar'; return; }
       if (c === 'entrar' && window.CUW) { CUW.abrir('conta'); return; }
-      b.disabled = true; const r = await (c === 'entrar' ? CUC.entrar() : c === 'sair' ? CUC.sair() : c === 'ja' ? CUC.jaConfirmei() : c === 'reenviar' ? CUC.reenviar() : c === 'aprovar' ? CUC.aprovar(u) : c === 'recusar' ? CUC.recusar(u) : CUC.remover(u)); b.disabled = false;
+      b.disabled = true; const r = await (c === 'entrar' ? CUC.entrar() : c === 'sair' ? CUC.sair() : c === 'ja' ? CUC.jaConfirmei() : c === 'reenviar' ? CUC.reenviar() : c === 'aprovar' ? CUC.aprovar(u) : c === 'recusar' ? CUC.recusar(u) : c === 'papel' ? CUC.papel(u) : CUC.remover(u)); b.disabled = false;
       if (r && r.ok === false && r.msg) CU.say(r.msg, 'bad'); else if (c === 'reenviar' && r && r.ok) CU.say('E-mail de confirmação reenviado.', 'ok');
     }));
   }

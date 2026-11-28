@@ -29,6 +29,7 @@
         <button type="button" class="cu-tab" data-tab="exercicios" aria-selected="false">Exercícios</button>
         <button type="button" class="cu-tab" data-tab="solucoes" aria-selected="false">Soluções</button>
         <button type="button" class="cu-tab" data-tab="teoria" aria-selected="false">Teoria</button>
+        <button type="button" class="cu-tab" data-tab="mural" aria-selected="false">Mural</button>
         <button type="button" class="cu-tab" data-tab="disciplina" aria-selected="false">Disciplina</button>
         <button type="button" class="cu-tab" data-tab="artigo" aria-selected="false">Artigo</button>
         <button type="button" class="cu-tab" data-tab="llms" aria-selected="false">LLMs</button>
@@ -48,6 +49,7 @@
     <button type="button" class="cx-mais" aria-expanded="false" aria-controls="cx-mais-menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="5" cy="12" r="1.2"/><circle cx="12" cy="12" r="1.2"/><circle cx="19" cy="12" r="1.2"/></svg>Mais</button>
   </nav>
   <div class="cx-mais-menu" id="cx-mais-menu" hidden>
+    <button type="button" class="cu-tab" data-tab="mural">Mural e tira-dúvidas</button>
     <button type="button" class="cu-tab" data-tab="disciplina">Disciplina</button>
     <button type="button" class="cu-tab" data-tab="artigo">Artigo</button>
     <button type="button" class="cu-tab" data-tab="llms">LLMs</button>
@@ -60,6 +62,7 @@
   <main class="cu-main">
     <!-- ============ INÍCIO ============ -->
     <section class="cu-sec" id="inicio">
+      <section class="cx-card cx-wide cx-cust" data-draw="custodio" aria-label="O Custódio diz" style="margin-bottom:20px"></section>
       <div class="cx-row">
         <div class="cx-hero" data-draw="hero" data-source="progresso lista"><p>Carregando…</p></div>
         <section class="cx-card cx-hoje" aria-labelledby="hoje-h">
@@ -99,12 +102,23 @@
             <button type="button" class="cx-btn" id="cx-config">Configurar este aparelho</button>
             <button type="button" class="cx-btn ghost" id="pwa-instalar" hidden>Instalar</button>
           </div>
+          <button type="button" class="cx-link" id="cx-bv-rever" style="margin-top:10px">Rever as boas-vindas</button>
         </section>
       </div>
 
       <section class="cx-card cx-wide" id="turma" aria-labelledby="turma-h">
         <h2 id="turma-h">Turma e sincronização</h2>
         <div data-draw="turma"><p class="cu-foot">Carregando…</p></div>
+      </section>
+
+      <section class="cx-card cx-wide" id="boletim-card" aria-labelledby="boletim-h" hidden>
+        <h2 id="boletim-h">Boletim do Custodio</h2>
+        <div data-draw="boletim"></div>
+      </section>
+
+      <section class="cx-card cx-wide" id="admin-acessos" aria-labelledby="acessos-h" hidden>
+        <h2 id="acessos-h">Acessos ao Custodio <span class="cx-foot">· só você vê</span></h2>
+        <div data-draw="acessos"></div>
       </section>
 
       <details class="cx-card cx-wide cx-confirm">
@@ -147,6 +161,23 @@
         <summary>Quadro-resumo das respostas da lista</summary>
         <div class="cu-tblw cu-mt"><table class="cu-table" data-source="resolucoes" data-row-key="code"><thead><tr><th data-field="code">Questão</th><th data-field="resposta">Resposta</th></tr></thead><tbody data-draw="quadro"></tbody></table></div>
       </details>
+    </section>
+
+    <!-- ============ MURAL E TIRA-DÚVIDAS ============ -->
+    <section class="cu-sec" id="mural" hidden>
+      <div class="cx-mural">
+        <section class="cx-card cx-wide" aria-labelledby="mural-h">
+          <div class="cx-mural-top"><h2 id="mural-h">Mural da disciplina</h2><span class="cx-foot" data-draw="mural-quem"></span></div>
+          <p class="cx-foot">Avisos, notícias, exercícios extras e leituras publicados pelos professores.</p>
+          <div data-draw="mural-prof"></div>
+          <div data-draw="mural"><p class="cu-foot">Carregando…</p></div>
+        </section>
+        <section class="cx-card cx-wide" aria-labelledby="duv-h">
+          <div class="cx-mural-top"><h2 id="duv-h">Tira-dúvidas</h2><span class="cx-foot">o aluno pergunta, o professor responde</span></div>
+          <p class="cx-foot">Pergunte sobre o conteúdo da disciplina. Antes, veja se alguém já perguntou: se sim, toque em <b>Também tenho essa dúvida</b>, que ela sobe na fila dos professores. Para prazos, notas e assuntos pessoais, fale direto com os professores.</p>
+          <div data-draw="duvidas"><p class="cu-foot">Carregando…</p></div>
+        </section>
+      </div>
     </section>
 
     <!-- ============ TEORIA ============ -->
@@ -627,7 +658,12 @@
 <script src="views.js"></script>
 <script src="vendor/fb.js"></script>
 <script src="cloud-config.js"></script>
+<script src="novidades.js"></script>
 <script src="cloud.js"></script>
+<script src="avisos.js"></script>
+<script src="boasvindas.js"></script>
+<script src="mural.js"></script>
+<script src="custodio.js"></script>
 <script src="folder.js"></script>
 <script src="home-c.js"></script>
 <script src="pwa.js"></script>

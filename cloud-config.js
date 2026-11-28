@@ -11,4 +11,6 @@ window.CUSTODIO_CLOUD = {
   },
   turma: 'cgc2026',
   admins: ['sha256:400579b717fe5f337aabfa9c2421e99fbe488391156cf1b1657fcc2ac343af7b'],
+  // endereço do Apps Script da conta do Custodio (registro de acessos, e-mails e boletim); vazio = desligado
+  appsScript: '',
 };
