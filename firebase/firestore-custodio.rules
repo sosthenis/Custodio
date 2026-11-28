@@ -9,7 +9,7 @@
           && request.auth.token.firebase.sign_in_provider in ['google.com', 'password']
           && request.auth.token.email_verified == true;
       }
-      function admin() { return google() && request.auth.token.email.lower() in ['__admin_email__']; }
+      function admin() { return google() && request.auth.token.email.lower() in ['__ADMIN_EMAIL__']; }
       function membro() {
         return google() && exists(/databases/$(database)/documents/custodio/$(turma)/membros/$(request.auth.uid));
       }

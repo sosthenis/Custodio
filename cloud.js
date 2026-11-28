@@ -9,7 +9,13 @@
   const esc = (s) => CU.esc(s);
   const iso = () => new Date().toISOString();
   const nome = () => (S.user && (S.user.displayName || (S.user.email || '').split('@')[0])) || '';
-  const isAdminEmail = (e) => !!e && (CFG.admins || []).map((x) => String(x).toLowerCase()).includes(String(e).toLowerCase());
+  // CFG.admins traz o e-mail do administrador como resumo SHA-256 ("sha256:…"), para o endereço não ficar em texto no código público
+  const sha256 = async (t) => [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)))].map((x) => x.toString(16).padStart(2, '0')).join('');
+  async function isAdminEmail(e) {
+    if (!e) return false; const em = String(e).trim().toLowerCase(); let h = '';
+    try { h = 'sha256:' + (await sha256(em)); } catch (err) { /* sem crypto.subtle */ }
+    return (CFG.admins || []).some((x) => { x = String(x).toLowerCase(); return x === em || (h && x === h); });
+  }
   const mine = (data) => !data.autorUid || (S.user && data.autorUid === S.user.uid);
 
   window.CUC = { state: S, uid: () => (S.user ? S.user.uid : null), isMember: () => S.member, isAdmin: () => S.admin };
@@ -42,7 +48,8 @@
     S.user = u && !u.isAnonymous ? u : null; S.member = false; S.admin = false; S.pend = []; S.membros = []; S.erro = null; S.pedidoEm = null;
     if (!S.user) { S.status = 'off'; draw(); return; }
     if (!S.user.emailVerified) { S.status = 'verificar'; draw(); return; } // conta por e-mail e senha: só depois de confirmar o e-mail
-    S.admin = isAdminEmail(S.user.email) && S.user.emailVerified !== false; S.status = 'checando';
+    S.admin = (await isAdminEmail(S.user.email)) && S.user.emailVerified !== false; S.status = 'checando';
+    if (!auth.currentUser || auth.currentUser.uid !== u.uid) return; // trocou de conta enquanto conferia
     try { const dono = localStorage.getItem('custodio-dono'); if (!dono) localStorage.setItem('custodio-dono', S.user.uid); S.podeEnviar = !dono || dono === S.user.uid; } catch (e) { S.podeEnviar = true; }
     draw();
     if (S.admin) { try { await FB.setDoc(FB.doc(db, P.membro(S.user.uid)), { nome: nome(), email: S.user.email, aprovadoEm: iso(), aprovadoPor: S.user.email, admin: true }, { merge: true }); } catch (e) { setErr(e); } watchAdmin(); }

@@ -1,5 +1,5 @@
 /* Custodio · sw.js — guarda o app neste aparelho para funcionar sem internet. Versão gerada no build. */
-const V = 'custodio-6ea3974bfb';
+const V = 'custodio-a6d8a5e8aa';
 const FILES = ["./", "assets/Ementa_CGC_2026-2.pdf", "assets/Lista_Exercicios_CGC_2026-2.pdf", "assets/Notas_de_Aula_CGC_v06-11-2026.pdf", "assets/slides0.jpg", "assets/slides1.jpg", "assets/slides2.jpg", "assets/slides3.jpg", "assets/slides4.jpg", "assets/slides5.jpg", "assets/slides6.jpg", "assets/slides7.jpg", "assets/slides8.jpg", "cloud-config.js", "cloud.js", "core.js", "data/lista.json", "data/notas.json", "data/resolucoes.json", "ex.js", "folder.js", "fonts/manrope-latin-400-normal.woff2", "fonts/manrope-latin-500-normal.woff2", "fonts/manrope-latin-600-normal.woff2", "fonts/manrope-latin-700-normal.woff2", "fonts/manrope-latin-800-normal.woff2", "home-c.js", "icons/icon-180.png", "icons/icon-192.png", "icons/icon-32.png", "icons/icon-512.png", "icons/icon.svg", "icons/maskable-512.png", "index.html", "io.js", "manifest.webmanifest", "pwa.js", "runtime.js", "solvers.js", "styles.css", "vendor/fb.js", "views.js", "wizard.js"];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(V).then((c) => c.addAll(FILES))); });
 self.addEventListener('activate', (e) => {

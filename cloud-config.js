@@ -1,7 +1,14 @@
-/* Custodio · configuração da nuvem (Firebase). Estes dados de configuração web são públicos por natureza:
+/* Custodio · configuração da nuvem (Firebase, projeto imc2026 reaproveitado para o Custodio). Estes dados de configuração web são públicos por natureza:
    quem protege os dados são as regras de segurança do Firestore. */
 window.CUSTODIO_CLOUD = {
-  firebase: null, // nuvem desligada nesta versão: falta ativar as regras e o login no Firebase
+  firebase: {
+    apiKey: 'AIzaSyC3w_8r7PZoLc5kjajRoIxhkcfo0JfpRYk',
+    authDomain: 'imc2026.firebaseapp.com',
+    projectId: 'imc2026',
+    storageBucket: 'imc2026.firebasestorage.app',
+    messagingSenderId: '974305038776',
+    appId: '1:974305038776:web:34eda2fef84162ea2d3f4d',
+  },
   turma: 'cgc2026',
-  admins: ['__admin_email__'],
+  admins: ['sha256:400579b717fe5f337aabfa9c2421e99fbe488391156cf1b1657fcc2ac343af7b'],
 };
