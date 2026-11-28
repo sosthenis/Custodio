@@ -29,7 +29,7 @@
         <div class="cx-bv-c"><h3>Fique por dentro</h3><p>Todo dia às 6h45, um boletim curto com notícias de custos e finanças do Brasil, o que a turma publicou e um recado do Custódio.</p>
           ${window.CUA && CUA.ativo() ? `<div class="cx-bv-opt"><button type="button" class="cx-btn sm ${insc === 'sim' ? 'blue' : 'ghost'}" data-bv-email="1">${insc === 'sim' ? 'Inscrito' : 'Quero receber por e-mail'}</button></div>` : '<p class="cx-foot">Os e-mails ainda estão sendo ligados. A inscrição aparece no cartão do boletim, no Início.</p>'}
           <p class="cx-foot" style="margin-top:8px">Para acompanhar o uso, o Custodio registra seus acessos (data, hora e tipo de aparelho) para o administrador da turma. O que você estuda e escreve não entra nesse registro.</p></div>
-        <div class="cx-bv-c cx-wide2 cx-bv-cred"><h3>Uma iniciativa da própria turma</h3><p>O Custodio é uma iniciativa inovadora de <b>Sosthenis de Lima Timóteo</b> (@Sosthenis), engenheiro da COGERH e colega de mestrado: ideia, design e curadoria dele, construção com apoio de IA (Claude). Material de estudo, não oficial dos professores.</p></div>
+        <div class="cx-bv-c cx-wide2 cx-bv-cred"><h3>Uma iniciativa da própria turma</h3><p>O Custodio é uma iniciativa inovadora de <b>Sosthenis de Lima Timóteo</b> (@Sosthenis), engenheiro da COGERH e colega de mestrado: ideia, design e curadoria dele. Material de estudo, não oficial dos professores.</p></div>
       </div>
       <div class="cx-wiz-nav"><span class="cx-foot">Você pode rever esta tela em Início → Leve no celular e no computador.</span><button type="button" class="cx-btn blue" data-bv-fechar>Começar</button></div>
     </div>`;

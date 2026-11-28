@@ -143,7 +143,7 @@ function boletimDiario() {
       const n = JSON.parse(r.getContentText());
       if (n && n.data === fmt(agora(), 'yyyy-MM-dd') && Array.isArray(n.itens) && n.itens.length) {
         noticias = '<ul>' + n.itens.slice(0, 8).map((x) => '<li style="margin-bottom:10px"><b>' + (/^https:\/\//i.test(x.url || '') ? '<a href="' + esc(x.url) + '">' + esc(x.titulo) + '</a>' : esc(x.titulo)) + '</b><br>' + esc(x.resumo || '') +
-          (x.custos ? '<br><i>Para custos:</i> ' + esc(x.custos) : '') + '<br><span style="color:#5B6A86;font-size:13px">' + esc(x.fonte || '') + '</span></li>').join('') + '</ul><p style="color:#5B6A86;font-size:13px">Resumos feitos por IA (Claude) a partir das fontes indicadas. Confira na fonte antes de citar.</p>';
+          (x.custos ? '<br><i>Para custos:</i> ' + esc(x.custos) : '') + '<br><span style="color:#5B6A86;font-size:13px">' + esc(x.fonte || '') + '</span></li>').join('') + '</ul><p style="color:#5B6A86;font-size:13px">Resumos a partir das fontes indicadas. Confira na fonte antes de citar.</p>';
       }
     }
   } catch (err) { /* sem notícias hoje */ }
@@ -189,7 +189,7 @@ function emailBoasVindas(u) {
     '<h3>Links úteis</h3><ul><li><a href="https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/custos">Custos no setor público (Tesouro Nacional)</a></li><li><a href="https://anaiscbc.emnuvens.com.br">Anais do Congresso Brasileiro de Custos</a></li><li><a href="https://www.gov.br/ana/pt-br/assuntos/seguranca-hidrica/pisf/estudos-sobre-o-pisf/copy_of_Produto3.pdf">Contabilidade gerencial da operação dos sistemas hídricos (ANA, PISF)</a></li></ul>' +
     '<p>Quer receber o boletim diário (6h45) com notícias de custos e finanças e as novidades da turma? No app, abra o cartão <b>Boletim do Custodio</b>, no Início, e toque em <b>Quero receber</b>.</p>' +
     '<p><a href="' + esc(c.app) + '" style="display:inline-block;background:#0A2E7A;color:#fff;padding:12px 18px;border-radius:12px;text-decoration:none;font-weight:bold">Abrir o Custodio</a></p>' +
-    '<p style="color:#5B6A86;font-size:13px">O Custodio é uma iniciativa inovadora de Sosthenis de Lima Timóteo (@Sosthenis), engenheiro da COGERH e colega de mestrado, construída com apoio de IA (Claude). Material de estudo, não oficial dos professores. Para acompanhar o uso, o app registra seus acessos (data, hora e tipo de aparelho).</p></div>';
+    '<p style="color:#5B6A86;font-size:13px">O Custodio é uma iniciativa inovadora de Sosthenis de Lima Timóteo (@Sosthenis), engenheiro da COGERH e colega de mestrado. Material de estudo, não oficial dos professores. Para acompanhar o uso, o app registra seus acessos (data, hora e tipo de aparelho).</p></div>';
 }
 function montarBoletim(hoje, noticias, ev, recado, app) {
   const evHtml = ev.length ? '<h2 style="font-size:18px;color:#0A2E7A">Na turma</h2><ul>' + ev.map((r) => '<li>' + esc(r.autor) + (r.tipo === 'solucao' ? ' compartilhou uma solução' : r.tipo === 'mural' ? ' publicou no mural' : r.tipo === 'resposta' ? ' respondeu uma dúvida' : ' publicou') + (r.titulo ? ': <i>' + esc(r.titulo) + '</i>' : '') + '</li>').join('') + '</ul>' : '';

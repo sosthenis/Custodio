@@ -74,8 +74,8 @@
     const itens = not && Array.isArray(not.itens) ? not.itens.filter((x) => x && x.titulo) : [];
     let h;
     if (!not) h = '<p class="cu-foot">Carregando as notícias…</p>';
-    else if (!itens.length) h = '<p>O primeiro boletim sai às 6h45: notícias curtas de custos e finanças do Brasil, escolhidas e resumidas pelo Claude todos os dias.</p>';
-    else h = `<p class="cu-foot">${esc(dataBR(not.data))} · resumos feitos por IA (Claude) a partir das fontes indicadas; confira na fonte antes de citar.</p><div class="cx-bol"><ul class="cx-not">${itens.slice(0, 8).map((x) => `<li><b>${https(x.url) ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.titulo)}</a>` : esc(x.titulo)}</b>${x.resumo ? `<p>${esc(x.resumo)}</p>` : ''}${x.custos ? `<p class="cx-not-c"><b>Para custos:</b> ${esc(x.custos)}</p>` : ''}<span class="cx-foot">${esc(x.fonte || '')}${x.data ? ' · ' + esc(dataBR(x.data)) : ''}</span></li>`).join('')}</ul></div>`;
+    else if (!itens.length) h = '<p>O primeiro boletim sai às 6h45: notícias curtas de custos e finanças do Brasil, selecionadas e resumidas todos os dias.</p>';
+    else h = `<p class="cu-foot">${esc(dataBR(not.data))} · resumos a partir das fontes indicadas; confira na fonte antes de citar.</p><div class="cx-bol"><ul class="cx-not">${itens.slice(0, 8).map((x) => `<li><b>${https(x.url) ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.titulo)}</a>` : esc(x.titulo)}</b>${x.resumo ? `<p>${esc(x.resumo)}</p>` : ''}${x.custos ? `<p class="cx-not-c"><b>Para custos:</b> ${esc(x.custos)}</p>` : ''}<span class="cx-foot">${esc(x.fonte || '')}${x.data ? ' · ' + esc(dataBR(x.data)) : ''}</span></li>`).join('')}</ul></div>`;
     el.innerHTML = h + opt; ligar(el);
   });
   function ligar(el) { el.querySelectorAll('[data-rec]').forEach((b) => (b.onclick = async () => { b.disabled = true; const r = await CUA.inscrever(b.dataset.rec === '1'); b.disabled = false; CU.say(r && r.ok ? (b.dataset.rec === '1' ? 'Pronto: você vai receber os e-mails do Custodio.' : 'Você não vai mais receber os e-mails.') : 'Não consegui salvar agora. Tente de novo.', r && r.ok ? 'ok' : 'bad'); dash.draw('boletim'); })); }

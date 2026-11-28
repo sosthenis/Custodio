@@ -7,7 +7,7 @@ Aplicativo de estudo da disciplina **Controle e Gestão de Custos** (EHP714-A) d
 ## O que tem
 
 - **Exercícios:** as 21 questões da lista com enunciado original, resolução comentada, simulador, teste rápido e modo estudo.
-- **Exercícios complementares:** 20 questões a mais (6 fáceis, 8 médias e 6 difíceis) sobre os assuntos que a lista não trabalha, com gabarito comentado, na mesma aba (botão *Complementares*). Feitas no Custodio com apoio de IA a partir das Notas de Aula; não fazem parte da lista dos professores. PDF e Word em *Início → Material da disciplina*.
+- **Exercícios complementares:** 20 questões a mais (6 fáceis, 8 médias e 6 difíceis) sobre os assuntos que a lista não trabalha, com gabarito comentado, na mesma aba (botão *Complementares*). Feitas no Custodio a partir das Notas de Aula; não fazem parte da lista dos professores. PDF e Word em *Início → Material da disciplina*.
 - **Soluções:** as resoluções da lista e tudo o que você resolver com as calculadoras ou trouxer de uma LLM.
 - **Teoria:** os 87 slides das Notas de Aula, com busca, e os documentos de teoria que você importar.
 - **Disciplina:** ementa, plano de aula e bibliografia com links.

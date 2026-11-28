@@ -287,7 +287,7 @@ const SIM = {
     const nL = CU.parse('lista').rows.length, nC = CU.parse('complementares').rows.length;
     const bt = (k, nome, n) => `<button type="button" class="${serie === k ? 'on' : ''}" data-serie="${k}" aria-pressed="${serie === k}"><span>${nome}</span>${n ? `<span class="n">${n} questões</span>` : ''}</button>`;
     let h = `<div class="cu-serie" role="group" aria-label="Qual série de exercícios">${bt('lista', 'Lista dos professores', nL)}${bt('comp', 'Complementares', nC)}</div>`;
-    if (serie === 'comp') h += `<p class="cu-serie-nota">Feitos no Custodio com apoio de IA, a partir das Notas de Aula. Não fazem parte da lista dos professores. Exercícios: <a href="${CU.A.compPdf}" target="_blank" rel="noopener">PDF</a> · <a href="${CU.A.compDocx}" download>Word</a>. Gabarito: <a href="${CU.A.gabPdf}" target="_blank" rel="noopener">PDF</a> · <a href="${CU.A.gabDocx}" download>Word</a>.</p>`;
+    if (serie === 'comp') h += `<p class="cu-serie-nota">Feitos no Custodio a partir das Notas de Aula. Não fazem parte da lista dos professores. Exercícios: <a href="${CU.A.compPdf}" target="_blank" rel="noopener">PDF</a> · <a href="${CU.A.compDocx}" download>Word</a>. Gabarito: <a href="${CU.A.gabPdf}" target="_blank" rel="noopener">PDF</a> · <a href="${CU.A.gabDocx}" download>Word</a>.</p>`;
     if (L.status !== 'ok') h += `<p class="cu-foot">${CU.statusMsg(L.status, serie === 'comp' ? 'os exercícios complementares' : 'a lista')}</p>`;
     else {
       const P = CU.progresso();
@@ -304,7 +304,7 @@ const SIM = {
     if (CU.serieOf(x.code) === 'comp') {
       // complementares: parágrafos e tabelas na ordem do enunciado
       const body = (x.partes || []).map((p) => (p.t === 'table' ? CU.tableHTML({ caption: p.caption, head: p.head, rows: p.rows }) : `<p>${esc(p.text)}</p>`)).join('');
-      return `<div class="cu-enun-partes">${body}</div>${its}<p class="cu-foot" style="margin-top:6px">Exercício complementar, p. ${esc(x.pagina)} do PDF · <a href="${CU.A.compPdf}#page=${esc(x.pagina)}" target="_blank" rel="noopener">abrir o PDF</a> · <a href="${CU.A.compDocx}" download>Word</a>. Feito no Custodio com apoio de IA a partir das Notas de Aula; não é da lista dos professores.</p>`;
+      return `<div class="cu-enun-partes">${body}</div>${its}<p class="cu-foot" style="margin-top:6px">Exercício complementar, p. ${esc(x.pagina)} do PDF · <a href="${CU.A.compPdf}#page=${esc(x.pagina)}" target="_blank" rel="noopener">abrir o PDF</a> · <a href="${CU.A.compDocx}" download>Word</a>. Feito no Custodio a partir das Notas de Aula; não é da lista dos professores.</p>`;
     }
     const tbs = (x.tabelas || []).map((t) => CU.tableHTML({ caption: t.caption, head: t.head, rows: t.rows, foot: t.foot })).join('<div style="height:10px"></div>');
     return `<p>${esc(x.enunciado)}</p>${tbs}${its}${x.errata ? `<p class="cu-foot" style="margin-top:8px"><b>Errata do enunciado:</b> ${esc(x.errata)}</p>` : ''}<p class="cu-foot" style="margin-top:6px">Texto original da Lista de Exercícios, p. ${esc(x.pagina)} · <a href="${CU.A.listaPdf}#page=${esc(x.pagina)}" target="_blank" rel="noopener">abrir o PDF</a></p>`;
@@ -327,7 +327,7 @@ const SIM = {
     const crumb = comp ? `Complementares · Bloco ${esc(x.bloco)} · ${esc(blk ? blk[1] : '')} · ${esc(x.nivel)}${x.slides ? ' · slides ' + esc(x.slides) : ''}` : `Bloco ${esc(x.bloco)} · ${esc(blk ? blk[1] : '')}`;
     const prev = i > 0 ? ORD[i - 1] : '', next = i >= 0 && i < ORD.length - 1 ? ORD[i + 1] : '';
     el.innerHTML = `<div class="cu-crumb">${crumb}</div>
-      <div class="cu-xh" id="questao"><span class="code">${esc(short(code))}</span><h2>${esc(x.titulo)}</h2>${comp ? '<span class="cu-chip" title="Feito no Custodio com apoio de IA; não é da lista dos professores">complementar · não oficial</span>' : ''}${r.confirmar ? `<span class="cu-chip warn" title="${esc(r.confirmar)}">confirmar com os professores</span>` : ''}</div>
+      <div class="cu-xh" id="questao"><span class="code">${esc(short(code))}</span><h2>${esc(x.titulo)}</h2>${comp ? '<span class="cu-chip" title="Feito no Custodio; não é da lista dos professores">complementar · não oficial</span>' : ''}${r.confirmar ? `<span class="cu-chip warn" title="${esc(r.confirmar)}">confirmar com os professores</span>` : ''}</div>
       <section class="cu-card cu-pad cu-enun" data-source="${CU.SERIES[serie].L}" data-where="code=${encodeURIComponent(code)}" data-field="enunciado"><div class="cu-sec-h">Enunciado</div>${CU.enunHTML(x)}</section>
       ${aside ? `<div class="cu-grid2"><div>${solSec}</div><div class="cu-aside">${aside}</div></div>` : `<div style="margin-top:16px">${solSec}</div>`}
       <div class="cu-xnav"><button type="button" class="cu-btn cu-ghost" data-nav="${esc(prev)}" ${prev ? '' : 'disabled'}>‹ ${prev ? esc(short(prev)) : 'início'}</button>
@@ -401,7 +401,7 @@ const SIM = {
     codes.forEach((c, k) => {
       const { x, r, serie } = CU.exItem(c); if (!x || !r) return; const comp = serie === 'comp';
       if (k > 0) pdf.newPage(); pdf.h1((comp ? 'Exercício complementar ' + short(c) : c) + ' · ' + x.titulo);
-      if (comp) pdf.small('Exercícios complementares à Lista de Exercícios · Controle e Gestão de Custos (EHP714-A) · PPAC-PROF/UFC · Turma COGERH 2026.2 · Nível ' + String(x.nivel || '').toLowerCase() + (x.slides ? ' · slides de referência: ' + x.slides : '') + '. Feito no Custodio com apoio de IA (Claude) a partir das Notas de Aula; não é da lista dos professores, e a resolução não é gabarito oficial.');
+      if (comp) pdf.small('Exercícios complementares à Lista de Exercícios · Controle e Gestão de Custos (EHP714-A) · PPAC-PROF/UFC · Turma COGERH 2026.2 · Nível ' + String(x.nivel || '').toLowerCase() + (x.slides ? ' · slides de referência: ' + x.slides : '') + '. Feito no Custodio a partir das Notas de Aula; não é da lista dos professores, e a resolução não é gabarito oficial.');
       pdf.h2(comp ? 'Enunciado' : 'Enunciado (original)');
       if (comp) (x.partes || []).forEach((p) => { if (p.t === 'table') pdf.table(p.head, p.rows, p.caption); else pdf.text(p.text); });
       else { pdf.text(x.enunciado); (x.tabelas || []).forEach((t) => { pdf.table(t.head, t.rows, t.caption); if (t.foot) pdf.small(t.foot); }); }
