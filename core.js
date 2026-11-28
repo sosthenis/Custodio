@@ -2,8 +2,10 @@
 (function () {
   const CU = window.CU = window.CU || {};
   CU.A = { listaPdf: 'assets/Lista_Exercicios_CGC_2026-2.pdf', notasPdf: 'assets/Notas_de_Aula_CGC_v06-11-2026.pdf', ementaPdf: 'assets/Ementa_CGC_2026-2.pdf',
+    compPdf: 'assets/Exercicios_Complementares_CGC_2026-2.pdf', compDocx: 'assets/Exercicios_Complementares_CGC_2026-2.docx',
+    gabPdf: 'assets/Gabarito_Exercicios_Complementares_CGC_2026-2.pdf', gabDocx: 'assets/Gabarito_Exercicios_Complementares_CGC_2026-2.docx',
     sprites: ['assets/slides0.jpg', 'assets/slides1.jpg', 'assets/slides2.jpg', 'assets/slides3.jpg', 'assets/slides4.jpg', 'assets/slides5.jpg', 'assets/slides6.jpg', 'assets/slides7.jpg', 'assets/slides8.jpg'] };
-  CU.state = { tab: 'inicio', ex: 'I.1', study: false, msg: null, slide: 1, teoDoc: null, sol: null, seen: {}, imp: null, art: 'antes', solNova: null };
+  CU.state = { tab: 'inicio', ex: 'I.1', exLast: { lista: 'I.1', comp: 'C-I.1' }, study: false, msg: null, slide: 1, teoDoc: null, sol: null, seen: {}, imp: null, art: 'antes', solNova: null };
   try { const s = JSON.parse(localStorage.getItem('custodio-seen') || '{}'); if (s && typeof s === 'object') CU.state.seen = s; } catch (e) { /* sem armazenamento local */ }
 
   // ---------- utilidades
@@ -15,7 +17,7 @@
   CU.hoje = () => new Date().toLocaleDateString('pt-BR');
   CU.when = (iso) => { try { return new Date(iso).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' }); } catch (e) { return ''; } };
   const memo = new Map();
-  const JSONF = ['tabelas', 'itens', 'blocos', 'quiz'];
+  const JSONF = ['tabelas', 'itens', 'blocos', 'quiz', 'partes'];
   CU.parse = (id) => {
     const d = dash.data(id); if (d.status !== 'ok' || !Array.isArray(d.data)) return { status: d.status, rows: [], message: d.message };
     const m = memo.get(id); if (m && m.src === d.data) return m.out;
@@ -25,6 +27,13 @@
   CU.byCode = (id) => { const p = CU.parse(id); const m = {}; p.rows.forEach((r) => { if (r.code) m[r.code] = r; }); return m; };
   CU.ORDER = ['I.1', 'I.2', 'II.1', 'II.2', 'III.1', 'III.2', 'IV.1', 'IV.2', 'V.1', 'V.2', 'V.3', 'V.4', 'V.5', 'V.6', 'V.7', 'VI.1', 'VII.1', 'VII.2', 'VII.3', 'VII.4', 'VII.5'];
   CU.BLOCOS = [['I', 'Introdução'], ['II', 'Métodos de custeamento'], ['III', 'Formação de preço de venda'], ['IV', 'Análise custo/volume/lucro'], ['V', 'Decisões especiais'], ['VI', 'Contabilidade divisional'], ['VII', 'Custo padrão e análise das variações']];
+  // duas séries de questões: a lista dos professores e os exercícios complementares (código "C-I.1")
+  CU.SERIES = { lista: { L: 'lista', R: 'resolucoes', nome: 'Lista dos professores' }, comp: { L: 'complementares', R: 'complementares_res', nome: 'Complementares' } };
+  CU.serieOf = (code) => (String(code || '').startsWith('C-') ? 'comp' : 'lista');
+  CU.codeLabel = (code) => (CU.serieOf(code) === 'comp' ? 'Compl. ' + String(code).slice(2) : String(code || ''));
+  CU.exItem = (code) => { const serie = CU.serieOf(code), s = CU.SERIES[serie]; return { x: CU.byCode(s.L)[code], r: CU.byCode(s.R)[code], serie }; };
+  CU.orderOf = (serie) => (serie === 'comp' ? CU.parse('complementares').rows.map((r) => r.code) : CU.ORDER);
+  CU.blocosOf = (serie) => (serie === 'comp' ? [...new Map(CU.parse('complementares').rows.map((r) => [r.bloco, r.blocoNome])).entries()] : CU.BLOCOS);
   CU.statusMsg = (st, what) => st === 'loading' ? 'Carregando ' + what + '…' : st === 'error' ? 'Não foi possível carregar ' + what + '.' : st === 'connect' || st === 'declined' ? 'Aguardando permissão para ler ' + what + '.' : '—';
 
   // ---------- mensagens
@@ -56,7 +65,7 @@
     try { dash.setLink(id); } catch (e) { /* sem link */ }
   };
   document.querySelectorAll('.cu-tab').forEach((b) => b.addEventListener('click', () => { CU.openTab(b.dataset.tab); const t = document.getElementById('cu-app'); if (t && t.scrollIntoView) t.scrollIntoView({ block: 'start' }); }));
-  CU.goEx = (code) => { CU.state.ex = code; CU.openTab('exercicios'); dash.draw('ex-main'); dash.draw('ex-rail'); };
+  CU.goEx = (code) => { CU.state.ex = code; CU.state.exLast[CU.serieOf(code)] = code; CU.openTab('exercicios'); dash.draw('ex-main'); dash.draw('ex-rail'); };
   { const h = (location.hash || '').slice(1); if (TABS.includes(h)) CU.openTab(h); }
   let printState = null;
   window.addEventListener('beforeprint', () => { printState = [...document.querySelectorAll('.cu-sec')].map((s) => s.hidden); document.querySelectorAll('.cu-sec').forEach((s) => { s.hidden = false; }); });
@@ -82,6 +91,8 @@
       case 'ans': return `<div class="cu-box" data-kind="ans"><b class="lb">Resposta</b>${CU.esc(b.text)}</div>`;
       case 'note': return `<div class="cu-box note" data-kind="note"><b class="lb">Nota</b>${CU.esc(b.text)}</div>`;
       case 'txt': return `<div class="cu-teo-text">${CU.esc(b.text)}</div>`;
+      case 'h': return `<h4 class="cu-subh">${CU.esc(b.text)}</h4>`;
+      case 'calc': return `<div class="cu-calc">${CU.esc(b.text)}</div>`;
     }
     return '';
   };
@@ -91,6 +102,7 @@
       if (b.t === 'p') pdf.text(b.text); else if (b.t === 'eq') pdf.eq(CU.eqText(b.parts)); else if (b.t === 'table') { pdf.table(b.head, b.rows, b.caption); if (b.source) pdf.small(b.source); }
       else if (b.t === 'bul') b.items.forEach((i) => pdf.text('• ' + i, { indent: 8 })); else if (b.t === 'ans') pdf.box('Resposta', b.text); else if (b.t === 'note') pdf.box('Nota', b.text, 'note'); else if (b.t === 'txt') pdf.text(b.text);
       else if (b.t === 'img') pdf.small('[Gráfico: ' + (b.caption || '') + ' — veja no Custodio]');
+      else if (b.t === 'h') pdf.text(b.text, { bold: true, gap: 2 }); else if (b.t === 'calc') pdf.eq(b.text);
     });
   };
 
@@ -150,7 +162,7 @@
   // ---------- resumo da página inicial (cálculo rastreável)
   dash.calc('estudo', {
     inputs: ['progresso', 'lista', 'solucoes', 'importados'], title: 'Resumo do estudo', description: 'Questões marcadas como estudadas, total da lista, soluções salvas e documentos importados.',
-    fn: (progresso, lista, solucoes, importados) => [{ estudadas: (progresso || []).filter((r) => r.estudada === true).length, total: (lista || []).length, solucoes: (solucoes || []).length, importados: (importados || []).length }],
+    fn: (progresso, lista, solucoes, importados) => [{ estudadas: (progresso || []).filter((r) => r.estudada === true && (lista || []).some((x) => x.code === r.id)).length, total: (lista || []).length, solucoes: (solucoes || []).length, importados: (importados || []).length }],
   });
   ['estudadas', 'total', 'solucoes', 'importados'].forEach((k) => dash.draw('n-' + k, (el) => {
     const d = dash.data('estudo'); if (d.status === 'loading') { el.textContent = '—'; return; } el.classList.remove('dash-skeleton');

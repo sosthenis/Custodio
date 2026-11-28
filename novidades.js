@@ -6,6 +6,7 @@
   const KEY = 'custodio-novidades', KEY_APP = 'custodio-novid-app';
   // novidades do próprio app (a mais nova primeiro). Cada versão nova acrescenta uma linha aqui.
   const APP = [
+    { id: 'app:2026-11-28-complementares', titulo: '20 exercícios complementares', texto: 'Na aba Exercícios, escolha "Complementares": 20 questões novas (6 fáceis, 8 médias e 6 difíceis) com gabarito comentado, feitas no Custodio com apoio de IA a partir das Notas de Aula. Não fazem parte da lista dos professores. PDF e Word em Início → Material da disciplina.' },
     { id: 'app:2026-11-28', titulo: 'Custodio de cara nova', texto: 'Alerta de novidades no ícone, boas-vindas, mural dos professores com tira-dúvidas, missões em forma de história e o Custódio conversando com você. O boletim diário por e-mail chega em breve.' },
   ];
   const ler = () => { try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch (e) { return []; } };

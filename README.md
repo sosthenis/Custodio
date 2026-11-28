@@ -7,6 +7,7 @@ Aplicativo de estudo da disciplina **Controle e Gestão de Custos** (EHP714-A) d
 ## O que tem
 
 - **Exercícios:** as 21 questões da lista com enunciado original, resolução comentada, simulador, teste rápido e modo estudo.
+- **Exercícios complementares:** 20 questões a mais (6 fáceis, 8 médias e 6 difíceis) sobre os assuntos que a lista não trabalha, com gabarito comentado, na mesma aba (botão *Complementares*). Feitas no Custodio com apoio de IA a partir das Notas de Aula; não fazem parte da lista dos professores. PDF e Word em *Início → Material da disciplina*.
 - **Soluções:** as resoluções da lista e tudo o que você resolver com as calculadoras ou trouxer de uma LLM.
 - **Teoria:** os 87 slides das Notas de Aula, com busca, e os documentos de teoria que você importar.
 - **Disciplina:** ementa, plano de aula e bibliografia com links.
@@ -21,7 +22,7 @@ Na primeira visita, um assistente de 4 ou 5 passos ajuda a:
 1. entrar na conta da turma (e-mail e senha ou Google);
 2. instalar o app (ícone na área de trabalho, no menu Iniciar ou na tela do celular);
 3. baixar todo o conteúdo para usar sem internet;
-4. no Chrome ou no Edge do computador e no Chrome do Android: escolher uma pasta, onde o app grava os 3 PDFs da disciplina, as exportações e uma cópia de segurança diária;
+4. no Chrome ou no Edge do computador e no Chrome do Android: escolher uma pasta, onde o app grava os 3 PDFs da disciplina, os 2 dos exercícios complementares, as exportações e uma cópia de segurança diária;
 5. revisar o que ficou pronto.
 
 Dá para pular qualquer passo e voltar depois em **Início → Leve no celular e no computador → Configurar este aparelho**.

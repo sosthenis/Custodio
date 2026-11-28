@@ -511,3 +511,21 @@ html, body { background: #F2F5FC; }
 .cx-not li { display: grid; gap: 3px; }
 .cx-not p { margin: 0; color: #3B4A66; font-size: 14.5px; }
 .cx-not-c { background: #FFF8E6; border-radius: 8px; padding: 4px 8px; }
+
+/* exercícios complementares: série na aba Exercícios, subtítulos e linhas de cálculo da resolução, arquivos extras */
+.cu-serie { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; margin: 0 0 6px; border-radius: 12px; background: var(--cg-soft); }
+.cu-rail .cu-serie button { justify-content: center; text-align: center; padding: 7px 6px; font-size: 13px; font-weight: 700; line-height: 1.2; color: var(--cg-ink); border-radius: 9px; white-space: normal; }
+.cu-rail .cu-serie button { flex-direction: column; gap: 2px; }
+.cu-serie .n { font-size: 11.5px; font-weight: 600; opacity: .75; }
+.cu-rail .cu-serie button.on { background: var(--cg-blue); color: #fff; }
+.cu-serie-nota { font-size: 12.5px; color: var(--cg-muted); margin: 6px 8px 2px; line-height: 1.45; }
+.cu-serie-nota a { color: var(--cg-blue); font-weight: 600; }
+.cu-nv { flex: none; font-size: 11px; font-weight: 700; color: var(--cg-muted); border: 1px solid var(--cg-line); border-radius: 6px; padding: 0 5px; line-height: 16px; }
+.cu-rail button.on .cu-nv { color: #fff; border-color: rgba(255, 255, 255, .55); }
+.cu-enun-partes > * + * { margin-top: 10px; }
+.cu-subh { font-size: 15px; font-weight: 700; margin: 14px 0 6px; color: var(--cg-ink); }
+.cu-calc { background: #EEF2FD; border-radius: 12px; padding: 9px 14px; margin: 8px 0; font-variant-numeric: tabular-nums; line-height: 1.55; overflow-wrap: anywhere; }
+.cx-files li { display: flex; gap: 8px; align-items: stretch; }
+.cx-files li > a:first-child { flex: 1; min-width: 0; }
+.cx-files a.cx-alt { flex: none; font-size: 13px; color: #1F4FD6; padding: 8px 12px; }
+.cx-files-h { margin: 14px 0 8px; font-size: 13px; font-weight: 700; color: #5B6A86; }

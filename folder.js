@@ -17,7 +17,7 @@
 
   async function material() {
     let n = 0;
-    for (const [u, nome] of [[CU.A.listaPdf, 'Lista de Exercícios.pdf'], [CU.A.notasPdf, 'Notas de Aula.pdf'], [CU.A.ementaPdf, 'Ementa e plano de aula.pdf']]) {
+    for (const [u, nome] of [[CU.A.listaPdf, 'Lista de Exercícios.pdf'], [CU.A.notasPdf, 'Notas de Aula.pdf'], [CU.A.ementaPdf, 'Ementa e plano de aula.pdf'], [CU.A.compPdf, 'Exercícios complementares (Custodio).pdf'], [CU.A.gabPdf, 'Gabarito dos exercícios complementares (Custodio).pdf']]) {
       try { const r = await fetch(u); if (!r.ok) continue; await gravar(SUB.mat, nome, await r.blob()); n++; } catch (e) { console.warn('[Custodio] material na pasta:', e); }
     }
     return n;
@@ -36,7 +36,7 @@
     const h = await window.showDirectoryPicker({ id: 'custodio', mode: 'readwrite', startIn: 'documents' });
     if ((await perm(h, true)) !== 'granted') throw new Error('a permissão para gravar na pasta foi negada.');
     dir = h; estado = 'ok'; aviso = ''; await CUR.kvSet('pasta', h);
-    await gravarEm(h, 'LEIA-ME.txt', 'Pasta do Custodio (Controle e Gestão de Custos, PPAC-PROF/UFC).\n\n' + SUB.mat + ': PDFs originais da disciplina.\n' + SUB.exp + ': PDFs que você exporta no app.\n' + SUB.bak + ': uma cópia por dia dos seus dados (as 14 mais recentes). Para restaurar, use Importar e exportar → Importar arquivo do Custodio.\n');
+    await gravarEm(h, 'LEIA-ME.txt', 'Pasta do Custodio (Controle e Gestão de Custos, PPAC-PROF/UFC).\n\n' + SUB.mat + ': PDFs originais da disciplina e os dos exercícios complementares do Custodio (material de estudo, não oficial).\n' + SUB.exp + ': PDFs que você exporta no app.\n' + SUB.bak + ': uma cópia por dia dos seus dados (as 14 mais recentes). Para restaurar, use Importar e exportar → Importar arquivo do Custodio.\n');
     await sub(SUB.exp); const n = await material(); await backup(true); draw();
     return { nome: h.name, pdfs: n };
   }

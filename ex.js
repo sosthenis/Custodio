@@ -278,89 +278,114 @@ const SIM = {
   CU.simDefaults = (code) => { const v = {}; SIM[code].inputs.forEach((i) => (v[i.id] = i.v)); return v; };
   const esc = CU.esc;
 
-  // ---------- trilho de questões
+  // ---------- trilho de questões (duas séries: lista dos professores e exercícios complementares)
+  const NV = { 'Fácil': 'F', 'Médio': 'M', 'Difícil': 'D' };
+  const short = (code) => (CU.serieOf(code) === 'comp' ? String(code).slice(2) : code);
+  const goCode = (code) => { CU.state.ex = code; CU.state.exLast[CU.serieOf(code)] = code; dash.draw('ex-main'); dash.draw('ex-rail'); };
   dash.draw('ex-rail', (el) => {
-    const L = CU.parse('lista'); if (L.status !== 'ok') { el.innerHTML = `<p class="cu-foot">${CU.statusMsg(L.status, 'a lista')}</p>`; return; }
-    const P = CU.progresso();
-    el.innerHTML = CU.BLOCOS.map(([b, nome]) => `<div class="gh">${b} · ${esc(nome)}</div>` + L.rows.filter((r) => r.bloco === b).map((r) => `<button type="button" class="${r.code === CU.state.ex ? 'on' : ''}" data-go="${esc(r.code)}" title="${esc(r.titulo)}"><span class="cu-cd">${esc(r.code)}</span><span class="tt">${esc(r.titulo)}</span><span class="cu-dot ${P[r.code] ? 'done' : CU.state.seen[r.code] ? 'seen' : ''}"></span></button>`).join('')).join('');
-    el.querySelectorAll('[data-go]').forEach((b) => (b.onclick = () => { CU.state.ex = b.dataset.go; dash.draw('ex-main'); dash.draw('ex-rail'); const m = document.querySelector('.cu-ex-main'); if (m && m.scrollIntoView) m.scrollIntoView({ block: 'start', behavior: 'smooth' }); }));
+    const serie = CU.serieOf(CU.state.ex), L = CU.parse(CU.SERIES[serie].L);
+    const nL = CU.parse('lista').rows.length, nC = CU.parse('complementares').rows.length;
+    const bt = (k, nome, n) => `<button type="button" class="${serie === k ? 'on' : ''}" data-serie="${k}" aria-pressed="${serie === k}"><span>${nome}</span>${n ? `<span class="n">${n} questões</span>` : ''}</button>`;
+    let h = `<div class="cu-serie" role="group" aria-label="Qual série de exercícios">${bt('lista', 'Lista dos professores', nL)}${bt('comp', 'Complementares', nC)}</div>`;
+    if (serie === 'comp') h += `<p class="cu-serie-nota">Feitos no Custodio com apoio de IA, a partir das Notas de Aula. Não fazem parte da lista dos professores. Exercícios: <a href="${CU.A.compPdf}" target="_blank" rel="noopener">PDF</a> · <a href="${CU.A.compDocx}" download>Word</a>. Gabarito: <a href="${CU.A.gabPdf}" target="_blank" rel="noopener">PDF</a> · <a href="${CU.A.gabDocx}" download>Word</a>.</p>`;
+    if (L.status !== 'ok') h += `<p class="cu-foot">${CU.statusMsg(L.status, serie === 'comp' ? 'os exercícios complementares' : 'a lista')}</p>`;
+    else {
+      const P = CU.progresso();
+      h += CU.blocosOf(serie).map(([b, nome]) => `<div class="gh">${b} · ${esc(nome)}</div>` + L.rows.filter((r) => r.bloco === b).map((r) => `<button type="button" class="${r.code === CU.state.ex ? 'on' : ''}" data-go="${esc(r.code)}" title="${esc(r.titulo + (r.nivel ? ' · ' + r.nivel : ''))}"><span class="cu-cd">${esc(short(r.code))}</span><span class="tt">${esc(r.titulo)}</span>${r.nivel ? `<span class="cu-nv" title="${esc(r.nivel)}">${NV[r.nivel] || ''}</span>` : ''}<span class="cu-dot ${P[r.code] ? 'done' : CU.state.seen[r.code] ? 'seen' : ''}"></span></button>`).join('')).join('');
+    }
+    el.innerHTML = h;
+    el.querySelectorAll('[data-serie]').forEach((b) => (b.onclick = () => { const sr = b.dataset.serie; if (sr !== serie) goCode(CU.state.exLast[sr] || (sr === 'comp' ? 'C-I.1' : 'I.1')); }));
+    el.querySelectorAll('[data-go]').forEach((b) => (b.onclick = () => { goCode(b.dataset.go); const m = document.querySelector('.cu-ex-main'); if (m && m.scrollIntoView) m.scrollIntoView({ block: 'start', behavior: 'smooth' }); }));
   });
 
-  // ---------- enunciado original
+  // ---------- enunciado
   CU.enunHTML = (x) => {
-    const tbs = (x.tabelas || []).map((t) => CU.tableHTML({ caption: t.caption, head: t.head, rows: t.rows, foot: t.foot })).join('<div style="height:10px"></div>');
     const its = (x.itens || []).length ? `<ul class="cu-itens">${x.itens.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>` : '';
+    if (CU.serieOf(x.code) === 'comp') {
+      // complementares: parágrafos e tabelas na ordem do enunciado
+      const body = (x.partes || []).map((p) => (p.t === 'table' ? CU.tableHTML({ caption: p.caption, head: p.head, rows: p.rows }) : `<p>${esc(p.text)}</p>`)).join('');
+      return `<div class="cu-enun-partes">${body}</div>${its}<p class="cu-foot" style="margin-top:6px">Exercício complementar, p. ${esc(x.pagina)} do PDF · <a href="${CU.A.compPdf}#page=${esc(x.pagina)}" target="_blank" rel="noopener">abrir o PDF</a> · <a href="${CU.A.compDocx}" download>Word</a>. Feito no Custodio com apoio de IA a partir das Notas de Aula; não é da lista dos professores.</p>`;
+    }
+    const tbs = (x.tabelas || []).map((t) => CU.tableHTML({ caption: t.caption, head: t.head, rows: t.rows, foot: t.foot })).join('<div style="height:10px"></div>');
     return `<p>${esc(x.enunciado)}</p>${tbs}${its}${x.errata ? `<p class="cu-foot" style="margin-top:8px"><b>Errata do enunciado:</b> ${esc(x.errata)}</p>` : ''}<p class="cu-foot" style="margin-top:6px">Texto original da Lista de Exercícios, p. ${esc(x.pagina)} · <a href="${CU.A.listaPdf}#page=${esc(x.pagina)}" target="_blank" rel="noopener">abrir o PDF</a></p>`;
   };
 
   // ---------- questão
   function render(el, m) {
-    const code = CU.state.ex, L = CU.byCode('lista'), R = CU.byCode('resolucoes'), x = L[code], r = R[code];
+    const code = CU.state.ex, { x, r, serie } = CU.exItem(code);
     if (!x || !r) { el.innerHTML = '<p class="cu-foot">Questão não encontrada.</p>'; return; }
     if (!CU.state.seen[code]) { CU.state.seen[code] = true; try { localStorage.setItem('custodio-seen', JSON.stringify(CU.state.seen)); } catch (e) { /* sem armazenamento */ } }
-    const i = CU.ORDER.indexOf(code), blk = CU.BLOCOS.find((b) => b[0] === x.bloco), sim = SIM[code], q = r.quiz || {};
-    const ctl = sim.inputs.map((inp) => inp.type === 'select'
+    const comp = serie === 'comp', ORD = CU.orderOf(serie), i = ORD.indexOf(code), blk = CU.blocosOf(serie).find((b) => b[0] === x.bloco), sim = SIM[code], q = r.quiz || {};
+    const ctl = !sim ? '' : sim.inputs.map((inp) => inp.type === 'select'
       ? `<label>${esc(inp.label)}<select class="dash-select" data-in="${inp.id}">${inp.opts.map((o, k) => `<option value="${k}" ${k == inp.v ? 'selected' : ''}>${esc(o)}</option>`).join('')}</select></label>`
       : `<label><span class="lr"><span>${esc(inp.label)}</span><span class="val" data-val="${inp.id}"></span></span><input type="range" data-in="${inp.id}" min="${inp.min}" max="${inp.max}" step="${inp.step}" value="${inp.v}" aria-label="${esc(inp.label)}"></label>`).join('');
-    const pres = `<div class="cu-presets">${(sim.presets || []).map((p, k) => `<button type="button" class="cu-btn cu-ghost cu-sm" data-preset="${k}">${esc(p.label)}</button>`).join('')}<button type="button" class="cu-btn cu-ghost cu-sm" data-preset="reset">Valores da lista</button></div>`;
+    const pres = !sim ? '' : `<div class="cu-presets">${(sim.presets || []).map((p, k) => `<button type="button" class="cu-btn cu-ghost cu-sm" data-preset="${k}">${esc(p.label)}</button>`).join('')}<button type="button" class="cu-btn cu-ghost cu-sm" data-preset="reset">Valores da lista</button></div>`;
     const qf = q.opts ? `<div class="cu-qrow">${q.opts.map((o, k) => `<label class="cu-opt"><input type="radio" name="qopt" value="${k}"> ${esc(o)}</label>`).join('')}</div>` : `<div class="cu-qrow"><input type="text" data-q="in" inputmode="decimal" autocomplete="off" placeholder="sua resposta${q.u ? ' (' + esc(q.u) + ')' : ''}" aria-label="Sua resposta"></div>`;
-    el.innerHTML = `<div class="cu-crumb">Bloco ${esc(x.bloco)} · ${esc(blk ? blk[1] : '')}</div>
-      <div class="cu-xh" id="questao"><span class="code">${esc(code)}</span><h2>${esc(x.titulo)}</h2>${r.confirmar ? `<span class="cu-chip warn" title="${esc(r.confirmar)}">confirmar com os professores</span>` : ''}</div>
-      <section class="cu-card cu-pad cu-enun" data-source="lista" data-where="code=${encodeURIComponent(code)}" data-field="enunciado"><div class="cu-sec-h">Enunciado</div>${CU.enunHTML(x)}</section>
-      <div class="cu-grid2"><div><section class="cu-card cu-pad" id="resolucao" data-source="resolucoes" data-where="code=${encodeURIComponent(code)}" data-field="blocos"><div class="cu-sec-h">Resolução</div><div class="cu-steps-ctl cu-hid" data-steps><span data-stepinfo></span><button type="button" class="cu-btn cu-sm" data-stepnext>Próximo passo</button><button type="button" class="cu-btn cu-ghost cu-sm" data-stepall>Mostrar tudo</button></div><div class="cu-sol" data-sol>${r.blocos.map(CU.blockHTML).join('')}</div>${r.confirmar ? `<div class="cu-box note" style="margin-top:12px"><b class="lb">Confirmar</b>${esc(r.confirmar)}</div>` : ''}</section></div>
-      <div class="cu-aside"><section class="cu-card cu-pad cu-sim" id="simulador"><h3>Simulador</h3><p class="lead">Começa com os dados da lista. Mexa nos controles e acompanhe.</p><div class="cu-ctl">${ctl}</div>${pres}<div class="cu-outs" data-outs></div><p class="cu-simnote" data-simnote></p><div class="cu-chart" data-simchart></div></section>
-      <section class="cu-card cu-pad cu-quiz" id="teste"><h3>Teste rápido</h3><form data-qform><p class="q">${esc(q.q || '')}</p>${qf}<div class="cu-qrow"><button class="cu-btn" type="submit">Conferir</button><button class="cu-btn cu-ghost" type="button" data-qshow>Ver resposta</button></div><div class="cu-fb" data-qfb aria-live="polite"></div></form></section></div></div>
-      <div class="cu-xnav"><button type="button" class="cu-btn cu-ghost" data-nav="${i > 0 ? CU.ORDER[i - 1] : ''}" ${i > 0 ? '' : 'disabled'}>‹ ${i > 0 ? esc(CU.ORDER[i - 1]) : 'início'}</button>
+    const solSec = `<section class="cu-card cu-pad" id="resolucao" data-source="${CU.SERIES[serie].R}" data-where="code=${encodeURIComponent(code)}" data-field="blocos"><div class="cu-sec-h">Resolução${comp ? ' <span class="cu-foot">(gabarito comentado, não oficial)</span>' : ''}</div><div class="cu-steps-ctl cu-hid" data-steps><span data-stepinfo></span><button type="button" class="cu-btn cu-sm" data-stepnext>Próximo passo</button><button type="button" class="cu-btn cu-ghost cu-sm" data-stepall>Mostrar tudo</button></div><div class="cu-sol" data-sol>${r.blocos.map(CU.blockHTML).join('')}</div>${r.confirmar ? `<div class="cu-box note" style="margin-top:12px"><b class="lb">Confirmar</b>${esc(r.confirmar)}</div>` : ''}</section>`;
+    const aside = (sim ? `<section class="cu-card cu-pad cu-sim" id="simulador"><h3>Simulador</h3><p class="lead">Começa com os dados da lista. Mexa nos controles e acompanhe.</p><div class="cu-ctl">${ctl}</div>${pres}<div class="cu-outs" data-outs></div><p class="cu-simnote" data-simnote></p><div class="cu-chart" data-simchart></div></section>` : '')
+      + (q.q ? `<section class="cu-card cu-pad cu-quiz" id="teste"><h3>Teste rápido</h3><form data-qform><p class="q">${esc(q.q)}</p>${qf}<div class="cu-qrow"><button class="cu-btn" type="submit">Conferir</button><button class="cu-btn cu-ghost" type="button" data-qshow>Ver resposta</button></div><div class="cu-fb" data-qfb aria-live="polite"></div></form></section>` : '');
+    const crumb = comp ? `Complementares · Bloco ${esc(x.bloco)} · ${esc(blk ? blk[1] : '')} · ${esc(x.nivel)}${x.slides ? ' · slides ' + esc(x.slides) : ''}` : `Bloco ${esc(x.bloco)} · ${esc(blk ? blk[1] : '')}`;
+    const prev = i > 0 ? ORD[i - 1] : '', next = i >= 0 && i < ORD.length - 1 ? ORD[i + 1] : '';
+    el.innerHTML = `<div class="cu-crumb">${crumb}</div>
+      <div class="cu-xh" id="questao"><span class="code">${esc(short(code))}</span><h2>${esc(x.titulo)}</h2>${comp ? '<span class="cu-chip" title="Feito no Custodio com apoio de IA; não é da lista dos professores">complementar · não oficial</span>' : ''}${r.confirmar ? `<span class="cu-chip warn" title="${esc(r.confirmar)}">confirmar com os professores</span>` : ''}</div>
+      <section class="cu-card cu-pad cu-enun" data-source="${CU.SERIES[serie].L}" data-where="code=${encodeURIComponent(code)}" data-field="enunciado"><div class="cu-sec-h">Enunciado</div>${CU.enunHTML(x)}</section>
+      ${aside ? `<div class="cu-grid2"><div>${solSec}</div><div class="cu-aside">${aside}</div></div>` : `<div style="margin-top:16px">${solSec}</div>`}
+      <div class="cu-xnav"><button type="button" class="cu-btn cu-ghost" data-nav="${esc(prev)}" ${prev ? '' : 'disabled'}>‹ ${prev ? esc(short(prev)) : 'início'}</button>
       <label class="cu-chk"><input type="checkbox" data-done> Questão estudada</label>
       <span class="cu-row"><button type="button" class="cu-btn cu-ghost" data-pdf>Exportar em PDF</button><button type="button" class="cu-btn cu-ghost" data-llm>Levar a uma LLM</button></span>
-      <button type="button" class="cu-btn" data-nav="${i < CU.ORDER.length - 1 ? CU.ORDER[i + 1] : ''}" ${i < CU.ORDER.length - 1 ? '' : 'disabled'}>${i < CU.ORDER.length - 1 ? esc(CU.ORDER[i + 1]) : 'fim'} ›</button></div>`;
+      <button type="button" class="cu-btn" data-nav="${esc(next)}" ${next ? '' : 'disabled'}>${next ? esc(short(next)) : 'fim'} ›</button></div>`;
     // gráficos estáticos da resolução
     el.querySelectorAll('[data-chart]').forEach((b) => CU.bindTip(b, SIM[b.dataset.chart].calc(CU.simDefaults(b.dataset.chart)).chart));
-    // simulador
-    const v = CU.simDefaults(code);
-    const run = () => {
-      sim.inputs.forEach((inp) => { if (inp.type !== 'select') { const s = el.querySelector(`[data-val="${inp.id}"]`); if (s) s.textContent = CU.BRL(v[inp.id], inp.d ?? 0) + (inp.unit ? ' ' + inp.unit : ''); } });
-      let res; try { res = sim.calc(v); } catch (e) { res = { out: [['Erro', null, {}]], note: String(e.message || e), chart: null }; }
-      el.querySelector('[data-outs]').innerHTML = res.out.map(([l, val, f, st]) => `<div class="cu-tile ${st || ''}"><div class="tl">${esc(l)}</div><div class="tv">${esc(CU.fmt(val, f))}</div></div>`).join('');
-      el.querySelector('[data-simnote]').textContent = res.note || '';
-      const ch = el.querySelector('[data-simchart]'); ch.innerHTML = CU.chartSVG(res.chart); CU.bindTip(ch, res.chart);
-    };
-    el.querySelectorAll('[data-in]').forEach((inp) => inp.addEventListener('input', () => { v[inp.dataset.in] = parseFloat(inp.value); run(); }));
-    el.querySelectorAll('[data-preset]').forEach((b) => b.addEventListener('click', () => { const k = b.dataset.preset, pv = k === 'reset' ? CU.simDefaults(code) : sim.presets[+k].v; Object.entries(pv).forEach(([id, val]) => { v[id] = val; const e = el.querySelector(`[data-in="${id}"]`); if (e) e.value = val; }); run(); }));
-    run();
+    // simulador (só nas questões da lista que têm um)
+    if (sim) {
+      const v = CU.simDefaults(code);
+      const run = () => {
+        sim.inputs.forEach((inp) => { if (inp.type !== 'select') { const s = el.querySelector(`[data-val="${inp.id}"]`); if (s) s.textContent = CU.BRL(v[inp.id], inp.d ?? 0) + (inp.unit ? ' ' + inp.unit : ''); } });
+        let res; try { res = sim.calc(v); } catch (e) { res = { out: [['Erro', null, {}]], note: String(e.message || e), chart: null }; }
+        el.querySelector('[data-outs]').innerHTML = res.out.map(([l, val, f, st]) => `<div class="cu-tile ${st || ''}"><div class="tl">${esc(l)}</div><div class="tv">${esc(CU.fmt(val, f))}</div></div>`).join('');
+        el.querySelector('[data-simnote]').textContent = res.note || '';
+        const ch = el.querySelector('[data-simchart]'); ch.innerHTML = CU.chartSVG(res.chart); CU.bindTip(ch, res.chart);
+      };
+      el.querySelectorAll('[data-in]').forEach((inp) => inp.addEventListener('input', () => { v[inp.dataset.in] = parseFloat(inp.value); run(); }));
+      el.querySelectorAll('[data-preset]').forEach((b) => b.addEventListener('click', () => { const k = b.dataset.preset, pv = k === 'reset' ? CU.simDefaults(code) : sim.presets[+k].v; Object.entries(pv).forEach(([id, val]) => { v[id] = val; const e = el.querySelector(`[data-in="${id}"]`); if (e) e.value = val; }); run(); }));
+      run();
+    }
     // teste rápido
-    let tries = 0; const parse = (s) => CU.num(String(s).replace('−', '-'));
-    const ansTxt = q.opts ? q.opts[q.a] : CU.BRL(q.a, (String(q.a).split('.')[1] || '').length) + (q.u ? ' ' + q.u : '');
-    el.querySelector('[data-qform]').addEventListener('submit', (ev) => {
-      ev.preventDefault(); const fb = el.querySelector('[data-qfb]'); let ok;
-      if (q.opts) { const c = el.querySelector('input[name=qopt]:checked'); if (!c) { fb.className = 'cu-fb'; fb.textContent = 'Escolha uma opção.'; return; } ok = +c.value === q.a; }
-      else { const xv = parse(el.querySelector('[data-q=in]').value); if (!isFinite(xv)) { fb.className = 'cu-fb'; fb.textContent = 'Digite um número, por exemplo 12.000 ou 1,4286.'; return; } ok = Math.abs(xv - q.a) <= q.tol; }
-      tries++; fb.className = 'cu-fb ' + (ok ? 'ok' : 'bad'); fb.textContent = ok ? 'Certo: ' + ansTxt + '.' : tries === 1 ? 'Ainda não. Dica: ' + q.hint : 'Ainda não. Confira a resolução ou use "Ver resposta".';
-    });
-    el.querySelector('[data-qshow]').addEventListener('click', () => { const fb = el.querySelector('[data-qfb]'); fb.className = 'cu-fb'; fb.textContent = 'Resposta: ' + ansTxt + '. ' + q.hint; });
+    if (q.q) {
+      let tries = 0; const parse = (s) => CU.num(String(s).replace('−', '-'));
+      const ansTxt = q.opts ? q.opts[q.a] : CU.BRL(q.a, (String(q.a).split('.')[1] || '').length) + (q.u ? ' ' + q.u : '');
+      el.querySelector('[data-qform]').addEventListener('submit', (ev) => {
+        ev.preventDefault(); const fb = el.querySelector('[data-qfb]'); let ok;
+        if (q.opts) { const c = el.querySelector('input[name=qopt]:checked'); if (!c) { fb.className = 'cu-fb'; fb.textContent = 'Escolha uma opção.'; return; } ok = +c.value === q.a; }
+        else { const xv = parse(el.querySelector('[data-q=in]').value); if (!isFinite(xv)) { fb.className = 'cu-fb'; fb.textContent = 'Digite um número, por exemplo 12.000 ou 1,4286.'; return; } ok = Math.abs(xv - q.a) <= q.tol; }
+        tries++; fb.className = 'cu-fb ' + (ok ? 'ok' : 'bad'); fb.textContent = ok ? 'Certo: ' + ansTxt + '.' : tries === 1 ? 'Ainda não. Dica: ' + q.hint : 'Ainda não. Confira a resolução ou use "Ver resposta".';
+      });
+      el.querySelector('[data-qshow]').addEventListener('click', () => { const fb = el.querySelector('[data-qfb]'); fb.className = 'cu-fb'; fb.textContent = 'Resposta: ' + ansTxt + '. ' + q.hint; });
+    }
     // navegação e ações
-    el.querySelectorAll('[data-nav]').forEach((b) => b.addEventListener('click', () => { if (!b.dataset.nav) return; CU.state.ex = b.dataset.nav; dash.draw('ex-main'); dash.draw('ex-rail'); const t = document.getElementById('exercicios'); if (t && t.scrollIntoView) t.scrollIntoView({ block: 'start' }); }));
+    el.querySelectorAll('[data-nav]').forEach((b) => b.addEventListener('click', () => { if (!b.dataset.nav) return; goCode(b.dataset.nav); const t = document.getElementById('exercicios'); if (t && t.scrollIntoView) t.scrollIntoView({ block: 'start' }); }));
     const done = el.querySelector('[data-done]'); done.checked = !!CU.progresso()[code];
-    done.addEventListener('change', async () => { try { await CU.saveMine('progresso', code, { estudada: done.checked, em: new Date().toISOString() }); CU.say(done.checked ? `${code} marcada como estudada.` : `${code} desmarcada.`, 'ok'); } catch (e) { done.checked = !done.checked; CU.saveErr(e); } });
+    done.addEventListener('change', async () => { try { await CU.saveMine('progresso', code, { estudada: done.checked, em: new Date().toISOString() }); CU.say(done.checked ? `${CU.codeLabel(code)} marcada como estudada.` : `${CU.codeLabel(code)} desmarcada.`, 'ok'); } catch (e) { done.checked = !done.checked; CU.saveErr(e); } });
     el.querySelector('[data-pdf]').addEventListener('click', () => CU.exportQuestoes([code], `Custodio_${code}.pdf`));
     el.querySelector('[data-llm]').addEventListener('click', () => CU.levarLLM && CU.levarLLM('lista:' + code));
     m.done = done; applyStudy(el);
   }
-  // modo estudo: respostas e notas atrás de botão; resolução passo a passo
+  // modo estudo: respostas e notas atrás de botão; resolução passo a passo (subtítulo acompanha o passo seguinte)
   function applyStudy(el) {
     const sol = el.querySelector('[data-sol]'); if (!sol) return; sol.querySelectorAll('.cu-reveal').forEach((r) => r.remove());
     const kids = [...sol.children], ctl = el.querySelector('[data-steps]'); kids.forEach((k) => k.classList.remove('cu-hid'));
     if (!CU.state.study) { ctl.classList.add('cu-hid'); return; }
     kids.filter((k) => k.dataset.kind).forEach((k) => { k.classList.add('cu-hid'); const r = document.createElement('div'); r.className = 'cu-reveal'; r.innerHTML = `<button type="button" class="cu-btn cu-ghost cu-sm">Mostrar ${k.dataset.kind === 'ans' ? 'resposta' : 'nota'}</button>`; r.firstChild.addEventListener('click', () => { k.classList.remove('cu-hid'); r.remove(); }); k.before(r); });
-    const steps = kids.filter((k) => !k.dataset.kind); let shown = 1;
-    const upd = () => { steps.forEach((k, j) => k.classList.toggle('cu-hid', j >= shown)); [...sol.querySelectorAll('.cu-reveal')].forEach((r) => { const tgt = r.nextElementSibling; const prev = steps.filter((s) => s.compareDocumentPosition(tgt) & Node.DOCUMENT_POSITION_FOLLOWING); r.classList.toggle('cu-hid', prev.length > shown); }); el.querySelector('[data-stepinfo]').textContent = 'Passo ' + Math.min(shown, steps.length) + ' de ' + steps.length; el.querySelector('[data-stepnext]').disabled = shown >= steps.length; };
+    const isHead = (k) => k.classList.contains('cu-subh');
+    const steps = kids.filter((k) => !k.dataset.kind && !isHead(k)), heads = kids.filter(isHead); let shown = 1;
+    const upd = () => { steps.forEach((k, j) => k.classList.toggle('cu-hid', j >= shown)); heads.forEach((hd) => { let n = hd.nextElementSibling; while (n && (isHead(n) || n.classList.contains('cu-reveal'))) n = n.nextElementSibling; hd.classList.toggle('cu-hid', !!n && steps.includes(n) && steps.indexOf(n) >= shown); }); [...sol.querySelectorAll('.cu-reveal')].forEach((r) => { const tgt = r.nextElementSibling; const prev = steps.filter((s) => s.compareDocumentPosition(tgt) & Node.DOCUMENT_POSITION_FOLLOWING); r.classList.toggle('cu-hid', prev.length > shown); }); el.querySelector('[data-stepinfo]').textContent = 'Passo ' + Math.min(shown, steps.length) + ' de ' + steps.length; el.querySelector('[data-stepnext]').disabled = shown >= steps.length; };
     ctl.classList.remove('cu-hid'); el.querySelector('[data-stepnext]').onclick = () => { shown++; upd(); }; el.querySelector('[data-stepall]').onclick = () => { shown = steps.length; upd(); }; upd();
   }
   dash.draw('ex-main', {
     mount: () => ({ key: null }),
     update: (el, m) => {
-      const L = dash.data('lista'), R = dash.data('resolucoes');
-      if (L.status !== 'ok' || R.status !== 'ok') { const st = L.status !== 'ok' ? L.status : R.status; if (m.key !== 'wait' + st) { m.key = 'wait' + st; el.innerHTML = `<p class="cu-foot">${CU.statusMsg(st, 'a lista e as resoluções')}</p>`; } return; }
+      const serie = CU.serieOf(CU.state.ex), L = dash.data(CU.SERIES[serie].L), R = dash.data(CU.SERIES[serie].R);
+      if (L.status !== 'ok' || R.status !== 'ok') { const st = L.status !== 'ok' ? L.status : R.status; if (m.key !== 'wait' + serie + st) { m.key = 'wait' + serie + st; el.innerHTML = `<p class="cu-foot">${CU.statusMsg(st, serie === 'comp' ? 'os exercícios complementares' : 'a lista e as resoluções')}</p>`; } return; }
       const key = CU.state.ex + '|' + CU.state.study;
       if (key !== m.key) { m.key = key; render(el, m); return; }
       if (m.done && document.activeElement !== m.done) m.done.checked = !!CU.progresso()[CU.state.ex];
@@ -368,12 +393,21 @@ const SIM = {
   });
   document.querySelectorAll('#modo-estudo').forEach((cb) => cb.addEventListener('change', () => { CU.state.study = cb.checked; dash.draw('ex-main'); dash.draw('blocos-inicio'); dash.draw('quadro'); }));
 
-  // ---------- exportar questões da lista em PDF
+  // ---------- exportar questões em PDF (lista ou complementares)
   CU.exportQuestoes = (codes, filename) => {
-    const L = CU.byCode('lista'), R = CU.byCode('resolucoes'); if (!Object.keys(L).length) { CU.say('A lista ainda não carregou.', 'bad'); return; }
-    const pdf = new CU.PDF(codes.length > 1 ? 'Lista de Exercícios resolvida' : 'Questão ' + codes[0]);
+    const first = CU.exItem(codes[0]); if (!first.x) { CU.say('As questões ainda não carregaram.', 'bad'); return; }
+    const pdf = new CU.PDF(codes.length > 1 ? 'Lista de Exercícios resolvida' : first.serie === 'comp' ? 'Exercício complementar ' + short(codes[0]) : 'Questão ' + codes[0]);
     if (codes.length > 1) { pdf.h1('Lista de Exercícios resolvida'); pdf.small('Controle e Gestão de Custos (EHP714-A) · PPAC-PROF/UFC · Turma COGERH 2026.2 · Profs. Hugo Santana de Figueirêdo Junior e Jackeline Lucas Souza. Resolução comentada para estudo, não oficial.'); }
-    codes.forEach((c, k) => { const x = L[c], r = R[c]; if (!x || !r) return; if (k > 0) pdf.newPage(); pdf.h1(c + ' · ' + x.titulo); pdf.h2('Enunciado (original)'); pdf.text(x.enunciado); (x.tabelas || []).forEach((t) => { pdf.table(t.head, t.rows, t.caption); if (t.foot) pdf.small(t.foot); }); (x.itens || []).forEach((i) => pdf.text(i, { indent: 8 })); if (x.errata) pdf.small('Errata: ' + x.errata); pdf.h2('Resolução'); CU.blocksToPDF(pdf, r.blocos); if (r.confirmar) pdf.box('Confirmar com os professores', r.confirmar, 'note'); });
+    codes.forEach((c, k) => {
+      const { x, r, serie } = CU.exItem(c); if (!x || !r) return; const comp = serie === 'comp';
+      if (k > 0) pdf.newPage(); pdf.h1((comp ? 'Exercício complementar ' + short(c) : c) + ' · ' + x.titulo);
+      if (comp) pdf.small('Exercícios complementares à Lista de Exercícios · Controle e Gestão de Custos (EHP714-A) · PPAC-PROF/UFC · Turma COGERH 2026.2 · Nível ' + String(x.nivel || '').toLowerCase() + (x.slides ? ' · slides de referência: ' + x.slides : '') + '. Feito no Custodio com apoio de IA (Claude) a partir das Notas de Aula; não é da lista dos professores, e a resolução não é gabarito oficial.');
+      pdf.h2(comp ? 'Enunciado' : 'Enunciado (original)');
+      if (comp) (x.partes || []).forEach((p) => { if (p.t === 'table') pdf.table(p.head, p.rows, p.caption); else pdf.text(p.text); });
+      else { pdf.text(x.enunciado); (x.tabelas || []).forEach((t) => { pdf.table(t.head, t.rows, t.caption); if (t.foot) pdf.small(t.foot); }); }
+      (x.itens || []).forEach((i) => pdf.text(i, { indent: 8 })); if (x.errata) pdf.small('Errata: ' + x.errata);
+      pdf.h2(comp ? 'Resolução (gabarito comentado, não oficial)' : 'Resolução'); CU.blocksToPDF(pdf, r.blocos); if (r.confirmar) pdf.box('Confirmar com os professores', r.confirmar, 'note');
+    });
     CU.download(filename, pdf.bytes());
   };
 })();

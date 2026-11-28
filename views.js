@@ -4,8 +4,8 @@
   const val = (id) => { const e = document.getElementById(id); return e ? e.value : ''; };
   const rowsOf = (id) => { const d = dash.data(id); return d.status === 'ok' && Array.isArray(d.data) ? d.data : []; };
   const parseJ = (s, d) => { if (typeof s !== 'string') return s || d; try { return JSON.parse(s); } catch (e) { return d; } };
-  CU.blocksText = (bl) => (bl || []).map((b) => b.t === 'p' || b.t === 'txt' ? b.text : b.t === 'eq' ? CU.eqText(b.parts) : b.t === 'table' ? [(b.caption || 'Tabela'), b.head.join(' | '), ...b.rows.map((r) => r.join(' | '))].join('\n') : b.t === 'bul' ? b.items.map((i) => '- ' + i).join('\n') : b.t === 'ans' ? 'Resposta: ' + b.text : b.t === 'note' ? 'Nota: ' + b.text : b.t === 'img' ? '[gráfico: ' + b.caption + ']' : '').filter(Boolean).join('\n\n');
-  CU.enunText = (x) => [x.enunciado, ...(x.tabelas || []).map((t) => [(t.caption || 'Tabela'), t.head.join(' | '), ...t.rows.map((r) => r.join(' | ')), t.foot || ''].join('\n')), ...(x.itens || [])].filter(Boolean).join('\n\n');
+  CU.blocksText = (bl) => (bl || []).map((b) => b.t === 'p' || b.t === 'txt' ? b.text : b.t === 'eq' ? CU.eqText(b.parts) : b.t === 'table' ? [(b.caption || 'Tabela'), b.head.join(' | '), ...b.rows.map((r) => r.join(' | '))].join('\n') : b.t === 'bul' ? b.items.map((i) => '- ' + i).join('\n') : b.t === 'ans' ? 'Resposta: ' + b.text : b.t === 'note' ? 'Nota: ' + b.text : b.t === 'img' ? '[gráfico: ' + b.caption + ']' : b.t === 'h' || b.t === 'calc' ? b.text : '').filter(Boolean).join('\n\n');
+  CU.enunText = (x) => { const tb = (t) => [(t.caption || 'Tabela'), t.head.join(' | '), ...t.rows.map((r) => r.join(' | ')), t.foot || ''].join('\n'); const corpo = Array.isArray(x.partes) && x.partes.length ? x.partes.map((p) => (p.t === 'table' ? tb(p) : p.text)) : [x.enunciado, ...(x.tabelas || []).map(tb)]; return [...corpo, ...(x.itens || [])].filter(Boolean).join('\n\n'); };
 
   // =============== componente: calculadora (dentro de um desenho)
   CU.solverUI = function (box, cfg) {
@@ -60,16 +60,18 @@
   const nova = document.getElementById('sol-nova'); if (nova) nova.addEventListener('click', () => { CU.state.sol = { kind: 'nova', n: Date.now() }; dash.draw('sol-view'); dash.draw('sol-list'); });
   CU.solItems = () => {
     const R = CU.parse('resolucoes').rows.map((r) => ({ kind: 'lista', id: r.code, titulo: r.code + ' · ' + r.titulo, sub: r.curta, busca: CU.fold(r.code + ' ' + r.titulo + ' ' + r.resposta) }));
+    const C = CU.parse('complementares_res').rows.map((r) => ({ kind: 'lista', id: r.code, titulo: CU.codeLabel(r.code) + ' · ' + r.titulo, sub: r.curta, busca: CU.fold(CU.codeLabel(r.code) + ' complementar ' + r.titulo + ' ' + r.resposta) }));
     const S = rowsOf('solucoes').slice().sort((a, b) => String(b.criadoEm).localeCompare(String(a.criadoEm))).map((r) => ({ kind: 'salva', id: r.id, mine: !r.autorUid || !window.CUC || r.autorUid === CUC.uid(), titulo: r.titulo || '(sem título)', sub: [r.metodo === 'llm' ? 'LLM: ' + (r.llm || '') : 'Calculadora', r.tema || '', r.enviadoPor ? 'de ' + r.enviadoPor : (r.autorNome && window.CUC && r.autorUid !== CUC.uid() ? 'de ' + r.autorNome : ''), CU.when(r.criadoEm)].filter(Boolean).join(' · '), busca: CU.fold([r.titulo, r.tema, r.resposta, r.enunciado, r.autorNome, r.enviadoPor].join(' ')) }));
-    return { R, S };
+    return { R, C, S };
   };
   dash.draw('sol-list', (el) => {
     const r = dash.data('resolucoes'); if (r.status !== 'ok') { el.innerHTML = `<p class="cu-foot">${CU.statusMsg(r.status, 'as soluções')}</p>`; return; }
-    const f = val('sol-filtro') || 'todas', q = CU.fold(val('sol-busca')).split(/\s+/).filter(Boolean); const { R, S } = CU.solItems();
+    const f = val('sol-filtro') || 'todas', q = CU.fold(val('sol-busca')).split(/\s+/).filter(Boolean); const { R, C, S } = CU.solItems();
     const ok = (it) => q.every((t) => it.busca.includes(t)); const cur = CU.state.sol || { kind: 'lista', id: 'I.1' };
     const li = (it) => `<button type="button" class="cu-li ${cur.kind === it.kind && cur.id === it.id ? 'on' : ''}" data-k="${it.kind}" data-id="${esc(it.id)}"><span class="t">${esc(it.titulo)}</span><span class="s">${esc(it.sub || '')}</span></button>`;
     let h = ''; if (f !== 'lista') { const s = S.filter(ok); const mi = s.filter((x) => x.mine), ot = s.filter((x) => !x.mine); h += `<div class="cu-grp">Minhas salvas (${mi.length})</div>` + (mi.map(li).join('') || '<p class="cu-foot">Nenhuma ainda. Use "Nova solução com calculadora", importe exercícios ou traga uma resposta de LLM.</p>'); if (ot.length || (window.CUC && CUC.isMember())) h += `<div class="cu-grp">Da turma (${ot.length})</div>` + (ot.map(li).join('') || '<p class="cu-foot">Nenhuma solução de colegas ainda.</p>'); }
     if (f !== 'salvas') { const s = R.filter(ok); h += `<div class="cu-grp">Lista oficial resolvida (${s.length})</div>` + s.map(li).join(''); }
+    if (f !== 'salvas' && C.length) { const s = C.filter(ok); h += `<div class="cu-grp">Complementares resolvidos (${s.length})</div>` + s.map(li).join(''); }
     el.innerHTML = h; el.querySelectorAll('.cu-li').forEach((b) => (b.onclick = () => { CU.state.sol = { kind: b.dataset.k, id: b.dataset.id }; dash.draw('sol-view'); dash.draw('sol-list'); }));
   });
   function viewSalva(el, r) {
@@ -85,11 +87,11 @@
     if (el.querySelector('[data-del]')) el.querySelector('[data-del]').onclick = async (ev) => { const b = ev.currentTarget; if (b.dataset.sure !== '1') { b.dataset.sure = '1'; b.textContent = 'Confirmar exclusão'; return; } try { await CU.delShared('solucoes', r.id); CU.state.sol = { kind: 'lista', id: 'I.1' }; CU.say('Solução excluída.', 'ok'); dash.draw('sol-view'); dash.draw('sol-list'); } catch (e) { CU.saveErr(e); } };
   }
   function viewLista(el, code) {
-    const x = CU.byCode('lista')[code], r = CU.byCode('resolucoes')[code]; if (!x || !r) { el.innerHTML = '<p class="cu-foot">Carregando…</p>'; return; }
-    el.innerHTML = `<div class="cu-card cu-pad" id="solucao"><div class="cu-crumb">Lista oficial resolvida · Bloco ${esc(x.bloco)} · ${esc(x.blocoNome)}</div><h2 class="cu-h2">${esc(code)} · ${esc(x.titulo)}</h2>
-      <div class="cu-sec-h cu-mt">Enunciado</div><div data-source="lista" data-where="code=${encodeURIComponent(code)}" data-field="enunciado">${CU.enunHTML(x)}</div>
-      <div class="cu-sec-h cu-mt">Resolução</div><div class="cu-sol" data-source="resolucoes" data-where="code=${encodeURIComponent(code)}" data-field="blocos">${CU.state.study ? '<p class="cu-foot">Oculta no modo estudo. Abra a questão em Exercícios para ver passo a passo.</p>' : r.blocos.map(CU.blockHTML).join('')}</div>
-      <div class="cu-row cu-mt"><button type="button" class="cu-btn" data-go>Abrir com simulador e teste</button><button type="button" class="cu-btn cu-ghost" data-pdf>Exportar em PDF</button><button type="button" class="cu-btn cu-ghost" data-llm>Levar a uma LLM para conferir</button></div></div>`;
+    const { x, r, serie } = CU.exItem(code); if (!x || !r) { el.innerHTML = '<p class="cu-foot">Carregando…</p>'; return; } const comp = serie === 'comp';
+    el.innerHTML = `<div class="cu-card cu-pad" id="solucao"><div class="cu-crumb">${comp ? 'Exercícios complementares (não oficiais) · Bloco ' + esc(x.bloco) + ' · ' + esc(x.blocoNome) + ' · ' + esc(x.nivel) : 'Lista oficial resolvida · Bloco ' + esc(x.bloco) + ' · ' + esc(x.blocoNome)}</div><h2 class="cu-h2">${esc(CU.codeLabel(code))} · ${esc(x.titulo)}</h2>
+      <div class="cu-sec-h cu-mt">Enunciado</div><div data-source="${CU.SERIES[serie].L}" data-where="code=${encodeURIComponent(code)}" data-field="enunciado">${CU.enunHTML(x)}</div>
+      <div class="cu-sec-h cu-mt">Resolução</div><div class="cu-sol" data-source="${CU.SERIES[serie].R}" data-where="code=${encodeURIComponent(code)}" data-field="blocos">${CU.state.study ? '<p class="cu-foot">Oculta no modo estudo. Abra a questão em Exercícios para ver passo a passo.</p>' : r.blocos.map(CU.blockHTML).join('')}</div>
+      <div class="cu-row cu-mt"><button type="button" class="cu-btn" data-go>${comp ? 'Abrir em Exercícios' : 'Abrir com simulador e teste'}</button><button type="button" class="cu-btn cu-ghost" data-pdf>Exportar em PDF</button><button type="button" class="cu-btn cu-ghost" data-llm>Levar a uma LLM para conferir</button></div></div>`;
     el.querySelectorAll('[data-chart]').forEach((b) => CU.bindTip(b, CU.SIM[b.dataset.chart].calc(CU.simDefaults(b.dataset.chart)).chart));
     el.querySelector('[data-go]').onclick = () => CU.goEx(code); el.querySelector('[data-pdf]').onclick = () => CU.exportQuestoes([code], `Custodio_${code}.pdf`); el.querySelector('[data-llm]').onclick = () => CU.levarLLM('lista:' + code, 'conferir');
   }
@@ -100,7 +102,7 @@
       if (st !== 'ok' || ls !== 'ok') { const k = 'w' + st + ls; if (m.key !== k) { m.key = k; el.innerHTML = `<p class="cu-foot">${CU.statusMsg(st !== 'ok' ? st : ls, 'as soluções')}</p>`; } return; }
       if (cur.kind === 'nova') { const k = 'nova' + cur.n; if (m.key === k) return; m.key = k; el.innerHTML = '<div class="cu-card cu-pad"><h2 class="cu-h2">Nova solução com calculadora</h2><p class="cu-foot">Escolha a calculadora do tema, preencha os dados (vêm com o exemplo da lista) e clique em Calcular. Para um enunciado inteiro, use Importar.</p><div data-box class="cu-mt"></div></div>'; CU.solverUI(el.querySelector('[data-box]'), { titulo: '', origem: 'calculadora', onSaved: (id) => { CU.state.sol = { kind: 'salva', id }; } }); return; }
       if (cur.kind === 'salva') { if (sl !== 'ok') { el.innerHTML = `<p class="cu-foot">${CU.statusMsg(sl, 'as soluções salvas')}</p>`; m.key = null; return; } const r = rowsOf('solucoes').find((x) => x.id === cur.id); const k = 'salva' + cur.id + (r ? r.criadoEm : 'x'); if (m.key === k) return; m.key = k; if (!r) { el.innerHTML = '<p class="cu-foot">Solução não encontrada (talvez excluída).</p>'; return; } viewSalva(el, r); return; }
-      const k = 'lista' + cur.id + CU.state.study; if (m.key === k) return; m.key = k; viewLista(el, cur.id);
+      const k = 'lista' + cur.id + CU.state.study + (CU.exItem(cur.id).x ? '1' : '0'); if (m.key === k) return; m.key = k; viewLista(el, cur.id);
     },
   });
   dash.draw('quadro', (tb) => {
@@ -195,14 +197,14 @@
     const secs = [...new Map(N.map((r) => [r.secao, r.secaoNome])).entries()];
     const grp = (lab, opts) => (opts.length ? `<optgroup label="${esc(lab)}">${opts.join('')}</optgroup>` : '');
     const o = (v, t) => `<option value="${esc(v)}">${esc(t)}</option>`;
-    sel.innerHTML = o('nenhum', 'Nada da base (só o complemento)') + grp('Lista de exercícios', L.map((r) => o('lista:' + r.code, r.code + ' · ' + r.titulo))) + (CU.state.imp ? grp('Importação atual', CU.state.imp.itens.map((it, k) => o('item:' + k, it.titulo))) : '') + grp('Documentos importados', I.map((r) => o('imp:' + r.id, r.titulo))) + grp('Soluções salvas', S.map((r) => o('sol:' + r.id, r.titulo))) + grp('Teoria (seção inteira)', secs.filter((s) => s[0] !== '0').map(([k, n]) => o('teo:' + k, k + '. ' + n))) + grp('Artigo (seu rascunho)', CU.ART_PARTES.map(([k, n]) => o('art:' + k, n)));
+    sel.innerHTML = o('nenhum', 'Nada da base (só o complemento)') + grp('Lista de exercícios', L.map((r) => o('lista:' + r.code, r.code + ' · ' + r.titulo))) + grp('Exercícios complementares', CU.parse('complementares').rows.map((r) => o('lista:' + r.code, CU.codeLabel(r.code) + ' · ' + r.titulo))) + (CU.state.imp ? grp('Importação atual', CU.state.imp.itens.map((it, k) => o('item:' + k, it.titulo))) : '') + grp('Documentos importados', I.map((r) => o('imp:' + r.id, r.titulo))) + grp('Soluções salvas', S.map((r) => o('sol:' + r.id, r.titulo))) + grp('Teoria (seção inteira)', secs.filter((s) => s[0] !== '0').map(([k, n]) => o('teo:' + k, k + '. ' + n))) + grp('Artigo (seu rascunho)', CU.ART_PARTES.map(([k, n]) => o('art:' + k, n)));
     const want = CU.state.llmCtx; if (want && [...sel.options].some((x) => x.value === want)) sel.value = want; else if (want && want.startsWith('slide:')) { sel.insertAdjacentHTML('afterbegin', o(want, 'Slide ' + want.slice(6))); sel.value = want; }
     sel.onchange = () => { CU.state.llmCtx = sel.value; };
   });
   const CONV = ['Margem de contribuição = preço − custos e despesas variáveis; MC% = MC ÷ preço; marcação (mark-up) = MC ÷ custo variável unitário (slide 49).', 'Quando os percentuais incidem sobre o preço, preço = custo ÷ (1 − soma dos percentuais) (slides 37 e 49).', 'Ponto de equilíbrio contábil = custos fixos ÷ MC unitária; com vários produtos, MC média ponderada pelo mix. PE financeiro exclui depreciação e gastos não desembolsáveis; PE econômico inclui o custo de oportunidade do capital próprio (slide 46).', 'Margem de segurança = (receita total − receita no PE) ÷ receita total; alavancagem operacional = MC ÷ lucro operacional (slide 49).', 'Decisões especiais: só entra o que varia entre as opções; custo perdido não entra; com um fator limitante, prioriza-se a maior MC por unidade do recurso escasso; com mais de um, pesquisa operacional (slides 52–56).', 'Custo-padrão: variação de custo = (custo-padrão − custo real) × quantidade real; variação de quantidade = (quantidade-padrão − quantidade real) × custo-padrão; favorável quando real < padrão (slide 61). Variação de volume dos indiretos fixos = orçado a 100% da capacidade − real (slide 62).', 'Preço de transferência: pelo custo (de preferência padrão/orçado), de mercado ou negociado (slide 68).'];
   CU.contextoTexto = (ctx) => {
     const [k, id] = [ctx.split(':')[0], ctx.slice(ctx.indexOf(':') + 1)];
-    if (k === 'lista') { const x = CU.byCode('lista')[id], r = CU.byCode('resolucoes')[id]; return x ? { titulo: 'Exercício ' + id + ' da lista', texto: CU.enunText(x), solucao: r ? CU.blocksText(r.blocos) : '' } : null; }
+    if (k === 'lista') { const { x, r, serie } = CU.exItem(id); return x ? { titulo: serie === 'comp' ? 'Exercício complementar ' + id.slice(2) + ' (material de estudo do Custodio, não é da lista dos professores)' : 'Exercício ' + id + ' da lista', texto: CU.enunText(x), solucao: r ? CU.blocksText(r.blocos) : '' } : null; }
     if (k === 'item' && CU.state.imp) { const it = CU.state.imp.itens[+id]; return it ? { titulo: it.titulo, texto: it.texto } : null; }
     if (k === 'imp') { const r = rowsOf('importados').find((x) => x.id === id); return r ? { titulo: r.titulo, texto: String(r.texto || '').slice(0, 30000) } : null; }
     if (k === 'sol') { const r = rowsOf('solucoes').find((x) => x.id === id); return r ? { titulo: r.titulo, texto: r.enunciado || '', solucao: r.blocos ? CU.blocksText(parseJ(r.blocos, [])) : r.resposta || '' } : null; }
