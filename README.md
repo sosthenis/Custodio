@@ -17,7 +17,7 @@ Aplicativo de estudo da disciplina **Controle e Gestão de Custos** (EHP714-A) d
 
 ## Ajuda (botão HELP)
 
-No canto da tela, o botão **HELP** abre a ajuda do Custodio: primeiros passos, o que cada área faz, novidades e perguntas frequentes, com busca e botões que levam direto a cada área. Atalho: tecla **?** ou **F1**; **Esc** fecha. Os textos ficam em `help.js` (atualize o tópico quando uma função mudar) e as novidades vêm da lista do `novidades.js`.
+Na barra de cima, o balão com **?** (entre o nome Custodio e a foto da conta) abre a ajuda do Custodio: primeiros passos, o que cada área faz, novidades e perguntas frequentes, com busca e botões que levam direto a cada área. Atalho: tecla **?** ou **F1**; **Esc** fecha. Os textos ficam em `help.js` (atualize o tópico quando uma função mudar) e as novidades vêm da lista do `novidades.js`.
 
 ## Primeira vez
 

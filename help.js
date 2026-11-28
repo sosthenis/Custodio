@@ -1,5 +1,5 @@
-/* Custodio · help.js — botão HELP e ajuda geral do sistema: primeiros passos, o que cada área faz, novidades e perguntas frequentes.
-   Abre pelo botão HELP, pela tecla ? ou F1. Os textos descrevem o que o app faz hoje; ao mudar uma função, atualize o tópico aqui. */
+/* Custodio · help.js — botão de ajuda (balão "?" na barra de cima) e ajuda geral do sistema: primeiros passos, o que cada área faz, novidades e perguntas frequentes.
+   Abre pelo balão "?" da barra de cima, pela tecla ? ou F1. Os textos descrevem o que o app faz hoje; ao mudar uma função, atualize o tópico aqui. */
 (function () {
   'use strict';
   const CU = window.CU, esc = CU.esc;
@@ -12,12 +12,16 @@
     + `<rect x="38" y="20" width="4.4" height="12" rx="1.3" fill="url(#${g}b)"/><rect x="44" y="13.5" width="4.4" height="18.5" rx="1.3" fill="url(#${g}b)"/><rect x="50" y="7" width="4.4" height="25" rx="1.3" fill="url(#${g}b)"/>`
     + `<g fill="#0D3566" stroke="#7FE6FF" stroke-width="1.3"><ellipse cx="47" cy="36.4" rx="7" ry="2.3"/><ellipse cx="47" cy="33.6" rx="7" ry="2.3"/><ellipse cx="47" cy="30.8" rx="7" ry="2.3"/></g></svg>`; };
 
-  // ---------- botão HELP (fixo no canto)
+  // ---------- botão de ajuda: balão com "?" na barra de cima, entre o nome Custodio e a foto da conta
+  const iconeQ = () => { const g = 'cxq' + (++gid); return `<svg class="cx-help-q" viewBox="2 2 34 34" aria-hidden="true" focusable="false"><defs><linearGradient id="${g}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5ADBFF"/><stop offset="1" stop-color="#1D63F0"/></linearGradient></defs>`
+    + `<path d="M19 3a16 16 0 1 1-9.6 28.8L3.2 35l2.4-6.4A16 16 0 0 1 19 3z" fill="url(#${g})"/><path d="M14.2 14.6a4.9 4.9 0 1 1 7.2 4.3c-1.5.8-2.3 1.7-2.3 3.4v.9" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round"/><circle cx="19.1" cy="27.6" r="2.2" fill="#fff"/></svg>`; };
   const fab = document.createElement('button');
-  fab.type = 'button'; fab.className = 'cx-help-fab'; fab.setAttribute('aria-haspopup', 'dialog');
-  fab.setAttribute('aria-label', 'Ajuda do Custodio (HELP): como usar e novidades'); fab.title = 'Ajuda do Custodio · tecla ?';
-  fab.innerHTML = icone() + '<span class="t"><small>CUSTODIO</small><b>HELP</b></span>';
-  app.appendChild(fab);
+  fab.type = 'button'; fab.className = 'cx-help-btn'; fab.setAttribute('aria-haspopup', 'dialog'); fab.setAttribute('aria-expanded', 'false');
+  fab.setAttribute('aria-label', 'Ajuda do Custodio: como usar e novidades'); fab.title = 'Ajuda do Custodio · tecla ?';
+  fab.innerHTML = iconeQ();
+  const barra = document.querySelector('.cx-bar-in'), conta = barra && barra.querySelector('.cx-me');
+  // fica no grupo da conta: no computador anda junto com a foto; no celular o CSS centraliza no espaço livre da barra
+  if (barra && conta) conta.insertBefore(fab, conta.firstChild); else { fab.classList.add('cx-help-solto'); app.appendChild(fab); }
 
   // ---------- tópicos (o que o sistema faz hoje)
   const abrirAba = (tab, depois) => () => { fechar(); CU.openTab(tab); if (depois) setTimeout(depois, 0); const t = document.getElementById(tab); if (t && t.scrollIntoView) t.scrollIntoView({ block: 'start' }); };
