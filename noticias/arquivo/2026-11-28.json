@@ -1,0 +1,54 @@
+{
+  "data": "2026-11-28",
+  "gerado": "2026-11-28T05:14:29Z",
+  "itens": [
+    {
+      "titulo": "Prévia da inflação desacelera para 0,22% em novembro, com alimentos em alta",
+      "resumo": "O IPCA-15 de novembro subiu 0,22%, abaixo dos 0,32% de outubro, e acumula 4,64% em 12 meses. A alimentação no domicílio avançou 2,02%, enquanto a energia elétrica residencial caiu 0,85% e as passagens aéreas recuaram 9,57%.",
+      "custos": "Acompanhar o IPCA ajuda a atualizar orçamentos de custeio e contratos de serviços indexados, como os de manutenção da infraestrutura hídrica.",
+      "fonte": "Agência Gov (dados do IBGE)",
+      "url": "https://agenciagov.ebc.com.br/noticias/202611/ibge-inflacao-perde-ritmo-na-previa-de-novembro",
+      "data": "2026-11-26"
+    },
+    {
+      "titulo": "IGP-M sobe 1,24% em novembro e acumula 6,26% em 12 meses",
+      "resumo": "O IGP-M avançou 1,24% em novembro, depois de 1,47% em outubro, segundo a FGV. Os preços ao produtor (IPA) subiram 1,62%, ao consumidor (IPC) 0,39% e o custo da construção (INCC) 0,30%, com tomate e cebola em destaque.",
+      "custos": "O IGP-M ainda reajusta aluguéis e contratos; junto com o INCC, orienta a revisão de custos de obras e manutenção de açudes e adutoras.",
+      "fonte": "O Povo (dados da FGV)",
+      "url": "https://www.opovo.com.br/noticias/economia/2026/11/27/igp-m-sobe-124-em-novembro-apos-alta-de-147-em-outubro-revela-fgv.html",
+      "data": "2026-11-27"
+    },
+    {
+      "titulo": "Dólar cai quase 4% e fecha a R$ 5,51 após escolha de Trabuco para a Fazenda",
+      "resumo": "O dólar comercial fechou a R$ 5,516 na sexta-feira (27), queda de 3,97%, e recuou 7,07% na semana. O movimento seguiu a confirmação de Luiz Carlos Trabuco para comandar a Fazenda no próximo governo Lula.",
+      "custos": "Câmbio mais baixo tende a baratear bombas, motores, tubos e outros insumos importados ou cotados em dólar nas compras da empresa.",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/dolar-cai-quase-4-e-fecha-em-r-551-apos-anuncio-de-trabuco",
+      "data": "2026-11-27"
+    },
+    {
+      "titulo": "Aneel mantém bandeira verde e conta de luz não terá cobrança extra em dezembro",
+      "resumo": "A Aneel manteve a bandeira tarifária verde para dezembro, sem acréscimo na conta de luz. A agência citou condições favoráveis de geração, com melhora no nível dos reservatórios no período chuvoso, o que reduz o uso de termelétricas, mais caras.",
+      "custos": "Energia pesa muito no custo variável do bombeamento de água; a bandeira verde evita o adicional por kWh na fatura de dezembro.",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-dezembro",
+      "data": "2026-11-27"
+    },
+    {
+      "titulo": "Governo Central tem superávit primário de R$ 52,3 bilhões em outubro",
+      "resumo": "O Tesouro informou superávit de R$ 52,3 bilhões em outubro, acima dos R$ 36,6 bilhões de outubro de 2025. A receita líquida cresceu 5,6% em termos reais; de janeiro a outubro, o déficit acumulado soma R$ 37,9 bilhões.",
+      "custos": "O resultado fiscal da União influencia repasses e convênios federais para obras hídricas e o espaço orçamentário de todo o setor público.",
+      "fonte": "Agência Gov (dados do Tesouro Nacional)",
+      "url": "https://agenciagov.ebc.com.br/noticias/202611/governo-central-registra-superavit-primario-de-r-52-3-bilhoes-em-outubro",
+      "data": "2026-11-27"
+    },
+    {
+      "titulo": "IFI projeta que alíquota da CBS poderia cair de 11,3% para 7% sem isenções",
+      "resumo": "A Instituição Fiscal Independente entregou ao relator da reforma tributária, senador Eduardo Braga, projeções para a CBS. Sem isenções fiscais e com a arrecadação mantida, a alíquota poderia cair de 11,3% para 7%, segundo a estimativa.",
+      "custos": "A alíquota da CBS vai pesar nos preços de insumos e serviços contratados e nos créditos tributários que a empresa precisa planejar.",
+      "fonte": "TV Senado",
+      "url": "https://www12.senado.leg.br/tv/programas/senado-noticias/2026/11/revista-da-semana-ifi-apresenta-projecoes-para-o-calculo-da-aliquota-da-cbs-na-reforma-tributaria",
+      "data": "2026-11-26"
+    }
+  ]
+}
