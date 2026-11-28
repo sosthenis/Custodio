@@ -1,5 +1,5 @@
 /* Custodio · sw.js — guarda o app neste aparelho para funcionar sem internet. Versão gerada no build. */
-const V = 'custodio-730b62b7e4';
+const V = 'custodio-544b193f47';
 const FILES = ["./", "assets/Ementa_CGC_2026-2.pdf", "assets/Lista_Exercicios_CGC_2026-2.pdf", "assets/Notas_de_Aula_CGC_v06-11-2026.pdf", "assets/slides0.jpg", "assets/slides1.jpg", "assets/slides2.jpg", "assets/slides3.jpg", "assets/slides4.jpg", "assets/slides5.jpg", "assets/slides6.jpg", "assets/slides7.jpg", "assets/slides8.jpg", "avisos.js", "boasvindas.js", "cloud-config.js", "cloud.js", "core.js", "custodio.js", "data/lista.json", "data/notas.json", "data/resolucoes.json", "ex.js", "folder.js", "fonts/manrope-latin-400-normal.woff2", "fonts/manrope-latin-500-normal.woff2", "fonts/manrope-latin-600-normal.woff2", "fonts/manrope-latin-700-normal.woff2", "fonts/manrope-latin-800-normal.woff2", "home-c.js", "icons/icon-180.png", "icons/icon-192.png", "icons/icon-32.png", "icons/icon-512.png", "icons/icon.svg", "icons/maskable-512.png", "index.html", "io.js", "manifest.webmanifest", "mural.js", "novidades.js", "pwa.js", "runtime.js", "solvers.js", "styles.css", "vendor/fb.js", "views.js", "wizard.js"];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(V).then((c) => c.addAll(FILES))); });
 self.addEventListener('activate', (e) => {
@@ -9,6 +9,8 @@ self.addEventListener('message', (e) => { if (e.data && e.data.type === 'SKIP_WA
 self.addEventListener('fetch', (e) => {
   const r = e.request; if (r.method !== 'GET') return;
   const u = new URL(r.url); if (u.origin !== self.location.origin) return;
+  // notícias do dia: sempre tenta a rede primeiro; sem internet, mostra a última guardada
+  if (u.pathname.includes('/noticias/')) { e.respondWith(caches.open(V).then((c) => fetch(r).then((res) => { if (res.ok) c.put(r, res.clone()); return res; }).catch(() => c.match(r, { ignoreSearch: true }).then((h) => h || Response.error())))); return; }
   e.respondWith(caches.open(V).then((c) => c.match(r, { ignoreSearch: true }).then((hit) => hit || fetch(r).then((res) => {
     if (res.ok && res.type === 'basic' && !r.headers.has('range')) c.put(r, res.clone());
     return res;

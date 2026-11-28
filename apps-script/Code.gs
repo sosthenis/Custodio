@@ -8,7 +8,7 @@
  *
  * Instalação (uma vez, logado na conta do Custodio):
  * 1. script.google.com → Novo projeto → cole este arquivo e o appsscript.json.
- * 2. Configurações do projeto → Propriedades do script: FIREBASE_API_KEY, FIREBASE_PROJECT, TURMA, ADMIN_EMAIL, NOTICIAS_DE, APP_URL.
+ * 2. Configurações do projeto → Propriedades do script: FIREBASE_API_KEY, FIREBASE_PROJECT, TURMA, ADMIN_EMAIL, APP_URL (e, se quiser, NOTICIAS_URL).
  * 3. Rode a função setup() e autorize. Ela cria a planilha de registros e os dois horários automáticos.
  * 4. Implantar → Nova implantação → App da Web; Executar como: eu; Quem pode acessar: qualquer pessoa. Copie o endereço /exec para o app.
  */
@@ -17,7 +17,7 @@ const FUSO = 'America/Fortaleza';
 function cfg() {
   return {
     apiKey: PROP.getProperty('FIREBASE_API_KEY'), projeto: PROP.getProperty('FIREBASE_PROJECT'), turma: PROP.getProperty('TURMA') || 'cgc2026',
-    admin: (PROP.getProperty('ADMIN_EMAIL') || '').toLowerCase(), noticiasDe: (PROP.getProperty('NOTICIAS_DE') || '').toLowerCase(),
+    admin: (PROP.getProperty('ADMIN_EMAIL') || '').toLowerCase(), noticias: PROP.getProperty('NOTICIAS_URL') || 'https://raw.githubusercontent.com/sosthenis/Custodio/main/noticias/noticias.json',
     app: PROP.getProperty('APP_URL') || 'https://sosthenis.github.io/Custodio/', planilha: PROP.getProperty('PLANILHA_ID'),
   };
 }
@@ -135,11 +135,18 @@ function ultimoBoletim() {
 // ---------- boletim diário (~6h45)
 function boletimDiario() {
   const c = cfg(); const hoje = fmt(agora(), 'dd/MM/yyyy');
+  // notícias do dia: a rotina diária do Claude publica no repositório do app antes das 6h45
   let noticias = '';
-  if (c.noticiasDe) {
-    const th = GmailApp.search('from:' + c.noticiasDe + ' subject:"[Custodio] Notícias do dia" newer_than:1d', 0, 1);
-    if (th.length) { const m = th[0].getMessages().pop(); noticias = limparHtml(m.getBody()); th[0].markRead(); }
-  }
+  try {
+    const r = UrlFetchApp.fetch(c.noticias + '?t=' + Date.now(), { muteHttpExceptions: true });
+    if (r.getResponseCode() === 200) {
+      const n = JSON.parse(r.getContentText());
+      if (n && n.data === fmt(agora(), 'yyyy-MM-dd') && Array.isArray(n.itens) && n.itens.length) {
+        noticias = '<ul>' + n.itens.slice(0, 8).map((x) => '<li style="margin-bottom:10px"><b>' + (/^https:\/\//i.test(x.url || '') ? '<a href="' + esc(x.url) + '">' + esc(x.titulo) + '</a>' : esc(x.titulo)) + '</b><br>' + esc(x.resumo || '') +
+          (x.custos ? '<br><i>Para custos:</i> ' + esc(x.custos) : '') + '<br><span style="color:#5B6A86;font-size:13px">' + esc(x.fonte || '') + '</span></li>').join('') + '</ul><p style="color:#5B6A86;font-size:13px">Resumos feitos por IA (Claude) a partir das fontes indicadas. Confira na fonte antes de citar.</p>';
+      }
+    }
+  } catch (err) { /* sem notícias hoje */ }
   const desde = agora().getTime() - 864e5;
   const ev = linhas('eventos').filter((r) => new Date(r.quando).getTime() >= desde);
   if (!noticias && !ev.length) return; // nada novo: não incomoda ninguém
@@ -191,9 +198,6 @@ function montarBoletim(hoje, noticias, ev, recado, app) {
     (noticias ? '<h2 style="font-size:18px;color:#0A2E7A">Custos e finanças no Brasil</h2>' + noticias : '') + evHtml +
     '<div style="background:#FFF8E6;border-left:4px solid #FFC24A;border-radius:10px;padding:12px 14px;margin-top:14px"><b>Recado do Custódio</b><br>' + esc(recado) + '</div>' +
     '<p><a href="' + esc(app) + '">Abrir o Custodio</a> · Para parar de receber, abra o cartão Boletim do Custodio no app e toque em Parar de receber.</p></div>';
-}
-function limparHtml(h) {
-  return String(h || '').replace(/<(script|style|iframe|object|embed|form)[\s\S]*?<\/\1>/gi, '').replace(/<(img|input|link|meta|base)[^>]*>/gi, '').replace(/\son\w+\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)/gi, '').replace(/href\s*=\s*("|')\s*javascript:[^"']*\1/gi, 'href="#"');
 }
 const RECADOS = [
   'Bom dia! Uma questão por dia já fecha a lista antes da prova. Qual vai ser a de hoje?',

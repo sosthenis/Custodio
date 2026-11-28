@@ -54,26 +54,29 @@
     el.querySelector('[data-rec]').onclick = () => { cachePainel = null; dash.draw('acessos'); };
   });
 
-  // ---------- boletim do dia (membros) e inscrição nos e-mails
-  let bol = null, bolEm = 0, bolCarregando = false;
+  // ---------- boletim do dia: notícias publicadas no repositório pela rotina diária do Claude + inscrição nos e-mails
+  let not = null, notEm = 0, notCarr = false;
+  const https = (u) => /^https:\/\//i.test(String(u || ''));
+  const dataBR = (d) => { const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(d || '')); return m ? `${m[3]}/${m[2]}/${m[1]}` : ''; };
+  async function carregarNoticias() {
+    notCarr = true;
+    try { const r = await fetch('noticias/noticias.json?t=' + Date.now(), { cache: 'no-store' }); not = r.ok ? await r.json() : { erro: r.status }; } catch (e) { not = { erro: 'rede' }; }
+    notCarr = false; notEm = Date.now();
+    if (not && not.data && Array.isArray(not.itens) && not.itens.length && window.CUN) CUN.add({ id: 'noticias:' + not.data, tipo: 'boletim', titulo: 'Notícias de custos e finanças de ' + dataBR(not.data), texto: String((not.itens[0] || {}).titulo || '').slice(0, 90), tab: 'inicio', ancora: 'boletim-card' });
+    dash.draw('boletim');
+  }
   dash.draw('boletim', (el) => {
-    const card = el.closest('section'); const S = window.CUC ? CUC.state : {};
-    const pode = URL_SCRIPT && S.user && S.user.emailVerified && ['sync', 'pendente'].includes(S.status);
-    if (card) card.hidden = !pode; if (!pode) return;
+    const card = el.closest('section'); if (card) card.hidden = false;
+    if ((!not || Date.now() - notEm > 1800000) && !notCarr) carregarNoticias();
+    const S = window.CUC ? CUC.state : {}; const logado = URL_SCRIPT && S.user && S.user.emailVerified && ['sync', 'pendente'].includes(S.status);
     const insc = CUA.inscrito();
-    const opt = `<div class="cx-bv-opt"><span>Receber por e-mail (boletim diário às 6h45 e novidades da turma):</span><button type="button" class="cx-btn sm ${insc === 'sim' ? 'blue' : 'ghost'}" data-rec="1">${insc === 'sim' ? 'Inscrito' : 'Quero receber'}</button>${insc === 'sim' ? '<button type="button" class="cx-btn sm ghost" data-rec="0">Parar de receber</button>' : ''}</div>`;
-    if (!S.member) { el.innerHTML = '<p>Quando seu acesso for aprovado, o boletim do dia aparece aqui.</p>' + opt; ligar(el); return; }
-    if ((!bol || Date.now() - bolEm > 600000) && !bolCarregando) { bolCarregando = true; post('boletim').then((r) => { bolCarregando = false; bol = r; bolEm = Date.now(); if (r && r.ok && r.boletim && window.CUN) CUN.add({ id: 'boletim:' + r.boletim.data, tipo: 'boletim', titulo: 'Boletim do Custodio de ' + r.boletim.data, texto: r.boletim.assunto || '', tab: 'inicio', ancora: 'boletim-card' }); dash.draw('boletim'); }); }
-    const b = bol && bol.ok && bol.boletim;
-    el.innerHTML = (b ? `<p class="cu-foot">${esc(b.data)} · ${esc(b.assunto || '')}</p><div class="cx-bol">${limpar(b.html || '')}</div>` : `<p>${bol ? 'Ainda não há boletim. O primeiro sai às 6h45 do próximo dia útil com notícias.' : 'Carregando o boletim…'}</p>`) + opt;
-    ligar(el);
+    const opt = logado ? `<div class="cx-bv-opt"><span>Receber por e-mail às 6h45, com as novidades da turma:</span><button type="button" class="cx-btn sm ${insc === 'sim' ? 'blue' : 'ghost'}" data-rec="1">${insc === 'sim' ? 'Inscrito' : 'Quero receber'}</button>${insc === 'sim' ? '<button type="button" class="cx-btn sm ghost" data-rec="0">Parar de receber</button>' : ''}</div>` : '';
+    const itens = not && Array.isArray(not.itens) ? not.itens.filter((x) => x && x.titulo) : [];
+    let h;
+    if (!not) h = '<p class="cu-foot">Carregando as notícias…</p>';
+    else if (!itens.length) h = '<p>O primeiro boletim sai às 6h45: notícias curtas de custos e finanças do Brasil, escolhidas e resumidas pelo Claude todos os dias.</p>';
+    else h = `<p class="cu-foot">${esc(dataBR(not.data))} · resumos feitos por IA (Claude) a partir das fontes indicadas; confira na fonte antes de citar.</p><div class="cx-bol"><ul class="cx-not">${itens.slice(0, 8).map((x) => `<li><b>${https(x.url) ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.titulo)}</a>` : esc(x.titulo)}</b>${x.resumo ? `<p>${esc(x.resumo)}</p>` : ''}${x.custos ? `<p class="cx-not-c"><b>Para custos:</b> ${esc(x.custos)}</p>` : ''}<span class="cx-foot">${esc(x.fonte || '')}${x.data ? ' · ' + esc(dataBR(x.data)) : ''}</span></li>`).join('')}</ul></div>`;
+    el.innerHTML = h + opt; ligar(el);
   });
   function ligar(el) { el.querySelectorAll('[data-rec]').forEach((b) => (b.onclick = async () => { b.disabled = true; const r = await CUA.inscrever(b.dataset.rec === '1'); b.disabled = false; CU.say(r && r.ok ? (b.dataset.rec === '1' ? 'Pronto: você vai receber os e-mails do Custodio.' : 'Você não vai mais receber os e-mails.') : 'Não consegui salvar agora. Tente de novo.', r && r.ok ? 'ok' : 'bad'); dash.draw('boletim'); })); }
-  // o boletim vem do e-mail: tira tudo que executa ou carrega coisas e todos os atributos, menos links https
-  function limpar(html) {
-    const root = new DOMParser().parseFromString('<div>' + html + '</div>', 'text/html').body.firstChild;
-    root.querySelectorAll('script,style,iframe,object,embed,form,input,button,select,textarea,svg,img,video,audio,link,meta,base').forEach((n) => n.remove());
-    root.querySelectorAll('*').forEach((c) => { [...c.attributes].forEach((a) => { if (!(c.tagName === 'A' && a.name === 'href' && /^https?:/i.test(a.value))) c.removeAttribute(a.name); }); if (c.tagName === 'A') { c.setAttribute('target', '_blank'); c.setAttribute('rel', 'noopener'); } });
-    return root.innerHTML;
-  }
 })();
