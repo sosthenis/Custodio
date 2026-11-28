@@ -552,13 +552,15 @@
           <label>Arquivo<input type="file" id="imp-arquivo" accept=".pdf,.docx,.doc,.pptx,.txt,.md"></label>
           <label>Título<input type="text" id="imp-titulo" autocomplete="off" placeholder="ex.: Lista 2 – custo padrão"></label>
           <fieldset class="cu-span2 cu-radio"><legend>O material é</legend>
-            <label><input type="radio" name="imp-tipo" value="exercicio" checked> Exercícios: o Custodio separa os itens e identifica o tema; só resolve quando você clicar em Resolver, e você salva em Soluções</label>
+            <label><input type="radio" name="imp-tipo" value="auto" checked> Descobrir sozinho: o Custodio vê se são exercícios ou teoria, diz por quê, e você pode trocar com um toque</label>
+            <label><input type="radio" name="imp-tipo" value="exercicio"> Exercícios: separa as questões e identifica o tema; você resolve com a calculadora ou com uma LLM e salva em Soluções</label>
             <label><input type="radio" name="imp-tipo" value="teoria"> Teoria: entra na biblioteca da aba Teoria, com busca</label>
           </fieldset>
           <label class="cu-span2">Ou cole o texto<textarea rows="5" id="imp-texto" placeholder="Cole aqui o enunciado ou o texto de teoria."></textarea></label>
           <label class="cu-chk2"><input type="checkbox" id="imp-guardar" checked> Guardar também o arquivo original neste aparelho (para abrir depois)</label>
         </div>
-        <div class="cu-row cu-mt"><button type="button" class="cu-btn" id="imp-ler">Ler e processar</button><span data-draw="imp-status" class="cu-foot">—</span></div>
+        <p class="cu-foot cu-mt" data-draw="imp-fonte">Escolha um arquivo ou cole um texto.</p>
+        <div class="cu-row"><button type="button" class="cu-btn" id="imp-ler">Ler e processar</button><span data-draw="imp-status" class="cu-foot" role="status"></span></div>
       </div>
       <div data-draw="imp-itens" class="cu-mt"></div>
       <div class="cu-card cu-pad cu-mt">

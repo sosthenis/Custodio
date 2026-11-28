@@ -592,3 +592,4 @@ html, body { background: #F2F5FC; }
 }
 @media print { .cx-help-btn, .cx-help-back { display: none !important; } }
 [data-draw="imp-itens"] { scroll-margin-top: 84px; }
+.cu-imp-det { margin: 8px 0 0; padding: 8px 12px; border-radius: 12px; background: #EEF4FF; color: #10305E; font-size: 14px; }

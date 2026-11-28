@@ -38,8 +38,9 @@
       const re = new RegExp(p, 'g'); let m;
       while ((m = re.exec(f))) {
         if (opts.antes) { const before = txt.slice(Math.max(0, m.index - 28), m.index); const ns = CU.numerosDoTexto(before).filter((n) => !n.pct); if (ns.length) return ns[ns.length - 1].v; continue; }
-        const after = txt.slice(m.index + m[0].length, m.index + m[0].length + (opts.janela || 90));
-        const ns = CU.numerosDoTexto(after).filter((n) => (opts.pct ? n.pct : !n.pct || opts.aceitaPct));
+        let fim = m.index + m[0].length + (opts.janela || 90); while (fim < txt.length && /[\d.,]/.test(txt[fim])) fim++; // não corta um número ao meio ("R$ 120.0|00,00")
+        const after = txt.slice(m.index + m[0].length, fim);
+        const ns = CU.numerosDoTexto(after).filter((n) => (opts.pct ? n.pct : !n.pct || opts.aceitaPct) && !(opts.semDinheiro && /R\$|\$/.test(n.raw)));
         if (ns.length) return ns[0].v;
       }
     }
@@ -60,8 +61,8 @@
   // 2. Ponto de equilíbrio (1 produto)
   S.pe1 = { nome: 'Ponto de equilíbrio, margem de segurança e alavancagem (1 produto)', tema: 'Custo/volume/lucro (sl. 45–49)',
     palavras: [['ponto de equilibrio', 4], ['margem de seguranca', 2], ['alavancagem', 2], ['break-?even', 3], ['margem de contribuicao', 1]],
-    campos: [{ id: 'p', label: 'Preço unitário', def: 50, pistas: ['preco (unitario )?(de venda )?(unitario )?(de )?', 'vendid[oa]s? (a|por)', 'vende(m)? (a|por)', 'valor (unitario )?de venda( unitario)?( de)?'] }, { id: 'cv', label: 'Custos/despesas variáveis unitários', def: 30, pistas: ['(custos?|despesas?) variave(l|is)( unitari[oa]s?)?( de)?'] }, { id: 'cf', label: 'Custos/despesas fixos totais', def: 200000, pistas: ['(custos?|despesas?) fix[oa]s?( totais)?( de)?'] },
-      { id: 'lucro', label: 'Lucro desejado (opcional)', def: 0 }, { id: 'q', label: 'Vendas atuais/esperadas em unidades (opcional)', def: 12000, pistas: ['vend(e|eu|as)( de)?'] }, { id: 'dep', label: 'Depreciação incluída nos fixos (opcional, PE financeiro)', def: 0, pistas: ['depreciac(ao|oes)( de)?'] }, { id: 'co', label: 'Custo de oportunidade do capital (opcional, PE econômico)', def: 0 }],
+    campos: [{ id: 'p', label: 'Preço unitário', def: 50, pistas: ['preco (unitario )?(de venda )?(unitario )?(de )?', 'vend(e|em|ido|ida|idos|idas)\\b[^0-9.;]{0,40}?\\b(a|por) ', 'valor (unitario )?de venda( unitario)?( de)?'] }, { id: 'cv', label: 'Custos/despesas variáveis unitários', def: 30, pistas: ['(custos?|despesas?) variave(l|is)( unitari[oa]s?)?( de)?'] }, { id: 'cf', label: 'Custos/despesas fixos totais', def: 200000, pistas: ['(custos?|despesas?) fix[oa]s?( totais)?( de)?'] },
+      { id: 'lucro', label: 'Lucro desejado (opcional)', def: 0 }, { id: 'q', label: 'Vendas atuais/esperadas em unidades (opcional)', def: 12000, pistas: ['vend(e|eu|as|er|era)( de)?'], semDinheiro: true }, { id: 'dep', label: 'Depreciação incluída nos fixos (opcional, PE financeiro)', def: 0, pistas: ['depreciac(ao|oes)( de)?'] }, { id: 'co', label: 'Custo de oportunidade do capital (opcional, PE econômico)', def: 0 }],
     calc(v) { const p = num(v.p), cv = num(v.cv), cf = num(v.cf), L = num(v.lucro) || 0, q = num(v.q) || 0, dep = num(v.dep) || 0, co = num(v.co) || 0; const mc = p - cv; if (!(mc > 0)) throw new Error('Margem de contribuição unitária não é positiva: não há ponto de equilíbrio.');
       const pe = cf / mc, B = [P('Margem de contribuição unitária = preço − custos/despesas variáveis unitários (slide 49).'), EQ('MCu = ', N(p), ' − ', N(cv), ' = ', N(mc), ';   MC% = ', pct(mc / p), ';   marcação = ', pct(mc / cv)), EQ('PE contábil = ', F('CF', 'MCu'), ' = ', F(N(cf), N(mc)), ' = ', N(pe, 2), ' unid. = $ ', N(pe * p, 2))];
       const rows = [['PE contábil (unid.)', N(pe, 2)], ['PE contábil ($)', N(pe * p, 2)]];
@@ -89,7 +90,7 @@
   // 4. Custeio variável × absorção
   S.varabs = { nome: 'Custeio variável × custeio por absorção (DRE)', tema: 'Métodos de custeamento (sl. 19, 30–31)',
     palavras: [['custeio variavel', 3], ['custeio por absorcao', 3], ['absorcao', 1], ['demonstrac(ao|oes) de resultado', 2], ['fabricad', 1]],
-    campos: [{ id: 'p', label: 'Preço unitário', def: 50, pistas: ['preco unitario de', 'preco de', 'vendid[oa]s? (a|por)', 'vende(m)? (a|por)', 'valor (unitario )?de venda( unitario)?( de)?'] }, { id: 'qv', label: 'Unidades vendidas', def: 12000, pistas: ['vendeu'] }, { id: 'qp', label: 'Unidades produzidas', def: 15000, pistas: ['fabricad[oa]s', 'produzid[oa]s'] }, { id: 'cvf', label: 'Custo variável unitário de fabricação', def: 25, pistas: ['custos? variave(l|is) unitarios? de fabricacao de'] }, { id: 'dv', label: 'Despesa variável unitária (vendas/adm.)', def: 5, pistas: ['despesas? variave(l|is)[^0-9]{0,40}'] }, { id: 'cff', label: 'Custos fixos de fabricação (total)', def: 150000, pistas: ['custos fixos de fabricacao de'] }, { id: 'dff', label: 'Despesas fixas (vendas/adm., total)', def: 50000, pistas: ['despesas fixas[^0-9]{0,40}'] }],
+    campos: [{ id: 'p', label: 'Preço unitário', def: 50, pistas: ['preco unitario de', 'preco de', 'vend(e|em|ido|ida|idos|idas)\\b[^0-9.;]{0,40}?\\b(a|por) ', 'valor (unitario )?de venda( unitario)?( de)?'] }, { id: 'qv', label: 'Unidades vendidas', def: 12000, pistas: ['vendeu'], semDinheiro: true }, { id: 'qp', label: 'Unidades produzidas', def: 15000, pistas: ['fabricad[oa]s', 'produzid[oa]s'] }, { id: 'cvf', label: 'Custo variável unitário de fabricação', def: 25, pistas: ['custos? variave(l|is) unitarios? de fabricacao de'] }, { id: 'dv', label: 'Despesa variável unitária (vendas/adm.)', def: 5, pistas: ['despesas? variave(l|is)[^0-9]{0,40}'] }, { id: 'cff', label: 'Custos fixos de fabricação (total)', def: 150000, pistas: ['custos fixos de fabricacao de'] }, { id: 'dff', label: 'Despesas fixas (vendas/adm., total)', def: 50000, pistas: ['despesas fixas[^0-9]{0,40}'] }],
     calc(v) { const p = num(v.p), qv = num(v.qv), qp = num(v.qp), cvf = num(v.cvf), dv = num(v.dv) || 0, cff = num(v.cff), dff = num(v.dff) || 0; if (qv > qp) throw new Error('Vendas maiores que a produção: informe estoque inicial (não suportado nesta calculadora).');
       const cu = cvf + cff / qp, rec = qv * p; const mc = rec - qv * cvf - qv * dv, lv = mc - cff - dff, cpv = qv * cu, lb = rec - cpv, la = lb - qv * dv - dff, est = qp - qv;
       return { blocos: [EQ('Custo unitário por absorção = ', N(cvf), ' + ', F(N(cff), N(qp)), ' = ', N(cu, 4)),
@@ -256,7 +257,7 @@
     const s = S[id], v = {}, auto = {};
     s.campos.forEach((c) => { v[c.id] = c.def !== undefined ? (typeof c.def === 'number' ? N(c.def, Number.isInteger(c.def) ? 0 : 4).replace(/,?0+$/, (m) => (m.startsWith(',') ? '' : m)) : c.def) : ''; });
     if (txt) {
-      s.campos.forEach((c) => { if (c.pistas || c.antes) { const x = c.antes ? achar(txt, c.antes, { antes: true }) : achar(txt, c.pistas, { aceitaPct: c.aceitaPct }); if (x !== undefined) { const y = c.inverso ? 100 - x : x; v[c.id] = N(y, Number.isInteger(y) ? 0 : 4); auto[c.id] = true; } } });
+      s.campos.forEach((c) => { if (c.pistas || c.antes) { const x = c.antes ? achar(txt, c.antes, { antes: true }) : achar(txt, c.pistas, { aceitaPct: c.aceitaPct, semDinheiro: c.semDinheiro }); if (x !== undefined) { const y = c.inverso ? 100 - x : x; v[c.id] = N(y, Number.isInteger(y) ? 0 : 4); auto[c.id] = true; } } });
       if (s.auto) { const a = s.auto(txt) || {}; Object.assign(v, a); Object.keys(a).forEach((k) => (auto[k] = true)); }
     }
     return { v, auto };

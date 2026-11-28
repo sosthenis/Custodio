@@ -6,6 +6,7 @@
   const KEY = 'custodio-novidades', KEY_APP = 'custodio-novid-app';
   // novidades do próprio app (a mais nova primeiro). Cada versão nova acrescenta uma linha aqui.
   const APP = [
+    { id: 'app:2026-11-28-importar', titulo: 'Importar refeito', texto: 'O Importar agora descobre sozinho se o material é exercício ou teoria (e diz por quê), lê só o que você escolheu por último (arquivo ou texto colado), mostra sempre o que acabou de entrar e avisa quando uma conta foi calculada mas ainda não salva. Há também o botão "Salvar as calculadas".' },
     { id: 'app:2026-11-28-help-topo', titulo: 'Ajuda agora na barra de cima', texto: 'O botão de ajuda saiu do canto da tela: agora é o balão com "?" na barra de cima, entre o nome Custodio e a sua foto. Atalho: tecla ? ou F1.' },
     { id: 'app:2026-11-28-help', titulo: 'Botão HELP: ajuda do Custodio', texto: 'Na barra de cima, o balão com "?" abre um guia geral do sistema: primeiros passos, o que cada área faz, novidades e perguntas frequentes, com busca. Atalho: tecla ? ou F1.' },
     { id: 'app:2026-11-28-complementares', titulo: '20 exercícios complementares', texto: 'Na aba Exercícios, escolha "Complementares": 20 questões novas (6 fáceis, 8 médias e 6 difíceis) com gabarito comentado, feitas no Custodio a partir das Notas de Aula. Não fazem parte da lista dos professores. PDF e Word em Início → Material da disciplina.' },

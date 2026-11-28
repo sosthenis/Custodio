@@ -11,7 +11,7 @@
   CU.solverUI = function (box, cfg) {
     const S = CU.SOLVERS; let id = cfg.solver || CU.SOLVER_ORDER[0];
     if (!cfg.solver) cfg.semTema = true; let pre = cfg.v ? { v: cfg.v, auto: cfg.auto || {} } : CU.preencher(id, cfg.texto || '');
-    let focus = null, res = null;
+    let focus = null, res = null, salvoId = null;
     const opcional = (c) => /opcional/i.test(c.label);
     const limpa = () => { if (!cfg.texto || cfg.v) return; S[id].campos.forEach((c) => { if (!pre.auto[c.id] && !opcional(c) && c.tipo !== 'lista' && c.tipo !== 'texto') pre.v[c.id] = ''; }); };
     const exemplo = (c) => { const d = CU.preencher(id, '').v[c.id]; return d == null ? '' : String(d); };
@@ -26,7 +26,7 @@
         ${cfg.texto ? '<p class="cu-foot">Azul: lido do enunciado (confira). Amarelo: não consegui ler, preencha; o exemplo cinza dentro do campo é da lista, não deste exercício. Listas (;) vêm com um valor padrão: confira também.</p>' : '<p class="cu-foot">Os campos vêm com os valores de um exercício da lista, como exemplo. Troque pelos seus.</p>'}
         <div class="cu-row"><button type="button" class="cu-btn" data-calc>Calcular</button><button type="button" class="cu-btn cu-ghost" data-save disabled>Salvar em Soluções</button>${cfg.llm ? '<button type="button" class="cu-btn cu-ghost" data-llm>Resolver com LLM</button>' : ''}</div>
         <div class="cu-sol cu-mt" data-res></div>`;
-      box.querySelector('[data-solver]').onchange = (e) => { id = e.target.value; pre = CU.preencher(id, cfg.texto || ''); limpa(); res = null; draw(); };
+      box.querySelector('[data-solver]').onchange = (e) => { id = e.target.value; pre = CU.preencher(id, cfg.texto || ''); limpa(); res = null; salvoId = null; draw(); };
       box.querySelectorAll('[data-f]').forEach((f) => { f.addEventListener('focus', () => (focus = f)); f.addEventListener('input', () => { pre.v[f.dataset.f] = f.value; }); });
       box.querySelectorAll('[data-num]').forEach((b) => (b.onclick = () => { if (!focus) { CU.say('Clique primeiro no campo que vai receber o número.'); return; } const n = nums[+b.dataset.num]; const t = CU.fmtN(n.v, Number.isInteger(n.v) ? 0 : 4); if (focus.tagName === 'TEXTAREA') { focus.value += (focus.value && !/[\s;]$/.test(focus.value) ? '; ' : '') + t; } else focus.value = t; pre.v[focus.dataset.f] = focus.value; focus.focus(); }));
       box.querySelector('[data-calc]').onclick = calc;
@@ -37,19 +37,20 @@
     const calc = () => {
       const s = S[id]; box.querySelectorAll('[data-f]').forEach((f) => (pre.v[f.dataset.f] = f.value));
       const falta = s.campos.filter((c) => !opcional(c) && !String(pre.v[c.id] ?? '').trim()).map((c) => c.label);
-      if (falta.length) { res = { erro: 'Preencha: ' + falta.join('; ') }; showRes(); return; }
-      try { res = CU.resolver(id, pre.v); } catch (e) { res = { erro: e.message || String(e) }; } showRes();
+      salvoId = null;
+      if (falta.length) { res = { erro: 'Preencha: ' + falta.join('; ') }; showRes(); if (cfg.onCalc) cfg.onCalc(res); return; }
+      try { res = CU.resolver(id, pre.v); } catch (e) { res = { erro: e.message || String(e) }; } showRes(); if (cfg.onCalc) cfg.onCalc(res);
     };
     const showRes = () => {
       const out = box.querySelector('[data-res]'); const sv = box.querySelector('[data-save]');
-      if (!res) { out.innerHTML = ''; sv.disabled = true; return; }
-      if (res.erro) { out.innerHTML = `<div class="cu-box note"><b class="lb">Não calculado</b>${esc(res.erro)}</div>`; sv.disabled = true; return; }
-      out.innerHTML = res.blocos.map(CU.blockHTML).join(''); sv.disabled = false;
+      if (!res) { out.innerHTML = ''; sv.disabled = true; sv.classList.add('cu-ghost'); return; }
+      if (res.erro) { out.innerHTML = `<div class="cu-box note"><b class="lb">Não calculado</b>${esc(res.erro)}</div>`; sv.disabled = true; sv.classList.add('cu-ghost'); return; }
+      out.innerHTML = res.blocos.map(CU.blockHTML).join(''); sv.disabled = !!salvoId; sv.classList.toggle('cu-ghost', !!salvoId); sv.textContent = salvoId ? 'Salvo em Soluções' : 'Salvar em Soluções';
     };
     const save = async () => {
-      if (!res || res.erro) return; const s = S[id]; const sid = CU.newId();
+      if (!res || res.erro || salvoId) return; const s = S[id]; const sid = CU.newId();
       const row = { titulo: (cfg.titulo || s.nome).slice(0, 160), origem: cfg.origem || 'calculadora', metodo: 'calculadora', solver: id, tema: s.tema, enunciado: (cfg.texto || '').slice(0, 20000), valores: JSON.stringify(pre.v), lidosDoTexto: Object.keys(pre.auto).join(', '), blocos: JSON.stringify(res.blocos), resposta: res.resposta, importId: cfg.importId || '', criadoEm: new Date().toISOString() };
-      try { await CU.saveShared('solucoes', row, sid); CU.say('Salvo em Soluções: ' + row.titulo, 'ok'); if (cfg.onSaved) cfg.onSaved(sid); } catch (e) { CU.saveErr(e); }
+      try { await CU.saveShared('solucoes', row, sid); salvoId = sid; showRes(); CU.say('Salvo em Soluções: ' + row.titulo, 'ok'); if (cfg.onSaved) cfg.onSaved(sid); } catch (e) { CU.saveErr(e); }
     };
     draw();
     return { calc, getRes: () => res, save };
@@ -248,56 +249,134 @@
   });
 
   // =============== IMPORTAR
-  CU.state.impStatus = '';
-  const setSt = (t) => { CU.state.impStatus = t; dash.draw('imp-status'); };
-  dash.draw('imp-status', (el) => { el.textContent = CU.state.impStatus || 'Escolha um arquivo ou cole um texto.'; });
-  const bLer = document.getElementById('imp-ler'); if (bLer) bLer.addEventListener('click', async () => {
-    const fi = document.getElementById('imp-arquivo'), file = fi && fi.files && fi.files[0], colado = val('imp-texto').trim(), tipo = (document.querySelector('input[name=imp-tipo]:checked') || {}).value || 'exercicio';
-    if (!file && !colado) { setSt('Escolha um arquivo ou cole um texto.'); return; }
-    bLer.disabled = true; let ex = { text: colado, pages: null, formato: 'texto' };
+  // Regras (refeitas em 28/11/2026):
+  // 1) lê UMA fonte por vez: a última que você mexeu (arquivo ou texto colado); a linha "Vai ler" diz qual;
+  // 2) "Descobrir sozinho" decide entre exercícios e teoria e diz por quê; dá para trocar com um toque;
+  // 3) o quadro de resultado mostra sempre o material que acabou de entrar, nunca o anterior;
+  // 4) depois de importar, o formulário é limpo (arquivo, texto, título e tipo).
+  const IMP = { fonte: null, status: '' };
+  const fi = document.getElementById('imp-arquivo'), ta = document.getElementById('imp-texto'), bLer = document.getElementById('imp-ler');
+  const arquivo = () => (fi && fi.files && fi.files[0]) || null;
+  const colado = () => (ta ? ta.value.trim() : '');
+  const fonteAtual = () => { const f = arquivo(), t = colado(); if (IMP.fonte === 'arquivo' && f) return 'arquivo'; if (IMP.fonte === 'texto' && t) return 'texto'; return f ? 'arquivo' : t ? 'texto' : null; };
+  const setSt = (t) => { IMP.status = t; dash.draw('imp-status'); };
+  dash.draw('imp-status', (el) => { el.textContent = IMP.status; });
+  dash.draw('imp-fonte', (el) => {
+    const f = fonteAtual();
+    el.innerHTML = f === 'arquivo' ? `Vai ler: <b>o arquivo ${esc(arquivo().name)}</b>${colado() ? ' (o texto colado fica de fora)' : ''}`
+      : f === 'texto' ? `Vai ler: <b>o texto colado</b> (${colado().length.toLocaleString('pt-BR')} caracteres)` : 'Escolha um arquivo ou cole um texto.';
+  });
+  if (fi) fi.addEventListener('change', () => { IMP.fonte = 'arquivo'; dash.draw('imp-fonte'); });
+  if (ta) ta.addEventListener('input', () => { IMP.fonte = 'texto'; if (fi && fi.value) fi.value = ''; dash.draw('imp-fonte'); });
+  const limparForm = () => { if (fi) fi.value = ''; if (ta) ta.value = ''; const t = document.getElementById('imp-titulo'); if (t) t.value = ''; const a = document.querySelector('input[name=imp-tipo][value=auto]'); if (a) a.checked = true; IMP.fonte = null; dash.draw('imp-fonte'); };
+
+  // exercício ou teoria? (pistas simples, explicadas ao usuário; ele pode trocar)
+  CU.tipoDoTexto = function (text) {
+    const f = CU.fold(text);
+    const cab = CU.separarExercicios(text).filter((x) => /^\s*(exerc|quest|problema|caso)/i.test(CU.fold(x.titulo))).length;
+    const pedidos = (f.match(/\b(calcule|calcular|determine|apure|elabore|demonstre|classifique|identifique|indique|responda|pede-se|qual (e|o|a|sera|seria)|quanto (e|sera|seria|custa)|quais)\b/g) || []).length;
+    const perg = (text.match(/\?/g) || []).length;
+    const dinheiro = CU.numerosDoTexto(text).filter((n) => /R\$|\$/.test(n.raw)).length;
+    if (cab >= 1 && pedidos + perg >= 1) return { tipo: 'exercicio', motivo: `achei ${cab} ${cab > 1 ? 'enunciados' : 'enunciado'} (Questão, Exercício…) com pedido de resposta` };
+    if (pedidos >= 1 && dinheiro >= 2) return { tipo: 'exercicio', motivo: `achei pedido de cálculo ("calcule", "determine"…) e ${dinheiro} valores em dinheiro` };
+    if (cab >= 2) return { tipo: 'exercicio', motivo: `achei ${cab} enunciados numerados` };
+    return { tipo: 'teoria', motivo: 'não achei enunciados de questão nem pedidos de cálculo' };
+  };
+  const tituloDoTexto = (t) => { const l = String(t).split('\n').map((x) => x.trim()).find((x) => x.length > 3) || ''; if (!l) return 'Texto colado ' + CU.hoje(); return l.length <= 80 ? l.replace(/[.:;]+$/, '') : l.slice(0, 80).replace(/\s+\S*$/, '') + '…'; };
+
+  async function importar() {
+    const fonte = fonteAtual(); if (!fonte) { setSt('Escolha um arquivo ou cole um texto.'); return; }
+    const escolha = (document.querySelector('input[name=imp-tipo]:checked') || {}).value || 'auto';
+    const file = fonte === 'arquivo' ? arquivo() : null;
+    bLer.disabled = true;
     try {
+      let ex = { text: colado(), pages: null, formato: 'texto' };
       if (file) { setSt('Lendo ' + file.name + '…'); ex = await CU.extract(file); }
-      let text = String(ex.text || '').replace(/\u0000/g, '').trim(); if (colado && file) text += '\n\n' + colado;
-      if (text.length < 20) { setSt(file && ex.formato === 'pdf' ? 'Não achei texto neste PDF: provavelmente é escaneado (imagem). Cole o texto no campo abaixo.' : 'Texto vazio.'); bLer.disabled = false; return; }
-      const titulo = (val('imp-titulo').trim() || (file ? file.name.replace(/\.[^.]+$/, '') : 'Texto colado ' + CU.hoje())).slice(0, 160);
+      const text = String(ex.text || '').replace(/\u0000/g, '').trim();
+      if (text.length < 20) { CU.state.imp = null; CU.state.impRes = null; dash.draw('imp-itens'); setSt(file && ex.formato === 'pdf' ? 'Não achei texto neste PDF: provavelmente é escaneado (imagem). Cole o texto no campo abaixo.' : 'O texto está vazio ou curto demais.'); bLer.disabled = false; return; }
+      const det = CU.tipoDoTexto(text); const tipo = escolha === 'auto' ? det.tipo : escolha;
+      const titulo = (val('imp-titulo').trim() || (file ? file.name.replace(/\.[^.]+$/, '') : tituloDoTexto(text))).slice(0, 160);
       let assetId = '';
-      if (file && (document.getElementById('imp-guardar') || {}).checked) { try { const assets = await claude.use('assets'); if (assets) { setSt('Guardando o original…'); const r = await assets.upload(file); assetId = r && r.id ? r.id : ''; } } catch (e) { CU.say('O texto foi lido, mas o arquivo original não foi guardado (' + (e && e.message ? e.message : e) + ').'); } }
-      const cortado = text.length > 180000; const id = CU.newId();
-      const row = { tipo, titulo, texto: text.slice(0, 180000), cortado, origem: file ? file.name : 'texto colado', formato: ex.formato, paginas: ex.pages || '', aprox: !!ex.aprox, assetId, criadoEm: new Date().toISOString() };
+      if (file && (document.getElementById('imp-guardar') || {}).checked) { try { const assets = await claude.use('assets'); if (assets) { setSt('Guardando o original…'); const r = await assets.upload(file); assetId = r && r.id ? r.id : ''; } } catch (e) { CU.say('O texto foi lido, mas o arquivo original não foi guardado (' + (e && e.message ? e.message : e) + ').', 'bad'); } }
+      const id = CU.newId();
+      const row = { tipo, titulo, texto: text.slice(0, 180000), cortado: text.length > 180000, origem: file ? file.name : 'texto colado', formato: ex.formato, paginas: ex.pages || '', aprox: !!ex.aprox, assetId, criadoEm: new Date().toISOString() };
       try { await CU.saveShared('importados', row, id); } catch (e) { CU.saveErr(e); }
-      if (tipo === 'teoria') { setSt(`"${titulo}" entrou na biblioteca de Teoria (${text.length.toLocaleString('pt-BR')} caracteres${ex.pages ? ', ' + ex.pages + ' páginas' : ''}${ex.aprox ? ', extração aproximada' : ''}).`); CU.state.teoDoc = id; }
-      else processar(id, titulo, text, ex, true);
+      mostrar(id, row, escolha === 'auto' ? det : null, true);
+      limparForm();
     } catch (e) { setSt('Não consegui ler: ' + (e && e.message ? e.message : e)); }
     bLer.disabled = false;
-  });
-  function processar(id, titulo, text, ex, rolar) {
-    let itens = CU.separarExercicios(text); if (!itens.length) itens = [{ titulo, texto: text }];
-    itens = itens.slice(0, 40).map((it) => { const c = CU.classificar(it.texto); return Object.assign(it, { sug: c.slice(0, 3).map((x) => x.id) }); });
-    const rec = itens.filter((it) => it.sug.length).length;
-    const opc = (c) => /opcional/i.test(c.label);
-    const auto = itens.filter((it) => it.sug.length && (() => { const p = CU.preencher(it.sug[0], it.texto); return CU.SOLVERS[it.sug[0]].campos.every((c) => opc(c) || c.tipo === 'lista' || c.tipo === 'texto' || p.auto[c.id]); })()).length;
-    CU.state.imp = { id, titulo, itens, ver: Date.now() }; dash.draw('imp-itens'); dash.draw('llm-contexto');
-    const n = itens.length;
-    setSt(`Pronto: ${n} ${n > 1 ? 'questões separadas' : 'questão separada'}${ex && ex.pages ? ' em ' + ex.pages + ' páginas' : ''}. Tema reconhecido em ${rec}${n - rec ? ' (' + (n - rec) + ' sem tema)' : ''}; todos os números lidos do texto em ${auto}. Logo abaixo, toque em Resolver com calculadora ou Resolver com LLM.`);
-    if (rolar) setTimeout(() => { const el = document.querySelector('[data-draw="imp-itens"]'); if (el && el.firstElementChild) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 60); // no celular a lista aparece fora da tela
   }
+  if (bLer) bLer.addEventListener('click', importar);
+
+  // mostra no quadro de resultado o material indicado (sempre substitui o anterior)
+  function mostrar(id, row, det, rolar) {
+    const R = { id, tipo: row.tipo, titulo: row.titulo, texto: row.texto || '', paginas: row.paginas, aprox: row.aprox, det, ver: Date.now(), calc: {} };
+    if (R.tipo === 'teoria') {
+      CU.state.imp = null; CU.state.teoDoc = id;
+      setSt(`Pronto: "${R.titulo}" entrou na biblioteca da aba Teoria (${R.texto.length.toLocaleString('pt-BR')} caracteres${R.paginas ? ', ' + R.paginas + ' páginas' : ''}).`);
+    } else {
+      let itens = CU.separarExercicios(R.texto); if (!itens.length) itens = [{ titulo: R.titulo, texto: R.texto }];
+      itens = itens.slice(0, 40).map((it) => Object.assign(it, { sug: CU.classificar(it.texto).slice(0, 3).map((x) => x.id) }));
+      R.itens = itens; CU.state.imp = { id, titulo: R.titulo, itens, ver: R.ver };
+      const n = itens.length, rec = itens.filter((it) => it.sug.length).length;
+      setSt(`Pronto: "${R.titulo}" tem ${n} ${n > 1 ? 'questões' : 'questão'}${R.paginas ? ' em ' + R.paginas + ' páginas' : ''}; tema reconhecido em ${rec}. Toque em Resolver na questão que quiser.`);
+    }
+    CU.state.impRes = R; dash.draw('imp-itens'); dash.draw('imp-docs'); dash.draw('llm-contexto'); dash.draw('teo-list'); dash.draw('teo-view');
+    if (rolar) setTimeout(() => { const el = document.querySelector('[data-draw="imp-itens"]'); if (el && el.firstElementChild) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 60);
+  }
+  async function trocarTipo() {
+    const R = CU.state.impRes; if (!R) return; const novo = R.tipo === 'teoria' ? 'exercicio' : 'teoria';
+    const row = rowsOf('importados').find((x) => x.id === R.id) || { titulo: R.titulo, texto: R.texto, paginas: R.paginas };
+    const upd = Object.assign({}, row, { tipo: novo }); delete upd.id;
+    try { await CU.saveShared('importados', upd, R.id); } catch (e) { CU.saveErr(e); }
+    mostrar(R.id, upd, null, true); CU.say(novo === 'teoria' ? 'Agora está na aba Teoria.' : 'Agora está como exercícios.', 'ok');
+  }
+
   dash.draw('imp-itens', {
     mount: () => ({ ver: null }),
     update: (el, m) => {
-      const I = CU.state.imp; if (!I) { if (m.ver !== 'none') { m.ver = 'none'; el.replaceChildren(); } return; } if (m.ver === I.ver) return; m.ver = I.ver;
-      el.innerHTML = `<div class="cu-card cu-pad"><h2 class="cu-h2">Exercícios de "${esc(I.titulo)}"</h2><p class="cu-foot">Cada item foi separado pelo título (Exercício, Questão, 1)…) e o tema foi identificado por palavras-chave. Toque em Resolver na questão que quiser. A calculadora abre com os números que consegui ler do texto, para você conferir antes de calcular.</p>${I.itens.map((it, k) => `<div class="cu-imp-it" data-it="${k}"><div class="cu-row"><b>${esc(it.titulo)}</b>${it.sug.length ? it.sug.map((s, j) => `<span class="cu-chip ${j ? '' : 'ok'}">${esc(CU.SOLVERS[s].nome)}</span>`).join('') : '<span class="cu-chip warn">tema não reconhecido</span>'}</div><details><summary class="cu-foot">Ver enunciado</summary><div class="cu-imp-txt">${esc(it.texto)}</div></details><div class="cu-row" data-acoes><button type="button" class="cu-btn" data-resolver>Resolver com calculadora</button><button type="button" class="cu-btn cu-ghost" data-llm>Resolver com LLM</button></div><div data-sv></div></div>`).join('')}</div>`;
-      el.querySelectorAll('[data-it]').forEach((box) => { const k = +box.dataset.it, it = I.itens[k];
+      const R = CU.state.impRes; if (!R) { if (m.ver !== 'none') { m.ver = 'none'; el.replaceChildren(); } return; } if (m.ver === R.ver) return; m.ver = R.ver;
+      const porque = R.det ? `<p class="cu-imp-det">Entendi como <b>${R.tipo === 'teoria' ? 'teoria' : 'exercícios'}</b>: ${esc(R.det.motivo)}.</p>` : '';
+      const trocar = `<button type="button" class="cu-btn cu-ghost" data-trocar>${R.tipo === 'teoria' ? 'Não é teoria: tratar como exercícios' : 'Não são exercícios: mandar para a Teoria'}</button>`;
+      if (R.tipo === 'teoria') {
+        const prev = R.texto.length > 900 ? R.texto.slice(0, 900).replace(/\s+\S*$/, '') + '…' : R.texto;
+        el.innerHTML = `<div class="cu-card cu-pad cu-imp-res"><div class="cu-row"><span class="cu-chip ok">Teoria</span><h2 class="cu-h2">${esc(R.titulo)}</h2></div>${porque}
+          <p class="cu-foot">Está na biblioteca da aba Teoria, junto dos slides, e entra na busca.</p><div class="cu-imp-txt">${esc(prev)}</div>
+          <div class="cu-row cu-mt"><button type="button" class="cu-btn" data-ir-teoria>Abrir na aba Teoria</button>${trocar}</div></div>`;
+        el.querySelector('[data-ir-teoria]').onclick = () => { CU.state.teoDoc = R.id; CU.openTab('teoria'); dash.draw('teo-view'); dash.draw('teo-list'); };
+        el.querySelector('[data-trocar]').onclick = trocarTipo;
+        return;
+      }
+      el.innerHTML = `<div class="cu-card cu-pad cu-imp-res"><div class="cu-row"><span class="cu-chip ok">Exercícios</span><h2 class="cu-h2">${esc(R.titulo)}</h2></div>${porque}
+        <p class="cu-foot">Cada questão foi separada pelo título (Questão, Exercício, 1)…) e o tema veio das palavras do enunciado. Em Resolver, a calculadora abre com os números que consegui ler: confira, calcule e salve.</p>
+        <div class="cu-row cu-mt"><button type="button" class="cu-btn" data-salvar-todas disabled>Salvar as calculadas em Soluções</button>${trocar}<span class="cu-foot" data-resumo></span></div>
+        ${R.itens.map((it, k) => `<div class="cu-imp-it" data-it="${k}"><div class="cu-row"><b>${esc(it.titulo)}</b>${it.sug.length ? it.sug.map((s, j) => `<span class="cu-chip ${j ? '' : 'ok'}">${esc(CU.SOLVERS[s].nome)}</span>`).join('') : '<span class="cu-chip warn">tema não reconhecido</span>'}<span class="cu-chip" data-est hidden></span></div><details><summary class="cu-foot">Ver enunciado</summary><div class="cu-imp-txt">${esc(it.texto)}</div></details><div class="cu-row" data-acoes><button type="button" class="cu-btn" data-resolver>Resolver com calculadora</button><button type="button" class="cu-btn cu-ghost" data-llm>Resolver com LLM</button></div><div data-sv></div></div>`).join('')}</div>`;
+      const resumo = () => {
+        const xs = Object.values(R.calc), feitas = xs.filter((x) => x.res && !x.res.erro), pend = feitas.filter((x) => !x.salvo).length, salvas = xs.filter((x) => x.salvo).length;
+        const b = el.querySelector('[data-salvar-todas]'); b.disabled = !pend; b.textContent = pend > 1 ? `Salvar as ${pend} calculadas em Soluções` : pend ? 'Salvar a calculada em Soluções' : 'Salvar as calculadas em Soluções';
+        el.querySelector('[data-resumo]').textContent = feitas.length || salvas ? `${feitas.length} de ${R.itens.length} calculadas · ${salvas} em Soluções` : '';
+        el.querySelectorAll('[data-it]').forEach((box) => { const x = R.calc[box.dataset.it], c = box.querySelector('[data-est]'); if (!x || !x.res || x.res.erro) { c.hidden = !(x && x.salvo); if (x && x.salvo) { c.className = 'cu-chip ok'; c.textContent = 'salva em Soluções'; } return; } c.hidden = false; c.className = x.salvo ? 'cu-chip ok' : 'cu-chip warn'; c.textContent = x.salvo ? 'salva em Soluções' : 'calculada · não salva'; });
+      };
+      el.querySelectorAll('[data-it]').forEach((box) => { const k = +box.dataset.it, it = R.itens[k];
         box.querySelector('[data-llm]').onclick = () => CU.levarLLM('item:' + k, 'resolver');
-        box.querySelector('[data-resolver]').onclick = () => { box.querySelector('[data-acoes]').hidden = true; CU.solverUI(box.querySelector('[data-sv]'), { solver: it.sug[0] || '', texto: it.texto, titulo: `${I.titulo} – ${it.titulo}`, origem: 'importado', importId: I.id, llm: () => CU.levarLLM('item:' + k, 'resolver'), onSaved: () => {} }); }; });
+        box.querySelector('[data-resolver]').onclick = () => {
+          box.querySelector('[data-acoes]').hidden = true; const st = (R.calc[k] = { ui: null, res: null, salvo: false });
+          st.ui = CU.solverUI(box.querySelector('[data-sv]'), { solver: it.sug[0] || '', texto: it.texto, titulo: `${R.titulo} – ${it.titulo}`, origem: 'importado', importId: R.id, llm: () => CU.levarLLM('item:' + k, 'resolver'),
+            onCalc: (res) => { st.res = res; st.salvo = false; resumo(); }, onSaved: () => { st.salvo = true; resumo(); } });
+        }; });
+      el.querySelector('[data-salvar-todas]').onclick = async () => { for (const x of Object.values(R.calc)) if (x.res && !x.res.erro && !x.salvo && x.ui) await x.ui.save(); resumo(); };
+      el.querySelector('[data-trocar]').onclick = trocarTipo;
+      resumo();
     },
   });
   dash.draw('imp-docs', (el) => {
     const d = dash.data('importados'); if (d.status !== 'ok') { el.innerHTML = `<p class="cu-foot">${CU.statusMsg(d.status, 'os documentos')}</p>`; return; }
     const xs = d.data.slice().sort((a, b) => String(b.criadoEm).localeCompare(String(a.criadoEm)));
     if (!xs.length) { el.innerHTML = '<p class="cu-foot">Nenhum documento importado ainda.</p>'; return; }
-    el.innerHTML = `<div class="cu-tblw"><table class="cu-table" data-source="importados" data-row-key="id"><thead><tr><th data-field="titulo">Título</th><th data-field="tipo">Tipo</th><th data-field="formato">Formato</th><th data-field="criadoEm">Importado em</th><th>Ações</th></tr></thead><tbody>${xs.map((r) => `<tr data-key="${encodeURIComponent(r.id)}"><td>${esc(r.titulo)}</td><td>${r.tipo === 'teoria' ? 'Teoria' : 'Exercícios'}</td><td>${esc((r.formato || '').toUpperCase())}${r.aprox ? ' (aprox.)' : ''}</td><td>${esc(CU.when(r.criadoEm))}</td><td><span class="cu-row">${r.assetId ? `<a class="cu-btn cu-ghost cu-sm" href="#" data-asset="${esc(r.assetId)}">Original</a>` : ''}<button type="button" class="cu-btn cu-ghost cu-sm" data-open="${esc(r.id)}">${r.tipo === 'teoria' ? 'Ler' : 'Abrir exercícios'}</button><button type="button" class="cu-btn cu-danger cu-sm" data-del="${esc(r.id)}">Excluir</button></span></td></tr>`).join('')}</tbody></table></div>`;
-    el.querySelectorAll('[data-open]').forEach((b) => (b.onclick = () => { const r = xs.find((x) => x.id === b.dataset.open); if (!r) return; if (r.tipo === 'teoria') { CU.state.teoDoc = r.id; CU.openTab('teoria'); dash.draw('teo-view'); dash.draw('teo-list'); } else processar(r.id, r.titulo, r.texto || '', { pages: r.paginas }, true); }));
-    el.querySelectorAll('[data-del]').forEach((b) => (b.onclick = async () => { if (b.dataset.sure !== '1') { b.dataset.sure = '1'; b.textContent = 'Confirmar'; return; } try { await CU.delShared('importados', b.dataset.del); CU.say('Documento excluído deste aparelho.', 'ok'); } catch (e) { CU.saveErr(e); } }));
+    const atual = CU.state.impRes && CU.state.impRes.id;
+    el.innerHTML = `<div class="cu-tblw"><table class="cu-table" data-source="importados" data-row-key="id"><thead><tr><th data-field="titulo">Título</th><th data-field="tipo">Tipo</th><th data-field="formato">Formato</th><th data-field="criadoEm">Importado em</th><th>Ações</th></tr></thead><tbody>${xs.map((r) => `<tr data-key="${encodeURIComponent(r.id)}"><td>${esc(r.titulo)}${r.id === atual ? ' <span class="cu-chip ok">no quadro acima</span>' : ''}</td><td>${r.tipo === 'teoria' ? 'Teoria' : 'Exercícios'}</td><td>${esc((r.formato || '').toUpperCase())}${r.aprox ? ' (aprox.)' : ''}</td><td>${esc(CU.when(r.criadoEm))}</td><td><span class="cu-row">${r.assetId ? `<a class="cu-btn cu-ghost cu-sm" href="#" data-asset="${esc(r.assetId)}">Original</a>` : ''}<button type="button" class="cu-btn cu-ghost cu-sm" data-open="${esc(r.id)}">${r.tipo === 'teoria' ? 'Ler' : 'Abrir exercícios'}</button><button type="button" class="cu-btn cu-danger cu-sm" data-del="${esc(r.id)}">Excluir</button></span></td></tr>`).join('')}</tbody></table></div>`;
+    el.querySelectorAll('[data-open]').forEach((b) => (b.onclick = () => { const r = xs.find((x) => x.id === b.dataset.open); if (!r) return; if (r.tipo === 'teoria') { mostrar(r.id, r, null, false); CU.openTab('teoria'); } else mostrar(r.id, r, null, true); }));
+    el.querySelectorAll('[data-del]').forEach((b) => (b.onclick = async () => { if (b.dataset.sure !== '1') { b.dataset.sure = '1'; b.textContent = 'Confirmar'; return; } try { await CU.delShared('importados', b.dataset.del); if (CU.state.impRes && CU.state.impRes.id === b.dataset.del) { CU.state.impRes = null; CU.state.imp = null; dash.draw('imp-itens'); setSt(''); } CU.say('Documento excluído deste aparelho.', 'ok'); } catch (e) { CU.saveErr(e); } }));
   });
 
   // =============== EXPORTAR
