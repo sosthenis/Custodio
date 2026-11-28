@@ -1,54 +1,54 @@
 {
   "data": "2026-11-28",
-  "gerado": "2026-11-28T05:14:29Z",
+  "gerado": "2026-11-28T08:56:52Z",
   "itens": [
     {
-      "titulo": "Prévia da inflação desacelera para 0,22% em novembro, com alimentos em alta",
-      "resumo": "O IPCA-15 de novembro subiu 0,22%, abaixo dos 0,32% de outubro, e acumula 4,64% em 12 meses. A alimentação no domicílio avançou 2,02%, enquanto a energia elétrica residencial caiu 0,85% e as passagens aéreas recuaram 9,57%.",
-      "custos": "Acompanhar o IPCA ajuda a atualizar orçamentos de custeio e contratos de serviços indexados, como os de manutenção da infraestrutura hídrica.",
-      "fonte": "Agência Gov (dados do IBGE)",
-      "url": "https://agenciagov.ebc.com.br/noticias/202611/ibge-inflacao-perde-ritmo-na-previa-de-novembro",
-      "data": "2026-11-26"
-    },
-    {
-      "titulo": "IGP-M sobe 1,24% em novembro e acumula 6,26% em 12 meses",
-      "resumo": "O IGP-M avançou 1,24% em novembro, depois de 1,47% em outubro, segundo a FGV. Os preços ao produtor (IPA) subiram 1,62%, ao consumidor (IPC) 0,39% e o custo da construção (INCC) 0,30%, com tomate e cebola em destaque.",
-      "custos": "O IGP-M ainda reajusta aluguéis e contratos; junto com o INCC, orienta a revisão de custos de obras e manutenção de açudes e adutoras.",
-      "fonte": "O Povo (dados da FGV)",
-      "url": "https://www.opovo.com.br/noticias/economia/2026/11/27/igp-m-sobe-124-em-novembro-apos-alta-de-147-em-outubro-revela-fgv.html",
+      "titulo": "IGP-M desacelera para 1,24% em novembro; INCC sobe 0,30% no mês",
+      "resumo": "O IGP-M subiu 1,24% em novembro, após 1,47% em outubro, e acumula 6,26% em 12 meses, segundo a FGV. O IPA avançou 1,62%, o IPC 0,39% e o INCC 0,30%, este com 6,77% em 12 meses.",
+      "custos": "Contratos de obras e manutenção reajustados por IGP-M ou INCC pedem revisão das provisões no orçamento de custos da empresa.",
+      "fonte": "BM&C News (dados da FGV)",
+      "url": "https://bmcnews.com.br/economia/igp-m-sobe-1-24-em-novembro-e-desacelera-ante-outubro/",
       "data": "2026-11-27"
     },
     {
-      "titulo": "Dólar cai quase 4% e fecha a R$ 5,51 após escolha de Trabuco para a Fazenda",
-      "resumo": "O dólar comercial fechou a R$ 5,516 na sexta-feira (27), queda de 3,97%, e recuou 7,07% na semana. O movimento seguiu a confirmação de Luiz Carlos Trabuco para comandar a Fazenda no próximo governo Lula.",
-      "custos": "Câmbio mais baixo tende a baratear bombas, motores, tubos e outros insumos importados ou cotados em dólar nas compras da empresa.",
+      "titulo": "Dólar cai 3,97% e fecha a R$ 5,516 após confirmação de Trabuco na Fazenda",
+      "resumo": "O dólar comercial terminou a sexta-feira (27) a R$ 5,516, quinta queda seguida, e perdeu 7,07% na semana, o maior recuo semanal desde outubro de 2008. O mercado reagiu à confirmação de Luiz Carlos Trabuco como futuro ministro da Fazenda.",
+      "custos": "Real mais forte tende a baratear bombas, motores e equipamentos importados ou cotados em dólar, aliviando compras para obras hídricas.",
       "fonte": "Agência Brasil",
       "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/dolar-cai-quase-4-e-fecha-em-r-551-apos-anuncio-de-trabuco",
       "data": "2026-11-27"
     },
     {
-      "titulo": "Aneel mantém bandeira verde e conta de luz não terá cobrança extra em dezembro",
-      "resumo": "A Aneel manteve a bandeira tarifária verde para dezembro, sem acréscimo na conta de luz. A agência citou condições favoráveis de geração, com melhora no nível dos reservatórios no período chuvoso, o que reduz o uso de termelétricas, mais caras.",
-      "custos": "Energia pesa muito no custo variável do bombeamento de água; a bandeira verde evita o adicional por kWh na fatura de dezembro.",
-      "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-dezembro",
+      "titulo": "Aneel mantém bandeira verde em dezembro e conta de luz fica sem cobrança extra",
+      "resumo": "A Aneel manteve para dezembro a bandeira tarifária verde, em vigor desde outubro, sem acréscimo nas contas. A agência citou a melhora dos reservatórios e da geração hidrelétrica no período chuvoso, que reduz o uso de térmicas, mais caras.",
+      "custos": "Sem adicional de bandeira, o custo do kWh no bombeamento e nas estações elevatórias fica mais previsível no fechamento do exercício.",
+      "fonte": "O Tempo",
+      "url": "https://www.otempo.com.br/economia/2026/11/27/dezembro-tera-bandeira-verde-na-conta-de-luz-determina-aneel",
       "data": "2026-11-27"
     },
     {
-      "titulo": "Governo Central tem superávit primário de R$ 52,3 bilhões em outubro",
-      "resumo": "O Tesouro informou superávit de R$ 52,3 bilhões em outubro, acima dos R$ 36,6 bilhões de outubro de 2025. A receita líquida cresceu 5,6% em termos reais; de janeiro a outubro, o déficit acumulado soma R$ 37,9 bilhões.",
-      "custos": "O resultado fiscal da União influencia repasses e convênios federais para obras hídricas e o espaço orçamentário de todo o setor público.",
+      "titulo": "Contas do Governo Central fecham outubro com superávit de R$ 52,3 bilhões",
+      "resumo": "O Tesouro Nacional apurou superávit de R$ 52,3 bilhões em outubro, ante R$ 36,6 bilhões um ano antes e acima da mediana de R$ 43,4 bilhões do Prisma Fiscal. De janeiro a outubro, o déficit primário soma R$ 37,9 bilhões.",
+      "custos": "O resultado fiscal da União condiciona o espaço para convênios e transferências federais que financiam obras hídricas estaduais.",
       "fonte": "Agência Gov (dados do Tesouro Nacional)",
       "url": "https://agenciagov.ebc.com.br/noticias/202611/governo-central-registra-superavit-primario-de-r-52-3-bilhoes-em-outubro",
       "data": "2026-11-27"
     },
     {
-      "titulo": "IFI projeta que alíquota da CBS poderia cair de 11,3% para 7% sem isenções",
-      "resumo": "A Instituição Fiscal Independente entregou ao relator da reforma tributária, senador Eduardo Braga, projeções para a CBS. Sem isenções fiscais e com a arrecadação mantida, a alíquota poderia cair de 11,3% para 7%, segundo a estimativa.",
-      "custos": "A alíquota da CBS vai pesar nos preços de insumos e serviços contratados e nos créditos tributários que a empresa precisa planejar.",
-      "fonte": "TV Senado",
-      "url": "https://www12.senado.leg.br/tv/programas/senado-noticias/2026/11/revista-da-semana-ifi-apresenta-projecoes-para-o-calculo-da-aliquota-da-cbs-na-reforma-tributaria",
+      "titulo": "Agergs aprova reajuste de 4,63% na água e esgoto da Corsan a partir de janeiro",
+      "resumo": "A agência reguladora gaúcha Agergs autorizou reajuste anual de 4,63% nas tarifas de água e esgoto da Corsan em 245 municípios, com vigência em 1º de janeiro de 2027. O índice corresponde ao IPCA acumulado de novembro de 2025 a outubro de 2026.",
+      "custos": "Reajuste pelo IPCA mostra o repasse de inflação às tarifas e serve de referência para discutir a recomposição da tarifa de água bruta.",
+      "fonte": "Rádio Fandango (dados da Agergs)",
+      "url": "https://www.radiofandango.com.br/2026/11/26/conta-de-agua-tera-reajuste-de-463-a-partir-de-1o-de-janeiro",
       "data": "2026-11-26"
+    },
+    {
+      "titulo": "Relator da CBS quer recalcular alíquota de 11,3% e entregar parecer até 9 de dezembro",
+      "resumo": "O relator da CBS no Senado, Eduardo Braga, acha elevada a alíquota de 11,3% validada pelo TCU e prevê parecer até 9 de dezembro. Ele propõe medir a cada trimestre, a partir de 2027, o efeito da queda da sonegação.",
+      "custos": "A alíquota final da CBS influenciará o custo de insumos e serviços contratados a partir de 2027 e o planejamento de créditos tributários.",
+      "fonte": "Portal Contábeis (com informações da Folha de S.Paulo)",
+      "url": "https://www.contabeis.com.br/noticias/81234/aliquota-da-cbs-relator-preve-recalculo-e-relatorio-ate-9-de-dezembro/",
+      "data": "2026-11-27"
     }
   ]
 }
