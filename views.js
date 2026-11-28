@@ -266,24 +266,26 @@
       const row = { tipo, titulo, texto: text.slice(0, 180000), cortado, origem: file ? file.name : 'texto colado', formato: ex.formato, paginas: ex.pages || '', aprox: !!ex.aprox, assetId, criadoEm: new Date().toISOString() };
       try { await CU.saveShared('importados', row, id); } catch (e) { CU.saveErr(e); }
       if (tipo === 'teoria') { setSt(`"${titulo}" entrou na biblioteca de Teoria (${text.length.toLocaleString('pt-BR')} caracteres${ex.pages ? ', ' + ex.pages + ' páginas' : ''}${ex.aprox ? ', extração aproximada' : ''}).`); CU.state.teoDoc = id; }
-      else processar(id, titulo, text, ex);
+      else processar(id, titulo, text, ex, true);
     } catch (e) { setSt('Não consegui ler: ' + (e && e.message ? e.message : e)); }
     bLer.disabled = false;
   });
-  function processar(id, titulo, text, ex) {
+  function processar(id, titulo, text, ex, rolar) {
     let itens = CU.separarExercicios(text); if (!itens.length) itens = [{ titulo, texto: text }];
     itens = itens.slice(0, 40).map((it) => { const c = CU.classificar(it.texto); return Object.assign(it, { sug: c.slice(0, 3).map((x) => x.id) }); });
     const rec = itens.filter((it) => it.sug.length).length;
     const opc = (c) => /opcional/i.test(c.label);
     const auto = itens.filter((it) => it.sug.length && (() => { const p = CU.preencher(it.sug[0], it.texto); return CU.SOLVERS[it.sug[0]].campos.every((c) => opc(c) || c.tipo === 'lista' || c.tipo === 'texto' || p.auto[c.id]); })()).length;
     CU.state.imp = { id, titulo, itens, ver: Date.now() }; dash.draw('imp-itens'); dash.draw('llm-contexto');
-    setSt(`${itens.length} ${itens.length > 1 ? 'itens encontrados' : 'item encontrado'}${ex && ex.pages ? ' em ' + ex.pages + ' páginas' : ''}: ${rec} com tema reconhecido (em ${auto} consegui ler todos os dados), ${itens.length - rec} sem tema. Nada foi resolvido: clique em Resolver no item que quiser.`);
+    const n = itens.length;
+    setSt(`Pronto: ${n} ${n > 1 ? 'questões separadas' : 'questão separada'}${ex && ex.pages ? ' em ' + ex.pages + ' páginas' : ''}. Tema reconhecido em ${rec}${n - rec ? ' (' + (n - rec) + ' sem tema)' : ''}; todos os números lidos do texto em ${auto}. Logo abaixo, toque em Resolver com calculadora ou Resolver com LLM.`);
+    if (rolar) setTimeout(() => { const el = document.querySelector('[data-draw="imp-itens"]'); if (el && el.firstElementChild) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 60); // no celular a lista aparece fora da tela
   }
   dash.draw('imp-itens', {
     mount: () => ({ ver: null }),
     update: (el, m) => {
       const I = CU.state.imp; if (!I) { if (m.ver !== 'none') { m.ver = 'none'; el.replaceChildren(); } return; } if (m.ver === I.ver) return; m.ver = I.ver;
-      el.innerHTML = `<div class="cu-card cu-pad"><h2 class="cu-h2">Exercícios de "${esc(I.titulo)}"</h2><p class="cu-foot">Cada item foi separado pelo título (Exercício, Questão, 1)…) e o tema foi identificado por palavras-chave. Nada foi resolvido: clique em Resolver no item que quiser. A calculadora abre com os números que consegui ler do texto, para você conferir antes de calcular.</p>${I.itens.map((it, k) => `<div class="cu-imp-it" data-it="${k}"><div class="cu-row"><b>${esc(it.titulo)}</b>${it.sug.length ? it.sug.map((s, j) => `<span class="cu-chip ${j ? '' : 'ok'}">${esc(CU.SOLVERS[s].nome)}</span>`).join('') : '<span class="cu-chip warn">tema não reconhecido</span>'}</div><details><summary class="cu-foot">Ver enunciado</summary><div class="cu-imp-txt">${esc(it.texto)}</div></details><div class="cu-row" data-acoes><button type="button" class="cu-btn" data-resolver>Resolver com calculadora</button><button type="button" class="cu-btn cu-ghost" data-llm>Resolver com LLM</button></div><div data-sv></div></div>`).join('')}</div>`;
+      el.innerHTML = `<div class="cu-card cu-pad"><h2 class="cu-h2">Exercícios de "${esc(I.titulo)}"</h2><p class="cu-foot">Cada item foi separado pelo título (Exercício, Questão, 1)…) e o tema foi identificado por palavras-chave. Toque em Resolver na questão que quiser. A calculadora abre com os números que consegui ler do texto, para você conferir antes de calcular.</p>${I.itens.map((it, k) => `<div class="cu-imp-it" data-it="${k}"><div class="cu-row"><b>${esc(it.titulo)}</b>${it.sug.length ? it.sug.map((s, j) => `<span class="cu-chip ${j ? '' : 'ok'}">${esc(CU.SOLVERS[s].nome)}</span>`).join('') : '<span class="cu-chip warn">tema não reconhecido</span>'}</div><details><summary class="cu-foot">Ver enunciado</summary><div class="cu-imp-txt">${esc(it.texto)}</div></details><div class="cu-row" data-acoes><button type="button" class="cu-btn" data-resolver>Resolver com calculadora</button><button type="button" class="cu-btn cu-ghost" data-llm>Resolver com LLM</button></div><div data-sv></div></div>`).join('')}</div>`;
       el.querySelectorAll('[data-it]').forEach((box) => { const k = +box.dataset.it, it = I.itens[k];
         box.querySelector('[data-llm]').onclick = () => CU.levarLLM('item:' + k, 'resolver');
         box.querySelector('[data-resolver]').onclick = () => { box.querySelector('[data-acoes]').hidden = true; CU.solverUI(box.querySelector('[data-sv]'), { solver: it.sug[0] || '', texto: it.texto, titulo: `${I.titulo} – ${it.titulo}`, origem: 'importado', importId: I.id, llm: () => CU.levarLLM('item:' + k, 'resolver'), onSaved: () => {} }); }; });
@@ -294,7 +296,7 @@
     const xs = d.data.slice().sort((a, b) => String(b.criadoEm).localeCompare(String(a.criadoEm)));
     if (!xs.length) { el.innerHTML = '<p class="cu-foot">Nenhum documento importado ainda.</p>'; return; }
     el.innerHTML = `<div class="cu-tblw"><table class="cu-table" data-source="importados" data-row-key="id"><thead><tr><th data-field="titulo">Título</th><th data-field="tipo">Tipo</th><th data-field="formato">Formato</th><th data-field="criadoEm">Importado em</th><th>Ações</th></tr></thead><tbody>${xs.map((r) => `<tr data-key="${encodeURIComponent(r.id)}"><td>${esc(r.titulo)}</td><td>${r.tipo === 'teoria' ? 'Teoria' : 'Exercícios'}</td><td>${esc((r.formato || '').toUpperCase())}${r.aprox ? ' (aprox.)' : ''}</td><td>${esc(CU.when(r.criadoEm))}</td><td><span class="cu-row">${r.assetId ? `<a class="cu-btn cu-ghost cu-sm" href="#" data-asset="${esc(r.assetId)}">Original</a>` : ''}<button type="button" class="cu-btn cu-ghost cu-sm" data-open="${esc(r.id)}">${r.tipo === 'teoria' ? 'Ler' : 'Abrir exercícios'}</button><button type="button" class="cu-btn cu-danger cu-sm" data-del="${esc(r.id)}">Excluir</button></span></td></tr>`).join('')}</tbody></table></div>`;
-    el.querySelectorAll('[data-open]').forEach((b) => (b.onclick = () => { const r = xs.find((x) => x.id === b.dataset.open); if (!r) return; if (r.tipo === 'teoria') { CU.state.teoDoc = r.id; CU.openTab('teoria'); dash.draw('teo-view'); dash.draw('teo-list'); } else processar(r.id, r.titulo, r.texto || '', { pages: r.paginas }); }));
+    el.querySelectorAll('[data-open]').forEach((b) => (b.onclick = () => { const r = xs.find((x) => x.id === b.dataset.open); if (!r) return; if (r.tipo === 'teoria') { CU.state.teoDoc = r.id; CU.openTab('teoria'); dash.draw('teo-view'); dash.draw('teo-list'); } else processar(r.id, r.titulo, r.texto || '', { pages: r.paginas }, true); }));
     el.querySelectorAll('[data-del]').forEach((b) => (b.onclick = async () => { if (b.dataset.sure !== '1') { b.dataset.sure = '1'; b.textContent = 'Confirmar'; return; } try { await CU.delShared('importados', b.dataset.del); CU.say('Documento excluído deste aparelho.', 'ok'); } catch (e) { CU.saveErr(e); } }));
   });
 
