@@ -15,6 +15,10 @@ Aplicativo de estudo da disciplina **Controle e Gestão de Custos** (EHP714-A) d
 - **LLMs:** monta o pedido com as convenções da disciplina para Claude, ChatGPT ou Gemini.
 - **Importar e exportar:** importa PDF, DOCX, PPTX e TXT; exporta em PDF; troca soluções com a turma.
 
+## Ajuda (botão HELP)
+
+No canto da tela, o botão **HELP** abre a ajuda do Custodio: primeiros passos, o que cada área faz, novidades e perguntas frequentes, com busca e botões que levam direto a cada área. Atalho: tecla **?** ou **F1**; **Esc** fecha. Os textos ficam em `help.js` (atualize o tópico quando uma função mudar) e as novidades vêm da lista do `novidades.js`.
+
 ## Primeira vez
 
 Na primeira visita, um assistente de 4 ou 5 passos ajuda a:
