@@ -116,18 +116,24 @@
   const mark = (txt, terms) => { let h = esc(txt); terms.forEach((t) => { if (t.length < 2) return; const re = new RegExp('(' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi'); h = h.replace(re, '<span class="cu-mark">$1</span>'); }); return h; };
   const snippet = (txt, terms) => { const f = CU.fold(txt); let k = -1; for (const t of terms) { k = f.indexOf(t); if (k >= 0) break; } if (k < 0) return ''; const a = Math.max(0, k - 60); return (a ? '…' : '') + txt.slice(a, k + 120).replace(/\s+/g, ' ') + '…'; };
   dash.draw('teo-list', (el) => {
-    const N = dash.data('notas'); if (N.status !== 'ok') { el.innerHTML = `<p class="cu-foot">${CU.statusMsg(N.status, 'as notas de aula')}</p>`; return; }
+    const N = dash.data('notas');
     const sec = val('teo-secao'), qs = val('teo-busca').trim(), terms = CU.fold(qs).split(/\s+/).filter(Boolean); const raw = qs.split(/\s+/).filter(Boolean);
     const hit = (s) => { const f = CU.fold(s); return terms.every((t) => f.includes(t)); };
     let h = '';
-    if (sec !== 'imp') {
-      const xs = N.data.filter((r) => (!sec || String(r.secao) === sec) && (!terms.length || hit(r.titulo + ' ' + r.texto)));
-      let last = null; xs.forEach((r) => { if (r.secaoNome !== last) { last = r.secaoNome; h += `<div class="cu-grp">${esc(r.secao !== '0' ? r.secao + '. ' : '')}${esc(r.secaoNome)}</div>`; } h += `<button type="button" class="cu-li ${!CU.state.teoDoc && CU.state.slide === r.slide ? 'on' : ''}" data-slide="${r.slide}"><span class="t">${terms.length ? mark(r.titulo, raw) : esc(r.titulo)}</span><span class="s">Slide ${r.slide}${r.lido === 'imagem' ? ' · transcrito da imagem' : ''}</span>${terms.length ? `<span class="cu-snip">${mark(snippet(r.texto, terms), raw)}</span>` : ''}</button>`; });
-      if (!xs.length) h += '<p class="cu-foot">Nenhum slide com esses termos.</p>';
+    // documentos importados como teoria: sempre no topo da lista, em qualquer seção escolhida (só a busca filtra),
+    // do mais novo para o mais antigo. Antes ficavam depois dos 87 slides e sumiam quando havia uma seção escolhida.
+    const I = rowsOf('importados').filter((r) => r.tipo === 'teoria' && (!terms.length || hit((r.titulo || '') + ' ' + (r.texto || '')))).sort((a, b) => String(b.criadoEm || '').localeCompare(String(a.criadoEm || '')));
+    if (I.length || sec === 'imp') {
+      const novo = (r) => Date.now() - (Date.parse(r.criadoEm || '') || 0) < 864e5;
+      h += `<div class="cu-grp">Seus documentos importados (${I.length})</div>` + (I.map((r) => `<button type="button" class="cu-li ${CU.state.teoDoc === r.id ? 'on' : ''}" data-doc="${esc(r.id)}"><span class="t">${terms.length ? mark(r.titulo || '', raw) : esc(r.titulo)}</span><span class="s">${esc((r.formato || '').toUpperCase())} · ${esc(CU.when(r.criadoEm))}${novo(r) ? ' · <b>novo</b>' : ''}</span>${terms.length ? `<span class="cu-snip">${mark(snippet(r.texto || '', terms), raw)}</span>` : ''}</button>`).join('') || `<p class="cu-foot">${terms.length ? 'Nenhum documento importado com esses termos.' : 'Nenhum ainda. Importe teoria na aba Importar e exportar.'}</p>`);
     }
-    const I = rowsOf('importados').filter((r) => r.tipo === 'teoria' && (!terms.length || hit((r.titulo || '') + ' ' + (r.texto || ''))));
-    if (sec === 'imp' || (!sec && (I.length || dash.data('importados').status === 'ok'))) {
-      h += `<div class="cu-grp">Documentos importados (${I.length})</div>` + (I.map((r) => `<button type="button" class="cu-li ${CU.state.teoDoc === r.id ? 'on' : ''}" data-doc="${esc(r.id)}"><span class="t">${esc(r.titulo)}</span><span class="s">${esc((r.formato || '').toUpperCase())} · ${esc(CU.when(r.criadoEm))}</span>${terms.length ? `<span class="cu-snip">${mark(snippet(r.texto || '', terms), raw)}</span>` : ''}</button>`).join('') || '<p class="cu-foot">Nenhum. Importe teoria na aba Importar e exportar.</p>');
+    if (sec !== 'imp') {
+      if (N.status !== 'ok') h += `<p class="cu-foot">${CU.statusMsg(N.status, 'as notas de aula')}</p>`;
+      else {
+        const xs = N.data.filter((r) => (!sec || String(r.secao) === sec) && (!terms.length || hit(r.titulo + ' ' + r.texto)));
+        let last = null; xs.forEach((r) => { if (r.secaoNome !== last) { last = r.secaoNome; h += `<div class="cu-grp">${esc(r.secao !== '0' ? r.secao + '. ' : '')}${esc(r.secaoNome)}</div>`; } h += `<button type="button" class="cu-li ${!CU.state.teoDoc && CU.state.slide === r.slide ? 'on' : ''}" data-slide="${r.slide}"><span class="t">${terms.length ? mark(r.titulo, raw) : esc(r.titulo)}</span><span class="s">Slide ${r.slide}${r.lido === 'imagem' ? ' · transcrito da imagem' : ''}</span>${terms.length ? `<span class="cu-snip">${mark(snippet(r.texto, terms), raw)}</span>` : ''}</button>`; });
+        if (!xs.length) h += '<p class="cu-foot">Nenhum slide com esses termos.</p>';
+      }
     }
     el.innerHTML = h;
     el.querySelectorAll('[data-slide]').forEach((b) => (b.onclick = () => { CU.state.slide = +b.dataset.slide; CU.state.teoDoc = null; dash.draw('teo-view'); dash.draw('teo-list'); }));
@@ -135,7 +141,7 @@
   });
   dash.draw('teo-view', (el) => {
     if (CU.state.teoDoc) {
-      const r = rowsOf('importados').find((x) => x.id === CU.state.teoDoc); if (!r) { el.innerHTML = '<p class="cu-foot">Documento não encontrado.</p>'; return; }
+      const r = rowsOf('importados').find((x) => x.id === CU.state.teoDoc); if (!r) { el.innerHTML = dash.data('importados').status === 'ok' ? '<p class="cu-foot">Este documento não está guardado neste aparelho. Se você o importou em outro aparelho, entre com a mesma conta da turma nos dois para ele aparecer aqui.</p>' : '<p class="cu-foot">Carregando os documentos…</p>'; return; }
       el.innerHTML = `<div class="cu-card cu-pad"><div class="cu-crumb">Documento importado · ${esc((r.formato || '').toUpperCase())}${r.paginas ? ' · ' + esc(r.paginas) + ' p.' : ''} · ${esc(CU.when(r.criadoEm))}</div><h2 class="cu-h2">${esc(r.titulo)}</h2>${r.aprox ? '<p class="cu-foot">Texto extraído de .doc antigo de forma aproximada.</p>' : ''}${r.cortado ? '<p class="cu-foot">Texto muito longo: foi guardado só o início (180 mil caracteres).</p>' : ''}
         <div class="cu-row">${r.assetId ? `<a class="cu-btn cu-ghost" href="#" data-asset="${esc(r.assetId)}">Abrir original</a>` : ''}<button type="button" class="cu-btn cu-ghost" data-llm>Pedir explicação a uma LLM</button><button type="button" class="cu-btn cu-ghost" data-pdf>Exportar texto em PDF</button></div>
         <div class="cu-teo-text cu-mt" data-source="importados" data-where="id=${encodeURIComponent(r.id)}" data-field="texto">${esc(r.texto || '')}</div></div>`;
@@ -153,6 +159,17 @@
     el.querySelectorAll('[data-nav]').forEach((b) => (b.onclick = () => { CU.state.slide = Math.min(87, Math.max(1, r.slide + +b.dataset.nav)); dash.draw('teo-view'); dash.draw('teo-list'); }));
     el.querySelector('[data-llm]').onclick = () => CU.levarLLM('slide:' + r.slide, 'explicar');
   });
+  // abre um documento importado na aba Teoria e o deixa à vista (lista no topo; no celular, rola até o texto)
+  CU.abrirDocTeoria = (id) => {
+    CU.state.teoDoc = id;
+    const b = document.getElementById('teo-busca'); if (b && b.value) b.value = '';
+    CU.openTab('teoria'); dash.draw('teo-list'); dash.draw('teo-view');
+    setTimeout(() => {
+      const l = document.querySelector('.cu-teo-list'), v = document.querySelector('.cu-teo-view'); if (l) l.scrollTop = 0;
+      const empilhado = l && v && l.getBoundingClientRect().bottom <= v.getBoundingClientRect().top + 1; // celular: lista em cima, texto embaixo
+      const alvo = empilhado ? v : document.getElementById('cu-app'); if (alvo && alvo.scrollIntoView) alvo.scrollIntoView({ block: 'start' });
+    }, 60);
+  };
 
   // =============== ARTIGO
   const ART = { loaded: false, dirty: false, saving: false, at: null, err: null };
@@ -302,7 +319,13 @@
       if (file && (document.getElementById('imp-guardar') || {}).checked) { try { const assets = await claude.use('assets'); if (assets) { setSt('Guardando o original…'); const r = await assets.upload(file); assetId = r && r.id ? r.id : ''; } } catch (e) { CU.say('O texto foi lido, mas o arquivo original não foi guardado (' + (e && e.message ? e.message : e) + ').', 'bad'); } }
       const id = CU.newId();
       const row = { tipo, titulo, texto: text.slice(0, 180000), cortado: text.length > 180000, origem: file ? file.name : 'texto colado', formato: ex.formato, paginas: ex.pages || '', aprox: !!ex.aprox, assetId, criadoEm: new Date().toISOString() };
-      try { await CU.saveShared('importados', row, id); } catch (e) { CU.saveErr(e); }
+      // só diz "Pronto" se o documento ficou mesmo guardado; se não, avisa e mantém o formulário para tentar de novo
+      let erro = null; try { await CU.saveShared('importados', row, id); } catch (e) { erro = e; }
+      if (erro || !rowsOf('importados').some((x) => x.id === id)) {
+        CU.state.impRes = null; CU.state.imp = null; dash.draw('imp-itens');
+        setSt(`Não consegui guardar "${titulo}" neste aparelho${erro && erro.message ? ' (' + erro.message + ')' : ''}, então ele ainda não está na aba ${tipo === 'teoria' ? 'Teoria' : 'de exercícios'}. O formulário continua preenchido: toque em Ler e processar de novo. Se repetir, saia da janela anônima ou libere espaço no aparelho.`);
+        CU.saveErr(erro); bLer.disabled = false; return;
+      }
       mostrar(id, row, escolha === 'auto' ? det : null, true);
       limparForm();
     } catch (e) { setSt('Não consegui ler: ' + (e && e.message ? e.message : e)); }
@@ -315,7 +338,7 @@
     const R = { id, tipo: row.tipo, titulo: row.titulo, texto: row.texto || '', paginas: row.paginas, aprox: row.aprox, det, ver: Date.now(), calc: {} };
     if (R.tipo === 'teoria') {
       CU.state.imp = null; CU.state.teoDoc = id;
-      setSt(`Pronto: "${R.titulo}" entrou na biblioteca da aba Teoria (${R.texto.length.toLocaleString('pt-BR')} caracteres${R.paginas ? ', ' + R.paginas + ' páginas' : ''}).`);
+      setSt(`Pronto: "${R.titulo}" entrou na aba Teoria, no topo da lista, em "Seus documentos importados" (${R.texto.length.toLocaleString('pt-BR')} caracteres${R.paginas ? ', ' + R.paginas + ' páginas' : ''}).`);
     } else {
       let itens = CU.separarExercicios(R.texto); if (!itens.length) itens = [{ titulo: R.titulo, texto: R.texto }];
       itens = itens.slice(0, 40).map((it) => Object.assign(it, { sug: CU.classificar(it.texto).slice(0, 3).map((x) => x.id) }));
@@ -330,7 +353,7 @@
     const R = CU.state.impRes; if (!R) return; const novo = R.tipo === 'teoria' ? 'exercicio' : 'teoria';
     const row = rowsOf('importados').find((x) => x.id === R.id) || { titulo: R.titulo, texto: R.texto, paginas: R.paginas };
     const upd = Object.assign({}, row, { tipo: novo }); delete upd.id;
-    try { await CU.saveShared('importados', upd, R.id); } catch (e) { CU.saveErr(e); }
+    try { await CU.saveShared('importados', upd, R.id); } catch (e) { CU.saveErr(e); return; }
     mostrar(R.id, upd, null, true); CU.say(novo === 'teoria' ? 'Agora está na aba Teoria.' : 'Agora está como exercícios.', 'ok');
   }
 
@@ -343,9 +366,9 @@
       if (R.tipo === 'teoria') {
         const prev = R.texto.length > 900 ? R.texto.slice(0, 900).replace(/\s+\S*$/, '') + '…' : R.texto;
         el.innerHTML = `<div class="cu-card cu-pad cu-imp-res"><div class="cu-row"><span class="cu-chip ok">Teoria</span><h2 class="cu-h2">${esc(R.titulo)}</h2></div>${porque}
-          <p class="cu-foot">Está na biblioteca da aba Teoria, junto dos slides, e entra na busca.</p><div class="cu-imp-txt">${esc(prev)}</div>
+          <p class="cu-foot">Está na aba Teoria, no topo da lista, em <b>Seus documentos importados</b> (aparece em qualquer seção escolhida) e entra na busca. ${window.CUC && CUC.isMember && CUC.isMember() ? 'Vai também para os seus outros aparelhos pela conta da turma.' : 'Fica guardado neste aparelho; para vê-lo também no celular ou no computador, entre com a conta da turma nos dois (Início → Turma e sincronização).'}</p><div class="cu-imp-txt">${esc(prev)}</div>
           <div class="cu-row cu-mt"><button type="button" class="cu-btn" data-ir-teoria>Abrir na aba Teoria</button>${trocar}</div></div>`;
-        el.querySelector('[data-ir-teoria]').onclick = () => { CU.state.teoDoc = R.id; CU.openTab('teoria'); dash.draw('teo-view'); dash.draw('teo-list'); };
+        el.querySelector('[data-ir-teoria]').onclick = () => CU.abrirDocTeoria(R.id);
         el.querySelector('[data-trocar]').onclick = trocarTipo;
         return;
       }
@@ -396,7 +419,7 @@
     if (!xs.length) { el.innerHTML = '<p class="cu-foot">Nenhum documento importado ainda.</p>'; return; }
     const atual = CU.state.impRes && CU.state.impRes.id;
     el.innerHTML = `<div class="cu-tblw"><table class="cu-table" data-source="importados" data-row-key="id"><thead><tr><th data-field="titulo">Título</th><th data-field="tipo">Tipo</th><th data-field="formato">Formato</th><th data-field="criadoEm">Importado em</th><th>Ações</th></tr></thead><tbody>${xs.map((r) => `<tr data-key="${encodeURIComponent(r.id)}"><td>${esc(r.titulo)}${r.id === atual ? ' <span class="cu-chip ok">no quadro acima</span>' : ''}</td><td>${r.tipo === 'teoria' ? 'Teoria' : 'Exercícios'}</td><td>${esc((r.formato || '').toUpperCase())}${r.aprox ? ' (aprox.)' : ''}</td><td>${esc(CU.when(r.criadoEm))}</td><td><span class="cu-row">${r.assetId ? `<a class="cu-btn cu-ghost cu-sm" href="#" data-asset="${esc(r.assetId)}">Original</a>` : ''}<button type="button" class="cu-btn cu-ghost cu-sm" data-open="${esc(r.id)}">${r.tipo === 'teoria' ? 'Ler' : 'Abrir exercícios'}</button><button type="button" class="cu-btn cu-danger cu-sm" data-del="${esc(r.id)}">Excluir</button></span></td></tr>`).join('')}</tbody></table></div>`;
-    el.querySelectorAll('[data-open]').forEach((b) => (b.onclick = () => { const r = xs.find((x) => x.id === b.dataset.open); if (!r) return; if (r.tipo === 'teoria') { mostrar(r.id, r, null, false); CU.openTab('teoria'); } else mostrar(r.id, r, null, true); }));
+    el.querySelectorAll('[data-open]').forEach((b) => (b.onclick = () => { const r = xs.find((x) => x.id === b.dataset.open); if (!r) return; if (r.tipo === 'teoria') CU.abrirDocTeoria(r.id); else mostrar(r.id, r, null, true); }));
     el.querySelectorAll('[data-del]').forEach((b) => (b.onclick = async () => { if (b.dataset.sure !== '1') { b.dataset.sure = '1'; b.textContent = 'Confirmar'; return; } try { await CU.delShared('importados', b.dataset.del); if (CU.state.impRes && CU.state.impRes.id === b.dataset.del) { CU.state.impRes = null; CU.state.imp = null; dash.draw('imp-itens'); setSt(''); } CU.say('Documento excluído deste aparelho.', 'ok'); } catch (e) { CU.saveErr(e); } }));
   });
 

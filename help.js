@@ -82,7 +82,7 @@
       itens: ['Texto e imagem de cada slide lado a lado; os slides que são só imagem foram transcritos e estão marcados.',
         'Busque por palavra (ex.: margem de segurança, ABC, preço de transferência) ou filtre por seção.',
         'Em cada slide: pedir explicação a uma LLM e exportar o texto em PDF.',
-        'Os documentos que você importar como teoria entram aqui, também com busca.'] },
+        'Os documentos que você importar como teoria aparecem no topo da lista, em "Seus documentos importados", qualquer que seja a seção escolhida, e entram na busca.'] },
     { id: 'mural', aba: 'mural', titulo: 'Mural e tira-dúvidas', resumo: 'O canal da turma com os professores. Precisa de conta aprovada.',
       itens: ['Mural: avisos, notícias, exercícios extras e leituras publicados pelos professores.',
         'Tira-dúvidas: o aluno pergunta sobre o conteúdo; o professor responde ou marca "Vou tratar em aula".',
@@ -108,7 +108,7 @@
         'Lê uma fonte por vez: o arquivo ou o texto colado, o que você mexeu por último. A linha "Vai ler" mostra qual. Depois de importar, o formulário fica limpo para o próximo.',
         '"Descobrir sozinho" decide se é lista de exercícios ou teoria e mostra o motivo; se errar, toque em "Não é teoria" ou "Não são exercícios" e ele troca.',
         'Exercícios: cada questão ganha Resolver com calculadora e Resolver com LLM. Calcular só mostra a conta; para guardar, toque em Salvar em Soluções (o botão fica azul depois do cálculo) ou em "Salvar as calculadas" no topo da lista.',
-        'Teoria: o documento entra na aba Teoria, junto dos slides, com busca.',
+        'Teoria: o documento entra no topo da aba Teoria, em "Seus documentos importados", com busca. Se o aparelho não conseguir guardar, o Custodio avisa e mantém o formulário preenchido para tentar de novo.',
         'O quadro abaixo do botão mostra sempre o material que acabou de entrar. Os anteriores ficam em Documentos importados (Abrir ou Ler).',
         'Exportar em PDF: lista completa resolvida, quadro-resumo, soluções salvas, texto dos 87 slides e rascunho do artigo.',
         'Cópia de segurança (JSON) e pacote de soluções para a turma. "Importar arquivo do Custodio" nunca apaga nada: só acrescenta ou atualiza.'] },
@@ -136,6 +136,7 @@
         ['Como levo tudo para outro aparelho?', 'Entre com a mesma conta nos dois, ou gere a "Cópia de segurança dos meus dados" num aparelho e use "Importar arquivo do Custodio" no outro.'],
         ['O app não mostra o que mudou.', 'Clique em "Atualizar agora" na faixa do alto. Se ela não aparecer, feche e abra o app de novo.'],
         ['Com quem falo?', 'Dúvida de conteúdo: tira-dúvidas. Prazos, notas e assuntos pessoais: direto com os professores. Problema no app: com o administrador da turma (@Sosthenis).'],
+        ['Importei teoria e não acho na aba Teoria.', 'Ela fica no topo da lista da aba Teoria, em "Seus documentos importados" (o mais novo primeiro), em qualquer seção. Também está em Importar e exportar → Documentos importados → Ler. Se você importou em outro aparelho, entre com a mesma conta da turma nos dois. Se ainda não aparecer, clique em "Atualizar agora" na faixa do alto.'],
         ['Tem atalho?', 'A tecla ? (ou F1) abre esta ajuda, e Esc fecha.']] },
   ];
   const TITULO_ABA = { inicio: 'Início', exercicios: 'Exercícios', solucoes: 'Soluções', teoria: 'Teoria', mural: 'Mural e tira-dúvidas', disciplina: 'Disciplina', artigo: 'Artigo', llms: 'LLMs', importar: 'Importar e exportar' };
