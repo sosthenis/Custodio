@@ -33,7 +33,7 @@
         'Quando sair uma versão nova, aparece no alto a faixa "Há uma versão nova do Custodio": clique em "Atualizar agora".'],
       acoes: [['Configurar este aparelho', () => { fechar(); if (window.CUW) CUW.abrir(); }], ['Rever as boas-vindas', () => { fechar(); if (window.CUB) CUB.abrir(); }]] },
     { id: 'inicio', aba: 'inicio', titulo: 'Início', resumo: 'O painel do dia: onde você parou, o que fazer hoje e o material da disciplina.',
-      itens: ['O Custódio cumprimenta, pergunta como vai o mestrado (a resposta fica só no aparelho), sugere música, evento ou leitura e, de vez em quando, oferece uma missão em forma de história.',
+      itens: ['O Custódio cumprimenta você conforme a hora do dia: bom dia, boa tarde ou boa noite.',
         'Progresso: quantas das 21 questões da lista você marcou como estudadas, com o botão para continuar.',
         'Para hoje: a próxima questão, a teoria do bloco dela e a próxima parte do artigo que ainda não tem rascunho.',
         'Blocos da lista: o avanço em cada bloco do programa.',

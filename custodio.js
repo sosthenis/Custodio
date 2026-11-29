@@ -1,5 +1,5 @@
-/* Custodio · custodio.js — o Custódio conversa: cumprimenta, pergunta como vai o mestrado, sugere música, evento ou leitura
-   e, de vez em quando, oferece uma missão em forma de história para resolver brincando. Tudo fica neste aparelho. */
+/* Custodio · custodio.js — o Custódio cumprimenta conforme a hora do dia (bom dia, boa tarde, boa noite).
+   As missões em forma de história continuam aqui (window.CUD.abrirMissao), mas sem botão no cartão. */
 (function () {
   'use strict';
   const CU = window.CU, esc = CU.esc;
@@ -8,31 +8,6 @@
   const br = (x, d) => Number(x).toLocaleString('pt-BR', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0 });
   const diaDoAno = () => { const n = new Date(), i = new Date(n.getFullYear(), 0, 0); return Math.floor((n - i) / 864e5); };
   const nome = () => { const S = window.CUC && CUC.state; const n = S && S.user ? (S.user.displayName || (S.user.email || '').split('@')[0]) : ''; return String(n).split(' ')[0]; };
-
-  const RECADOS = [
-    ['dica', 'Uma questão por dia fecha a lista antes da prova. Qual vai ser a de hoje?'],
-    ['musica', 'Para estudar hoje: "Tocando em Frente", de Almir Sater. Devagar também se chega.'],
-    ['pergunta', 'Olhe para o seu setor com olhos de custo: qual atividade consome mais e entrega menos?'],
-    ['dica', 'Quando a conta não fechar, volte aos pressupostos. Quase sempre a pegadinha mora ali.'],
-    ['evento', 'O Congresso Brasileiro de Custos acontece todo ano, em geral em novembro. Os anais estão abertos e cheios de casos do setor público.'],
-    ['musica', 'Trilha de hoje: "Andar com Fé", de Gilberto Gil. Mestrado é maratona, não tiro curto.'],
-    ['dica', 'Compartilhar uma solução leva um minuto e pode salvar a tarde de um colega.'],
-    ['curiosidade', 'O ABC nasceu nos anos 1980 porque o rateio por horas de mão de obra começou a distorcer o custo de fábricas automatizadas.'],
-    ['pergunta', 'Se você tivesse de medir um custo da COGERH que ninguém mede hoje, qual seria? Isso pode virar o seu artigo.'],
-    ['dica', 'Explique um slide da seção 8 em voz alta. Se conseguir explicar, aprendeu.'],
-    ['musica', 'Para revisar a semana: "O Sal da Terra", de Beto Guedes.'],
-    ['curiosidade', 'Na teoria das restrições, uma hora perdida no gargalo é uma hora perdida do sistema inteiro. Uma hora ganha fora dele é miragem.'],
-    ['dica', 'Margem pequena com volume grande também paga a conta. Constância vale mais que pressa.'],
-    ['pergunta', 'Qual dúvida você ainda não levou ao tira-dúvidas? Se ela é sua, provavelmente é de mais três colegas.'],
-    ['evento', 'O Tesouro Nacional mantém uma página sobre custos no setor público, com o boletim Foco em Custos. Vale uma olhada no intervalo do café.'],
-    ['musica', 'Para quando a semana pesar: "Epitáfio", dos Titãs. Lembra de viver também.'],
-  ];
-  const HUMOR = {
-    animado: ['Que bom! Aproveite a maré: que tal uma missão hoje?', 'missao'],
-    tranquilo: ['Ótimo momento para avançar sem pressa. Os exercícios complementares do item 8 estão esperando por você.', 'teoria'],
-    corrido: ['Semana corrida é normal com trabalho e mestrado juntos. Escolha uma questão só e dê 25 minutos de foco total. Já conta.', 'exercicios'],
-    pesado: ['Mestrado junto com o trabalho é puxado mesmo, e sentir o peso não é falta de capacidade. Respeite seu ritmo: um passo pequeno hoje já vale. Converse com os colegas e com seu orientador. E se o peso estiver além do estudo, procure alguém de confiança para conversar.', ''],
-  };
 
   // ---------- missões: histórias com perguntas; as respostas são calculadas aqui mesmo, a partir dos dados
   const M1 = (() => {
@@ -83,17 +58,15 @@
   function saudacao() { const h = new Date().getHours(); return h < 5 ? 'Boa noite' : h < 12 ? 'Bom dia' : h < 18 ? 'Boa tarde' : 'Boa noite'; }
   const rosto = '<svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><rect x="2" y="2" width="52" height="52" rx="17" fill="#1F4FD6"/><path d="M40 17.5a15 15 0 1 0 0 21" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/><circle cx="23" cy="25" r="3" fill="#FFFFFF"/><circle cx="33" cy="25" r="3" fill="#FFFFFF"/><path d="M22 33q6 5 12 0" fill="none" stroke="#FFC24A" stroke-width="3" stroke-linecap="round"/></svg>';
   dash.draw('custodio', (el) => {
-    const n = nome(); const d = diaDoAno(); const rec = RECADOS[d % RECADOS.length];
-    const hum = lget('custodio-humor', null); const semanaPassou = !hum || Date.now() - new Date(hum.em).getTime() > 6 * 864e5;
-    const feitas = lget('custodio-missoes', []); const surpresa = d % 3 === 0 || !feitas.length; const prox = MISSOES.find((m) => !feitas.includes(m.id)) || MISSOES[d % MISSOES.length];
-    let h = `<div class="cx-cust-in">${rosto}<div class="cx-cust-t"><b>${saudacao()}${n ? ', ' + esc(n) : ''}!</b> <span class="cx-foot">O Custódio diz:</span><p>${esc(rec[1])}</p>`;
-    if (hum && !semanaPassou && hum.resp) h += `<p class="cx-cust-resp">${esc(hum.resp)}</p>`;
-    if (semanaPassou) h += `<div class="cx-cust-q"><span>Como está o mestrado esta semana?</span><div class="cx-pills">${[['animado', 'Animado'], ['tranquilo', 'Tranquilo'], ['corrido', 'Corrido'], ['pesado', 'Pesado']].map(([k, v]) => `<button type="button" class="cx-pill" data-humor="${k}">${v}</button>`).join('')}</div></div>`;
-    h += `<div class="cx-pills" style="margin-top:10px">${surpresa ? `<button type="button" class="cx-btn sm blue" data-missao="${prox.id}">Surpresa de hoje: missão "${esc(prox.titulo)}"</button>` : `<button type="button" class="cx-btn sm ghost" data-missao="${prox.id}">Missão do Custódio</button>`}${feitas.length ? `<span class="cx-chip warm">Detetive de Custos · ${feitas.length} de ${MISSOES.length} casos</span>` : ''}</div></div></div>`;
-    el.innerHTML = h;
-    el.querySelectorAll('[data-humor]').forEach((b) => (b.onclick = () => { const x = HUMOR[b.dataset.humor]; lset('custodio-humor', { humor: b.dataset.humor, em: new Date().toISOString(), resp: x[0] }); dash.draw('custodio'); }));
-    el.querySelectorAll('[data-missao]').forEach((b) => (b.onclick = () => abrirMissao(b.dataset.missao)));
+    const n = nome();
+    el.innerHTML = `<div class="cx-cust-in">${rosto}<div class="cx-cust-t"><b>${saudacao()}${n ? ', ' + esc(n) : ''}!</b></div></div>`;
   });
+  // a saudação acompanha a hora: troca sozinha ao virar o período, mesmo com o app aberto
+  let periodo = saudacao();
+  const confere = () => { const s = saudacao(); if (s !== periodo) { periodo = s; dash.draw('custodio'); } };
+  setInterval(confere, 60000);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) confere(); });
+  try { localStorage.removeItem('custodio-humor'); } catch (e) { /* a pergunta do humor saiu do cartão */ }
 
   // ---------- missão (janela)
   let back = null, M = null, cap = -1, acertos = 0;
