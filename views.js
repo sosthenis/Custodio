@@ -198,15 +198,17 @@
     const secs = [...new Map(N.map((r) => [r.secao, r.secaoNome])).entries()];
     const grp = (lab, opts) => (opts.length ? `<optgroup label="${esc(lab)}">${opts.join('')}</optgroup>` : '');
     const o = (v, t) => `<option value="${esc(v)}">${esc(t)}</option>`;
-    sel.innerHTML = o('nenhum', 'Nada da base (só o complemento)') + grp('Lista de exercícios', L.map((r) => o('lista:' + r.code, r.code + ' · ' + r.titulo))) + grp('Exercícios complementares', CU.parse('complementares').rows.map((r) => o('lista:' + r.code, CU.codeLabel(r.code) + ' · ' + r.titulo))) + (CU.state.imp ? grp('Importação atual', CU.state.imp.itens.map((it, k) => o('item:' + k, it.titulo))) : '') + grp('Documentos importados', I.map((r) => o('imp:' + r.id, r.titulo))) + grp('Soluções salvas', S.map((r) => o('sol:' + r.id, r.titulo))) + grp('Teoria (seção inteira)', secs.filter((s) => s[0] !== '0').map(([k, n]) => o('teo:' + k, k + '. ' + n))) + grp('Artigo (seu rascunho)', CU.ART_PARTES.map(([k, n]) => o('art:' + k, n)));
+    sel.innerHTML = o('nenhum', 'Nada da base (só o complemento)') + grp('Lista de exercícios', L.map((r) => o('lista:' + r.code, r.code + ' · ' + r.titulo))) + grp('Exercícios complementares', CU.parse('complementares').rows.map((r) => o('lista:' + r.code, CU.codeLabel(r.code) + ' · ' + r.titulo))) + (CU.state.imp ? grp('Importação atual', CU.state.imp.itens.map((it, k) => o('item:' + k, it.titulo))) : '') + (CU.state.turmaAberta ? grp('Lista da turma: ' + CU.state.turmaAberta.nome, CU.state.turmaAberta.itens.map((it, k) => o('turma:' + CU.state.turmaAberta.id + '|' + k, it.titulo || 'Questão ' + (k + 1)))) : '') + grp('Documentos importados', I.map((r) => o('imp:' + r.id, r.titulo))) + grp('Soluções salvas', S.map((r) => o('sol:' + r.id, r.titulo))) + grp('Teoria (seção inteira)', secs.filter((s) => s[0] !== '0').map(([k, n]) => o('teo:' + k, k + '. ' + n))) + grp('Artigo (seu rascunho)', CU.ART_PARTES.map(([k, n]) => o('art:' + k, n)));
     const want = CU.state.llmCtx; if (want && [...sel.options].some((x) => x.value === want)) sel.value = want; else if (want && want.startsWith('slide:')) { sel.insertAdjacentHTML('afterbegin', o(want, 'Slide ' + want.slice(6))); sel.value = want; }
     sel.onchange = () => { CU.state.llmCtx = sel.value; };
   });
   const CONV = ['Margem de contribuição = preço − custos e despesas variáveis; MC% = MC ÷ preço; marcação (mark-up) = MC ÷ custo variável unitário (slide 49).', 'Quando os percentuais incidem sobre o preço, preço = custo ÷ (1 − soma dos percentuais) (slides 37 e 49).', 'Ponto de equilíbrio contábil = custos fixos ÷ MC unitária; com vários produtos, MC média ponderada pelo mix. PE financeiro exclui depreciação e gastos não desembolsáveis; PE econômico inclui o custo de oportunidade do capital próprio (slide 46).', 'Margem de segurança = (receita total − receita no PE) ÷ receita total; alavancagem operacional = MC ÷ lucro operacional (slide 49).', 'Decisões especiais: só entra o que varia entre as opções; custo perdido não entra; com um fator limitante, prioriza-se a maior MC por unidade do recurso escasso; com mais de um, pesquisa operacional (slides 52–56).', 'Custo-padrão: variação de custo = (custo-padrão − custo real) × quantidade real; variação de quantidade = (quantidade-padrão − quantidade real) × custo-padrão; favorável quando real < padrão (slide 61). Variação de volume dos indiretos fixos = orçado a 100% da capacidade − real (slide 62).', 'Preço de transferência: pelo custo (de preferência padrão/orçado), de mercado ou negociado (slide 68).'];
+  CU.CONV = CONV;
   CU.contextoTexto = (ctx) => {
     const [k, id] = [ctx.split(':')[0], ctx.slice(ctx.indexOf(':') + 1)];
     if (k === 'lista') { const { x, r, serie } = CU.exItem(id); return x ? { titulo: serie === 'comp' ? 'Exercício complementar ' + id.slice(2) + ' (material de estudo do Custodio, não é da lista dos professores)' : 'Exercício ' + id + ' da lista', texto: CU.enunText(x), solucao: r ? CU.blocksText(r.blocos) : '' } : null; }
     if (k === 'item' && CU.state.imp) { const it = CU.state.imp.itens[+id]; return it ? { titulo: it.titulo, texto: it.texto } : null; }
+    if (k === 'turma') { const [lid, ix] = id.split('|'); const L = window.CUL && CUL.get(lid); const it = L && L.itens[+ix]; return it ? { titulo: `${L.num}. ${L.nome} – ${it.titulo || 'Questão ' + (+ix + 1)} (lista da turma, enviada por ${L.autorNome || 'colega'})`, texto: it.texto } : null; }
     if (k === 'imp') { const r = rowsOf('importados').find((x) => x.id === id); return r ? { titulo: r.titulo, texto: String(r.texto || '').slice(0, 30000) } : null; }
     if (k === 'sol') { const r = rowsOf('solucoes').find((x) => x.id === id); return r ? { titulo: r.titulo, texto: r.enunciado || '', solucao: r.blocos ? CU.blocksText(parseJ(r.blocos, [])) : r.resposta || '' } : null; }
     if (k === 'teo' || k === 'slide') { const N = dash.data('notas').status === 'ok' ? dash.data('notas').data : []; const xs = N.filter((r) => (k === 'teo' ? String(r.secao) === id : String(r.slide) === id)); return xs.length ? { titulo: k === 'teo' ? 'Seção ' + id + ' das Notas de Aula (' + xs[0].secaoNome + ')' : 'Slide ' + id + ' das Notas de Aula', texto: xs.map((r) => `[Slide ${r.slide}] ${r.titulo}\n${r.texto}`).join('\n\n') } : null; }
@@ -241,7 +243,7 @@
     el.innerHTML = order.map((k) => { const [nome, base, fq] = LLM[k]; const href = t && fq && t.length <= 6000 ? fq(t) : base; return `<a class="cu-btn ${k === pref ? '' : 'cu-ghost'}" href="${esc(href)}" target="_blank" rel="noopener" data-open="${k}">Abrir no ${esc(nome)}</a>`; }).join('') + `<span class="cu-foot">${t && t.length > 6000 ? 'Pedido longo: ele é copiado ao abrir; cole na conversa.' : 'Claude e ChatGPT abrem com o pedido escrito; no Gemini, cole (é copiado ao abrir).'}</span>`;
     el.querySelectorAll('[data-open]').forEach((a) => a.addEventListener('click', () => { copiar(true); const q = document.getElementById('llm-qual'); if (q) q.value = LLM[a.dataset.open][0]; }));
   });
-  CU.levarLLM = (ctx, tarefa) => { CU.state.llmCtx = ctx; CU.openTab('llms'); const t = document.getElementById('llm-tarefa'); if (t) t.value = tarefa || (ctx.startsWith('lista:') || ctx.startsWith('item:') ? 'resolver' : ctx.startsWith('art:') ? 'artigo' : 'explicar'); dash.draw('llm-contexto'); setTimeout(gerar, 0); const s = document.getElementById('llms'); if (s && s.scrollIntoView) s.scrollIntoView({ block: 'start' }); };
+  CU.levarLLM = (ctx, tarefa) => { CU.state.llmCtx = ctx; CU.openTab('llms'); const t = document.getElementById('llm-tarefa'); if (t) t.value = tarefa || (ctx.startsWith('lista:') || ctx.startsWith('item:') || ctx.startsWith('turma:') ? 'resolver' : ctx.startsWith('art:') ? 'artigo' : 'explicar'); dash.draw('llm-contexto'); setTimeout(gerar, 0); const s = document.getElementById('llms'); if (s && s.scrollIntoView) s.scrollIntoView({ block: 'start' }); };
   const bsv = document.getElementById('llm-salvar'); if (bsv) bsv.addEventListener('click', async () => {
     const resp = val('llm-resposta').trim(); if (!resp) { CU.say('Cole a resposta da LLM antes de salvar.'); return; } const ctx = val('llm-contexto'); const c = ctx && ctx !== 'nenhum' ? CU.contextoTexto(ctx) : null;
     const row = { titulo: (val('llm-titulo').trim() || (c ? c.titulo : 'Resposta de LLM')).slice(0, 160), origem: 'llm', metodo: 'llm', llm: val('llm-qual'), tema: val('llm-tarefa'), enunciado: c ? String(c.texto || '').slice(0, 20000) : '', resposta: resp.slice(0, 150000), contexto: ctx || '', pedido: val('llm-prompt').slice(0, 30000), criadoEm: new Date().toISOString() };
@@ -350,6 +352,7 @@
       el.innerHTML = `<div class="cu-card cu-pad cu-imp-res"><div class="cu-row"><span class="cu-chip ok">Exercícios</span><h2 class="cu-h2">${esc(R.titulo)}</h2></div>${porque}
         <p class="cu-foot">Cada questão foi separada pelo título (Questão, Exercício, 1)…) e o tema veio das palavras do enunciado. Em Resolver, a calculadora abre com os números que consegui ler: confira, calcule e salve.</p>
         <div class="cu-row cu-mt"><button type="button" class="cu-btn" data-salvar-todas disabled>Salvar as calculadas em Soluções</button>${trocar}<span class="cu-foot" data-resumo></span></div>
+        ${window.CUL ? '<div class="cx-share" data-share></div>' : ''}
         ${R.itens.map((it, k) => `<div class="cu-imp-it" data-it="${k}"><div class="cu-row"><b>${esc(it.titulo)}</b>${it.sug.length ? it.sug.map((s, j) => `<span class="cu-chip ${j ? '' : 'ok'}">${esc(CU.SOLVERS[s].nome)}</span>`).join('') : '<span class="cu-chip warn">tema não reconhecido</span>'}<span class="cu-chip" data-est hidden></span></div><details><summary class="cu-foot">Ver enunciado</summary><div class="cu-imp-txt">${esc(it.texto)}</div></details><div class="cu-row" data-acoes><button type="button" class="cu-btn" data-resolver>Resolver com calculadora</button><button type="button" class="cu-btn cu-ghost" data-llm>Resolver com LLM</button></div><div data-sv></div></div>`).join('')}</div>`;
       const resumo = () => {
         const xs = Object.values(R.calc), feitas = xs.filter((x) => x.res && !x.res.erro), pend = feitas.filter((x) => !x.salvo).length, salvas = xs.filter((x) => x.salvo).length;
@@ -367,6 +370,24 @@
       el.querySelector('[data-salvar-todas]').onclick = async () => { for (const x of Object.values(R.calc)) if (x.res && !x.res.erro && !x.salvo && x.ui) await x.ui.save(); resumo(); };
       el.querySelector('[data-trocar]').onclick = trocarTipo;
       resumo();
+      const sh = el.querySelector('[data-share]');
+      if (sh) {
+        const pinta = () => {
+          const lid = CUL.enviadas()[R.id], ja = lid && CUL.get(lid);
+          if (ja) { sh.innerHTML = `<span class="cu-chip ok">na turma</span> Compartilhada como <b>${esc(ja.num + '. ' + ja.nome)}</b>. <button type="button" class="cu-btn cu-ghost cu-sm" data-ver>Abrir a lista</button>`; sh.querySelector('[data-ver]').onclick = () => CUL.abrir(lid); return; }
+          if (!CUL.podeCompartilhar()) { sh.innerHTML = `<p class="cu-foot">Compartilhar com a turma: ${esc(CUL.motivoNao())}</p>`; return; }
+          const nome = (window.CUC && CUC.nome()) || 'seu nome';
+          sh.innerHTML = `<div class="cu-row"><button type="button" class="cu-btn" data-compart>Compartilhar com a turma como lista</button><span class="cu-foot">Aparece para todos como <b>${esc(nome)} – ${esc(CU.hoje())}</b>, depois da LISTA 1 e da LISTA COMPLEMENTAR, com ${R.itens.length > 1 ? 'as ' + R.itens.length + ' questões' : 'a questão'}.</span></div>`;
+          const b = sh.querySelector('[data-compart]');
+          b.onclick = async () => {
+            if (b.dataset.sure !== '1') { b.dataset.sure = '1'; b.textContent = 'Confirmar: compartilhar com a turma'; return; }
+            b.disabled = true; b.textContent = 'Compartilhando…';
+            const r = await CUL.compartilhar({ itens: R.itens, origem: R.titulo, importId: R.id });
+            if (r.ok) { CU.say('Lista compartilhada com a turma: ' + r.titulo + '.', 'ok'); setTimeout(pinta, 400); } else { CU.say(r.msg, 'bad'); b.disabled = false; b.dataset.sure = ''; b.textContent = 'Compartilhar com a turma como lista'; }
+          };
+        };
+        pinta();
+      }
     },
   });
   dash.draw('imp-docs', (el) => {

@@ -33,6 +33,7 @@
         <button type="button" class="cu-tab" data-tab="disciplina" aria-selected="false">Disciplina</button>
         <button type="button" class="cu-tab" data-tab="artigo" aria-selected="false">Artigo</button>
         <button type="button" class="cu-tab" data-tab="llms" aria-selected="false">LLMs</button>
+        <button type="button" class="cu-tab" data-tab="links" aria-selected="false">Links</button>
         <button type="button" class="cu-tab" data-tab="importar" aria-selected="false">Importar</button>
       </nav>
       <div class="cx-me">
@@ -53,6 +54,7 @@
     <button type="button" class="cu-tab" data-tab="disciplina">Disciplina</button>
     <button type="button" class="cu-tab" data-tab="artigo">Artigo</button>
     <button type="button" class="cu-tab" data-tab="llms">LLMs</button>
+    <button type="button" class="cu-tab" data-tab="links">Links do mestrado</button>
     <button type="button" class="cu-tab" data-tab="importar">Importar e exportar</button>
   </div>
 
@@ -64,7 +66,7 @@
     <section class="cu-sec" id="inicio">
       <section class="cx-card cx-wide cx-cust" data-draw="custodio" aria-label="Saudação do Custódio" style="margin-bottom:20px"></section>
       <div class="cx-row">
-        <div class="cx-hero" data-draw="hero" data-source="progresso lista"><p>Carregando…</p></div>
+        <div class="cx-hero" data-draw="hero" data-source="progresso lista complementares"><p>Carregando…</p></div>
         <section class="cx-card cx-hoje" aria-labelledby="hoje-h">
           <h2 id="hoje-h">Para hoje</h2>
           <div data-draw="hoje" style="display:grid;gap:10px"></div>
@@ -143,6 +145,7 @@
         <nav class="cu-rail" data-draw="ex-rail" data-source="lista complementares" aria-label="Questões"></nav>
         <div class="cu-ex-main" data-draw="ex-main" data-source="lista resolucoes complementares complementares_res"></div>
       </div>
+      <div class="cx-ex-turma" data-draw="ex-contrib" data-source="lista complementares" hidden></div>
     </section>
 
     <!-- ============ SOLUÇÕES ============ -->
@@ -544,6 +547,16 @@
     </section>
 
     <!-- ============ IMPORTAR E EXPORTAR ============ -->
+    <!-- ============ LINKS ============ -->
+    <section class="cu-sec" id="links" hidden>
+      <div class="cx-lk-top">
+        <div><h2>Espaço PPAC_UFC_COGERH</h2><p>Mestrado Profissional · Turma 2026.1 · COGERH · <span id="lk-conta">30 links</span></p></div>
+        <label class="cx-lk-busca"><span class="cu-vh">Filtrar links</span><input type="search" id="lk-busca" placeholder="🔍 Filtrar links…" autocomplete="off"></label>
+      </div>
+      <div data-draw="links"></div>
+      <p class="cu-foot cu-mt">Links reunidos no Portal PPAC (mestrado-ufc). Abrem em outra aba; o Custodio não controla o conteúdo desses sites.</p>
+    </section>
+
     <section class="cu-sec" id="importar" hidden>
       <div class="cu-card cu-pad">
         <h2 class="cu-h2">Importar material</h2>
@@ -670,11 +683,14 @@
 <script src="avisos.js"></script>
 <script src="boasvindas.js"></script>
 <script src="mural.js"></script>
+<script src="listas.js"></script>
+<script src="links.js"></script>
 <script src="custodio.js"></script>
 <script src="folder.js"></script>
 <script src="home-c.js"></script>
 <script src="pwa.js"></script>
 <script src="wizard.js"></script>
 <script src="help.js"></script>
+<script src="assistente.js"></script>
 </body>
 </html>

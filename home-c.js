@@ -1,4 +1,4 @@
-/* Custodio · home-c.js — Início no estilo "App de estudo": progresso, para hoje, blocos, navegação de celular e avatar. */
+/* Custodio · home-c.js — Início no estilo "App de estudo": trilha (Exercícios ou Teoria, com as listas numeradas), para hoje, blocos, navegação de celular e avatar. */
 (function () {
   'use strict';
   const CU = window.CU, esc = CU.esc;
@@ -21,14 +21,29 @@
     el.querySelectorAll('[data-art]').forEach((b) => (b.onclick = () => { CU.openTab('artigo'); const st = document.querySelector(`.cu-step[data-art="${b.dataset.art}"]`); if (st) st.click(); }));
   }
 
+  // ondas azul-clarinhas no pé do cartão (efeito do Portal PPAC, em tons claros)
+  const ONDAS = '<div class="cx-ondas" aria-hidden="true"><svg viewBox="0 24 150 28" preserveAspectRatio="none" focusable="false"><defs><path id="cx-onda" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z"/></defs><g class="cx-parallax"><use href="#cx-onda" x="48" y="0" fill="rgba(186,226,255,.30)"/><use href="#cx-onda" x="48" y="3" fill="rgba(160,214,255,.24)"/><use href="#cx-onda" x="48" y="5" fill="rgba(214,238,255,.18)"/><use href="#cx-onda" x="48" y="7" fill="rgba(200,232,255,.36)"/></g></svg></div>';
+  const ICO_EX = svg('<path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2"/>'), ICO_TEO = svg('<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/>');
+  CU.state.trilha = CU.state.trilha || '';
   dash.draw('hero', (el) => {
     const s = estado(); if (s.L.status !== 'ok') { el.innerHTML = `<p>${CU.statusMsg(s.L.status, 'a lista')}</p>`; return; }
-    const c = 2 * Math.PI * 50, falta = s.total - s.feitas;
-    el.innerHTML = `<svg width="148" height="148" viewBox="0 0 120 120" role="img" aria-label="${s.feitas} de ${s.total} questões estudadas"><circle cx="60" cy="60" r="50" fill="none" stroke="#4A72E3" stroke-width="12"/>${s.feitas ? `<circle cx="60" cy="60" r="50" fill="none" stroke="#FFC24A" stroke-width="12" stroke-linecap="round" stroke-dasharray="${(c * s.feitas / s.total).toFixed(1)} ${c.toFixed(1)}" transform="rotate(-90 60 60)"/>` : ''}<text x="60" y="58" text-anchor="middle" font-family="Manrope, sans-serif" font-size="28" font-weight="800" fill="#FFFFFF">${s.feitas}/${s.total}</text><text x="60" y="78" text-anchor="middle" font-family="Manrope, sans-serif" font-size="11" fill="#D6E1FF">estudadas</text></svg>
+    const c = 2 * Math.PI * 50, aberto = CU.state.trilha === 'ex';
+    let lst = '';
+    if (aberto) {
+      const C = CU.parse('complementares').rows, fC = C.filter((r) => s.P[r.code]).length;
+      const li = (n, attr, nome, sub) => `<li><button type="button" class="cx-lst" ${attr}><span class="cx-lst-n">${n}</span><span class="cx-lst-t"><b>${esc(nome)}</b><small>${sub}</small></span><span class="cx-lst-go" aria-hidden="true">›</span></button></li>`;
+      const T = window.CUL ? CUL.listas() : [];
+      lst = `<div class="cx-lst-box"><ol class="cx-listas" aria-label="Listas de exercícios">${li(1, 'data-lst="lista"', CU.NOME_LISTA ? CU.NOME_LISTA.lista : 'LISTA 1 – Exercícios Professores', `${s.total} questões · ${s.feitas} ${s.feitas === 1 ? 'estudada' : 'estudadas'}${s.prox ? ' · continuar no ' + esc(s.prox.code) : ''}`)}${li(2, 'data-lst="comp"', CU.NOME_LISTA ? CU.NOME_LISTA.comp : 'LISTA COMPLEMENTAR', `${C.length || 20} questões${fC ? ' · ' + fC + (fC === 1 ? ' estudada' : ' estudadas') : ''} · feitas no Custodio a partir das Notas de Aula`)}${T.map((x) => li(x.num, `data-turma="${esc(x.id)}"`, x.nome, `${x.n || x.itens.length} ${(x.n || x.itens.length) === 1 ? 'questão' : 'questões'} · lista da turma, enviada por ${esc(x.autorNome || 'colega')}`)).join('')}</ol>${T.length ? '' : '<p class="cx-listas-nota">Quando um colega compartilhar exercícios pelo Importar, a lista dele aparece aqui como "Nome – data".</p>'}</div>`;
+    }
+    el.innerHTML = `<svg width="148" height="148" viewBox="0 0 120 120" role="img" aria-label="LISTA 1: ${s.feitas} de ${s.total} questões estudadas"><circle cx="60" cy="60" r="50" fill="none" stroke="#4A72E3" stroke-width="12"/>${s.feitas ? `<circle cx="60" cy="60" r="50" fill="none" stroke="#FFC24A" stroke-width="12" stroke-linecap="round" stroke-dasharray="${(c * s.feitas / s.total).toFixed(1)} ${c.toFixed(1)}" transform="rotate(-90 60 60)"/>` : ''}<text x="60" y="58" text-anchor="middle" font-family="Manrope, sans-serif" font-size="28" font-weight="800" fill="#FFFFFF">${s.feitas}/${s.total}</text><text x="60" y="78" text-anchor="middle" font-family="Manrope, sans-serif" font-size="11" fill="#D6E1FF">estudadas</text></svg>
       <div class="h"><span class="cx-eyebrow">CONTROLE E GESTÃO DE CUSTOS · TURMA COGERH 2026.2</span><h1>Sua trilha em custos</h1></div>
-      <p>${falta ? `Faltam ${falta} ${falta > 1 ? 'questões' : 'questão'}. Continue de onde parou ou escolha um bloco abaixo.` : 'Você marcou as 21 questões como estudadas. Revise no modo estudo ou com o teste rápido de cada uma.'}</p>
-      <div class="cx-pills">${s.prox ? `<button type="button" class="cx-cta" data-go="${esc(s.prox.code)}">Continuar ${esc(s.prox.code)}<span class="t">&nbsp;· ${esc(curto(s.prox.titulo))}</span></button>` : '<button type="button" class="cx-cta" data-abrir="exercicios">Abrir a lista</button>'}<button type="button" class="cx-cta-g" data-estudo>Modo estudo</button></div>`;
-    bind(el);
+      <p>${aberto ? 'Escolha a lista:' : 'O que você quer estudar agora?'}</p>
+      <div class="cx-pills cx-trilha-op"><button type="button" class="${aberto ? 'cx-cta' : 'cx-cta-g'}" data-trilha="ex" aria-expanded="${aberto}">${ICO_EX}<span>Exercícios</span></button><button type="button" class="cx-cta-g" data-trilha="teo">${ICO_TEO}<span>Teoria</span></button></div>
+      ${lst}${ONDAS}`;
+    el.querySelector('[data-trilha="ex"]').onclick = () => { CU.state.trilha = aberto ? '' : 'ex'; dash.draw('hero'); if (!aberto) setTimeout(() => { const o = el.querySelector('.cx-listas'); if (o && o.getBoundingClientRect().bottom > innerHeight) o.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }, 30); };
+    el.querySelector('[data-trilha="teo"]').onclick = () => { CU.openTab('teoria'); const t = document.getElementById('cu-app'); if (t && t.scrollIntoView) t.scrollIntoView({ block: 'start' }); };
+    el.querySelectorAll('[data-lst]').forEach((b) => (b.onclick = () => { const sr = b.dataset.lst; if (sr === 'lista') CU.goEx(s.prox ? s.prox.code : CU.state.exLast.lista || 'I.1'); else CU.goEx(CU.state.exLast.comp || 'C-I.1'); }));
+    el.querySelectorAll('[data-turma]').forEach((b) => (b.onclick = () => window.CUL && CUL.abrir(b.dataset.turma)));
   });
 
   dash.draw('hoje', (el) => {
@@ -82,5 +97,5 @@
     document.addEventListener('click', (e) => { if (!menu.hidden && !menu.contains(e.target)) fechaMenu(); });
   }
   const orig = CU.openTab;
-  CU.openTab = (id) => { orig(id); if (mais) mais.classList.toggle('on', ['disciplina', 'artigo', 'llms', 'importar'].includes(CU.state.tab)); fechaMenu(); };
+  CU.openTab = (id) => { orig(id); if (mais) mais.classList.toggle('on', ['disciplina', 'artigo', 'llms', 'links', 'importar'].includes(CU.state.tab)); fechaMenu(); };
 })();

@@ -6,6 +6,7 @@ Aplicativo de estudo da disciplina **Controle e Gestão de Custos** (EHP714-A) d
 
 ## O que tem
 
+- **Início → Sua trilha em custos:** escolha *Exercícios* (aparecem as listas numeradas: 1. LISTA 1 – Exercícios Professores, 2. LISTA COMPLEMENTAR e as listas da turma) ou *Teoria*.
 - **Exercícios:** as 21 questões da lista com enunciado original, resolução comentada, simulador, teste rápido e modo estudo.
 - **Exercícios complementares:** 20 questões a mais (6 fáceis, 8 médias e 6 difíceis) sobre os assuntos que a lista não trabalha, com gabarito comentado, na mesma aba (botão *Complementares*). Feitas no Custodio a partir das Notas de Aula; não fazem parte da lista dos professores. PDF e Word em *Início → Material da disciplina*.
 - **Soluções:** as resoluções da lista e tudo o que você resolver com as calculadoras ou trouxer de uma LLM.
@@ -14,6 +15,9 @@ Aplicativo de estudo da disciplina **Controle e Gestão de Custos** (EHP714-A) d
 - **Artigo:** o roteiro teórico-empírico da ementa passo a passo, com checklist e rascunho.
 - **LLMs:** monta o pedido com as convenções da disciplina para Claude, ChatGPT ou Gemini.
 - **Importar e exportar:** importa PDF, DOCX, PPTX e TXT; exporta em PDF; troca soluções com a turma.
+- **Listas da turma:** quem importa exercícios pode tocar em *Compartilhar com a turma como lista*; a lista aparece para todos como "Nome – data", depois das duas listas da disciplina, sem resolução pronta (cada um resolve quando quiser). Ficam no Firestore (coleção `listas`, regras em `firebase/firestore-custodio.rules`).
+- **Links:** os 30 links do Espaço PPAC_UFC_COGERH (do Portal PPAC, `mestrado-ufc`), em seis grupos, com filtro.
+- **Assistente acadêmico:** o avatar no canto da tela, o mesmo do Portal PPAC. *Via API*: Gemini (grátis) ou GPT (OpenAI) com a chave da própria pessoa, guardada só no aparelho; se um modelo Gemini ficar sem cota, tenta o próximo. *Acesso direto*: Assistente PPAC (ChatGPT), Gemini e NotebookLM, sem chave. Modelos em `assistente.js` (`GEMINI` e `OPENAI`).
 
 ## Ajuda (botão HELP)
 
@@ -36,6 +40,7 @@ Dá para pular qualquer passo e voltar depois em **Início → Leve no celular e
 - **Novidades no ícone:** quando chega algo novo (solução de colega, aviso no mural, resposta a uma dúvida, boletim, versão nova), o ícone do Custodio brilha em vermelho e solta estrelas até você clicar nele. A aba do navegador pisca um ponto vermelho e, no app instalado, o sistema mostra um número sobre o ícone, quando permite.
 - **Mural e tira-dúvidas:** os professores publicam avisos, notícias, exercícios extras e leituras; os alunos perguntam, apoiam as dúvidas dos colegas e recebem a resposta. Professores são marcados pelo administrador.
 - **O Custódio:** cumprimenta conforme a hora do dia (bom dia, boa tarde, boa noite).
+- **Onda:** o cartão da trilha tem ondas azul-clarinhas animadas no pé (efeito do Portal PPAC); param para quem pede menos movimento no sistema.
 - **Boletim e e-mails** (quando o Apps Script da conta do Custodio estiver ligado): boas-vindas por e-mail, boletim diário às 6h45 para quem se inscrever e resumo diário de acessos para o administrador. O código está em `apps-script/`.
 
 ## Instalar

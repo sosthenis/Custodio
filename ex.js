@@ -278,7 +278,7 @@ const SIM = {
   CU.simDefaults = (code) => { const v = {}; SIM[code].inputs.forEach((i) => (v[i.id] = i.v)); return v; };
   const esc = CU.esc;
 
-  // ---------- trilho de questões (duas séries: lista dos professores e exercícios complementares)
+  // ---------- trilho de questões (LISTA 1 dos professores, LISTA COMPLEMENTAR e, em listas.js, as listas da turma)
   const NV = { 'Fácil': 'F', 'Médio': 'M', 'Difícil': 'D' };
   const short = (code) => (CU.serieOf(code) === 'comp' ? String(code).slice(2) : code);
   const goCode = (code) => { CU.state.ex = code; CU.state.exLast[CU.serieOf(code)] = code; dash.draw('ex-main'); dash.draw('ex-rail'); };
@@ -286,7 +286,7 @@ const SIM = {
     const serie = CU.serieOf(CU.state.ex), L = CU.parse(CU.SERIES[serie].L);
     const nL = CU.parse('lista').rows.length, nC = CU.parse('complementares').rows.length;
     const bt = (k, nome, n) => `<button type="button" class="${serie === k ? 'on' : ''}" data-serie="${k}" aria-pressed="${serie === k}"><span>${nome}</span>${n ? `<span class="n">${n} questões</span>` : ''}</button>`;
-    let h = `<div class="cu-serie" role="group" aria-label="Qual série de exercícios">${bt('lista', 'Lista dos professores', nL)}${bt('comp', 'Complementares', nC)}</div>`;
+    let h = CU.seletorListas ? CU.seletorListas(serie) : `<div class="cu-serie" role="group" aria-label="Qual série de exercícios">${bt('lista', 'Lista dos professores', nL)}${bt('comp', 'Complementares', nC)}</div>`;
     if (serie === 'comp') h += `<p class="cu-serie-nota">Feitos no Custodio a partir das Notas de Aula. Não fazem parte da lista dos professores. Exercícios: <a href="${CU.A.compPdf}" target="_blank" rel="noopener">PDF</a> · <a href="${CU.A.compDocx}" download>Word</a>. Gabarito: <a href="${CU.A.gabPdf}" target="_blank" rel="noopener">PDF</a> · <a href="${CU.A.gabDocx}" download>Word</a>.</p>`;
     if (L.status !== 'ok') h += `<p class="cu-foot">${CU.statusMsg(L.status, serie === 'comp' ? 'os exercícios complementares' : 'a lista')}</p>`;
     else {
@@ -295,6 +295,7 @@ const SIM = {
     }
     el.innerHTML = h;
     el.querySelectorAll('[data-serie]').forEach((b) => (b.onclick = () => { const sr = b.dataset.serie; if (sr !== serie) goCode(CU.state.exLast[sr] || (sr === 'comp' ? 'C-I.1' : 'I.1')); }));
+    if (CU.ligarSeletor) CU.ligarSeletor(el);
     el.querySelectorAll('[data-go]').forEach((b) => (b.onclick = () => { goCode(b.dataset.go); const m = document.querySelector('.cu-ex-main'); if (m && m.scrollIntoView) m.scrollIntoView({ block: 'start', behavior: 'smooth' }); }));
   });
 

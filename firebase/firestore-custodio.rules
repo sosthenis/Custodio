@@ -72,6 +72,17 @@
             && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['pergunta', 'tema']) && txt(request.resource.data.pergunta, 1200));
         allow delete: if admin() || (membro() && resource.data.autorUid == request.auth.uid && resource.data.status == 'aberta');
       }
+      // listas de exercícios da turma ("Nome – data"): membros leem; cada um cria as próprias;
+      // ninguém edita depois de enviada; quem enviou ou o administrador apaga
+      match /listas/{id} {
+        allow read: if membro() || admin();
+        allow create: if (membro() || admin()) && request.resource.data.autorUid == request.auth.uid
+          && request.resource.data.keys().hasOnly(['titulo', 'autorUid', 'autorNome', 'em', 'data', 'origem', 'n', 'itens'])
+          && txt(request.resource.data.titulo, 200) && txt(request.resource.data.autorNome, 120) && txt(request.resource.data.origem, 200)
+          && request.resource.data.itens is list && request.resource.data.itens.size() >= 1 && request.resource.data.itens.size() <= 40
+          && request.resource.data.n is int && request.resource.data.n == request.resource.data.itens.size();
+        allow delete: if admin() || (membro() && resource.data.autorUid == request.auth.uid);
+      }
       // dados privados (progresso, artigo, preferências, documentos importados): só o dono
       match /usuarios/{uid}/docs/{docId} {
         allow read, write: if (membro() || admin()) && request.auth.uid == uid;
