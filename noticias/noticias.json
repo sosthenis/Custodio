@@ -1,54 +1,46 @@
 {
-  "data": "2026-11-28",
-  "gerado": "2026-11-28T08:56:52Z",
+  "data": "2026-11-29",
+  "gerado": "2026-11-29T08:52:05Z",
   "itens": [
     {
-      "titulo": "IGP-M desacelera para 1,24% em novembro; INCC sobe 0,30% no mês",
-      "resumo": "O IGP-M subiu 1,24% em novembro, após 1,47% em outubro, e acumula 6,26% em 12 meses, segundo a FGV. O IPA avançou 1,62%, o IPC 0,39% e o INCC 0,30%, este com 6,77% em 12 meses.",
-      "custos": "Contratos de obras e manutenção reajustados por IGP-M ou INCC pedem revisão das provisões no orçamento de custos da empresa.",
-      "fonte": "BM&C News (dados da FGV)",
-      "url": "https://bmcnews.com.br/economia/igp-m-sobe-1-24-em-novembro-e-desacelera-ante-outubro/",
+      "titulo": "Efeito Trabuco: juros futuros recuam e curva projeta Selic perto de 13,6% em 2027",
+      "resumo": "O Prefixado 2032 do Tesouro Direto caiu de 15,64% na abertura de segunda (23) para 14,17% na sexta (27). A curva de juros, que na semana anterior apontava Selic acima de 15% no fim de 2027, passou a indicar cerca de 13,64%.",
+      "custos": "Juros futuros menores reduzem o custo de capital e de financiamentos, parâmetro usado na análise de viabilidade de obras hídricas.",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/onde-investir/juros-futuros-sao-expectativas-o-que-esperar-das-taxas-depois-do-efeito-trabuco/",
+      "data": "2026-11-28"
+    },
+    {
+      "titulo": "Deputado aciona MPRS contra reajuste de 22,64% na conta de luz da CEEE Equatorial",
+      "resumo": "Vigente desde 22 de novembro, o reajuste aprovado pela Aneel eleva em 22,64% a tarifa residencial da CEEE Equatorial, com efeito médio de 20,16% para cerca de 2,03 milhões de unidades. O deputado Adão Pretto Filho pediu ao MPRS que apure os critérios.",
+      "custos": "Reajustes de dois dígitos na distribuição mostram como a energia de bombeamento pode pressionar o custo variável dos sistemas de adução de água.",
+      "fonte": "Brasil de Fato",
+      "url": "https://www.brasildefato.com.br/2026/11/27/deputado-pede-ao-ministerio-publico-investigacao-sobre-reajuste-da-conta-de-luz-no-rs/",
       "data": "2026-11-27"
     },
     {
-      "titulo": "Dólar cai 3,97% e fecha a R$ 5,516 após confirmação de Trabuco na Fazenda",
-      "resumo": "O dólar comercial terminou a sexta-feira (27) a R$ 5,516, quinta queda seguida, e perdeu 7,07% na semana, o maior recuo semanal desde outubro de 2008. O mercado reagiu à confirmação de Luiz Carlos Trabuco como futuro ministro da Fazenda.",
-      "custos": "Real mais forte tende a baratear bombas, motores e equipamentos importados ou cotados em dólar, aliviando compras para obras hídricas.",
-      "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/dolar-cai-quase-4-e-fecha-em-r-551-apos-anuncio-de-trabuco",
+      "titulo": "Ceará planeja levar quase toda a água do São Francisco de 2027 à Grande Fortaleza",
+      "resumo": "Planejamento da Cogerh destina mais de 99% da água do São Francisco prevista para o Ceará em 2027 à Região Metropolitana de Fortaleza, com até 9,5 m³/s rumo ao Castanhão. A operação depende das chuvas, e perdas na estiagem podem chegar a 80%.",
+      "custos": "Perdas elevadas na adução encarecem cada metro cúbico entregue e devem entrar no custeio da água bruta e no planejamento operacional da Cogerh.",
+      "fonte": "O Povo",
+      "url": "https://www.opovo.com.br/noticias/ceara/2026/11/28/99-da-agua-do-sao-francisco-sera-destinada-para-o-abastecimento-da-grande-fortaleza.html",
+      "data": "2026-11-28"
+    },
+    {
+      "titulo": "SP vistoria obras de esgoto de mais de R$ 1 bilhão que devem atender 3,4 milhões",
+      "resumo": "O governo paulista visitou na sexta (27) obras do programa IntegraTietê que somam mais de R$ 1 bilhão e devem beneficiar mais de 3,4 milhões de moradores. Só o Interceptor Caracol, em Guarulhos, custa R$ 47 milhões e beneficia mais de 400 mil pessoas.",
+      "custos": "Interceptores e estações elevatórias ilustram custos de investimento e de operação que exigem orçamento plurianual e controle por centro de custo.",
+      "fonte": "Click Guarulhos (com informações da Agência SP)",
+      "url": "https://www.clickguarulhos.com.br/2026/11/27/obras-de-saneamento-na-grande-sp-somam-mais-de-r-1-bilhao-e-devem-beneficiar-34-milhoes-de-pessoas/",
       "data": "2026-11-27"
     },
     {
-      "titulo": "Aneel mantém bandeira verde em dezembro e conta de luz fica sem cobrança extra",
-      "resumo": "A Aneel manteve para dezembro a bandeira tarifária verde, em vigor desde outubro, sem acréscimo nas contas. A agência citou a melhora dos reservatórios e da geração hidrelétrica no período chuvoso, que reduz o uso de térmicas, mais caras.",
-      "custos": "Sem adicional de bandeira, o custo do kWh no bombeamento e nas estações elevatórias fica mais previsível no fechamento do exercício.",
-      "fonte": "O Tempo",
-      "url": "https://www.otempo.com.br/economia/2026/11/27/dezembro-tera-bandeira-verde-na-conta-de-luz-determina-aneel",
-      "data": "2026-11-27"
-    },
-    {
-      "titulo": "Contas do Governo Central fecham outubro com superávit de R$ 52,3 bilhões",
-      "resumo": "O Tesouro Nacional apurou superávit de R$ 52,3 bilhões em outubro, ante R$ 36,6 bilhões um ano antes e acima da mediana de R$ 43,4 bilhões do Prisma Fiscal. De janeiro a outubro, o déficit primário soma R$ 37,9 bilhões.",
-      "custos": "O resultado fiscal da União condiciona o espaço para convênios e transferências federais que financiam obras hídricas estaduais.",
-      "fonte": "Agência Gov (dados do Tesouro Nacional)",
-      "url": "https://agenciagov.ebc.com.br/noticias/202611/governo-central-registra-superavit-primario-de-r-52-3-bilhoes-em-outubro",
-      "data": "2026-11-27"
-    },
-    {
-      "titulo": "Agergs aprova reajuste de 4,63% na água e esgoto da Corsan a partir de janeiro",
-      "resumo": "A agência reguladora gaúcha Agergs autorizou reajuste anual de 4,63% nas tarifas de água e esgoto da Corsan em 245 municípios, com vigência em 1º de janeiro de 2027. O índice corresponde ao IPCA acumulado de novembro de 2025 a outubro de 2026.",
-      "custos": "Reajuste pelo IPCA mostra o repasse de inflação às tarifas e serve de referência para discutir a recomposição da tarifa de água bruta.",
-      "fonte": "Rádio Fandango (dados da Agergs)",
-      "url": "https://www.radiofandango.com.br/2026/11/26/conta-de-agua-tera-reajuste-de-463-a-partir-de-1o-de-janeiro",
-      "data": "2026-11-26"
-    },
-    {
-      "titulo": "Relator da CBS quer recalcular alíquota de 11,3% e entregar parecer até 9 de dezembro",
-      "resumo": "O relator da CBS no Senado, Eduardo Braga, acha elevada a alíquota de 11,3% validada pelo TCU e prevê parecer até 9 de dezembro. Ele propõe medir a cada trimestre, a partir de 2027, o efeito da queda da sonegação.",
-      "custos": "A alíquota final da CBS influenciará o custo de insumos e serviços contratados a partir de 2027 e o planejamento de créditos tributários.",
-      "fonte": "Portal Contábeis (com informações da Folha de S.Paulo)",
-      "url": "https://www.contabeis.com.br/noticias/81234/aliquota-da-cbs-relator-preve-recalculo-e-relatorio-ate-9-de-dezembro/",
-      "data": "2026-11-27"
+      "titulo": "Confederações pedem ao STF que etapa de 2027 da reforma tributária espere as regras",
+      "resumo": "CNA, CNC e CNT pedem ao STF, na ADIn 8.053, que a fase de 2027 da reforma só produza efeitos após a edição das normas pendentes e o prazo de anterioridade. Citam como lacuna os percentuais de crédito presumido, previstos para setembro e não divulgados.",
+      "custos": "A indefinição sobre CBS, IBS e créditos dificulta orçar o custo tributário de compras e contratos de 2027 e ajustar os sistemas fiscais.",
+      "fonte": "Migalhas",
+      "url": "https://www.migalhas.com.br/quentes/469453/confederacoes-pedem-ao-stf-adiamento-de-etapa-da-reforma-tributaria",
+      "data": "2026-11-28"
     }
   ]
 }
