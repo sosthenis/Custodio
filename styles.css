@@ -720,6 +720,7 @@ html, body { background: #F2F5FC; }
 .cu-app a.cx-ia-dir.gpt { background: #E9F7F2; border-color: #BFE6D7; color: #0F6E53; }
 .cu-app a.cx-ia-dir.gem { background: #EAF1FF; border-color: #C8D9FB; color: #1F4FD6; }
 .cu-app a.cx-ia-dir.nlm { background: #F1ECFE; border-color: #D9CDFB; color: #6B46D8; }
+.cu-app a.cx-ia-dir.proj { background: #F4F6FA; border-color: #DCE3EE; color: #3B4A66; }
 @media (max-width: 760px) {
   .cx-ia-fab { right: 14px; bottom: calc(80px + env(safe-area-inset-bottom, 0px)); width: 56px; height: 56px; }
   .cx-ia { left: 10px; right: 10px; width: auto; bottom: calc(146px + env(safe-area-inset-bottom, 0px)); max-height: calc(100vh - 220px); max-height: calc(100dvh - 210px - env(safe-area-inset-bottom, 0px)); }

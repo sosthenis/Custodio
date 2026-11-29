@@ -3,7 +3,9 @@
    · Via API: conversa dentro do app com o Gemini (grátis) ou o GPT (OpenAI, pago), com a chave da própria pessoa.
      A chave fica só neste aparelho (localStorage) e as mensagens vão direto do navegador para o Google ou a OpenAI.
      Se a cota de um modelo Gemini acabar, tenta o próximo da lista sozinho.
-   · Acesso direto: abre o Assistente PPAC (ChatGPT), o Gemini com o pedido do PPAC e o NotebookLM, sem chave. */
+   · Acesso direto, sem chave: ChatGPT com o pedido do PPAC já escrito (chatgpt.com/?q=, como na aba LLMs), Gemini (o pedido vai
+     copiado, porque o Gemini não aceita pedido pelo link), NotebookLM e o projeto Assistente PPAC do Sosthenis no ChatGPT
+     (projeto é privado: só abre para quem ele convidar ou se ele liberar o link). */
 (function () {
   'use strict';
   const CU = window.CU, esc = CU.esc;
@@ -53,9 +55,10 @@ Diretrizes:
     </div>
     <div data-painel="direto" hidden>
       <p class="cu-foot">Abre o chat no site oficial, sem chave de API. Cada site usa a sua própria conta Google ou OpenAI.</p>
-      <a class="cx-ia-dir gpt" href="${CHATGPT_PPAC}" target="_blank" rel="noopener" data-dir="chatgpt"><span class="i" aria-hidden="true">🤖</span><span><b>Assistente PPAC (ChatGPT)</b><small>Projeto PPAC no ChatGPT. Se não abrir na sua conta, use o ChatGPT normal: o pedido do PPAC vai copiado.</small></span></a>
-      <a class="cx-ia-dir gem" href="https://gemini.google.com/app?q=${encodeURIComponent(PEDIDO_DIRETO)}" target="_blank" rel="noopener" data-dir="gemini"><span class="i" aria-hidden="true">✦</span><span><b>Gemini (Google)</b><small>Abre o Gemini com o pedido do PPAC. Se ele não aparecer escrito, cole: o pedido vai copiado.</small></span></a>
+      <a class="cx-ia-dir gpt" href="https://chatgpt.com/?q=${encodeURIComponent(PEDIDO_DIRETO)}" target="_blank" rel="noopener"><span class="i" aria-hidden="true">🤖</span><span><b>ChatGPT com o pedido do PPAC</b><small>Abre o ChatGPT na sua conta com o pedido do PPAC já escrito. Funciona para todos.</small></span></a>
+      <a class="cx-ia-dir gem" href="https://gemini.google.com/app" target="_blank" rel="noopener" data-copiar><span class="i" aria-hidden="true">✦</span><span><b>Gemini (Google)</b><small>O Gemini não aceita pedido pelo link: o pedido do PPAC vai copiado, é só colar.</small></span></a>
       <a class="cx-ia-dir nlm" href="https://notebooklm.google.com/" target="_blank" rel="noopener"><span class="i" aria-hidden="true">🧠</span><span><b>NotebookLM</b><small>Pesquisa com os seus próprios documentos do mestrado</small></span></a>
+      <a class="cx-ia-dir proj" href="${CHATGPT_PPAC}" target="_blank" rel="noopener"><span class="i" aria-hidden="true">📁</span><span><b>Projeto Assistente PPAC (ChatGPT)</b><small>Projeto do Sosthenis no ChatGPT, com arquivos e instruções do PPAC. Só abre para quem ele convidou ou se ele liberar o link.</small></span></a>
     </div>`;
   app.appendChild(fab); app.appendChild(P);
   const $ = (s) => P.querySelector(s);
@@ -98,7 +101,7 @@ Diretrizes:
   $('[data-keycancel]').onclick = () => { kf.hidden = true; };
   P.querySelectorAll('[data-motor]').forEach((b) => (b.onclick = () => { motor = b.dataset.motor; lset(K.motor, motor); ultimoModelo = ''; kf.hidden = true; pintar(); }));
   P.querySelectorAll('[data-aba]').forEach((b) => (b.onclick = () => { const a = b.dataset.aba; P.querySelectorAll('[data-aba]').forEach((x) => x.setAttribute('aria-selected', x === b)); P.querySelectorAll('[data-painel]').forEach((x) => { x.hidden = x.dataset.painel !== a; }); }));
-  P.querySelectorAll('[data-dir="chatgpt"], [data-dir="gemini"]').forEach((a) => a.addEventListener('click', () => { try { navigator.clipboard.writeText(PEDIDO_DIRETO).then(() => CU.say('Pedido do PPAC copiado: se não aparecer escrito no chat, é só colar.', 'ok')).catch(() => {}); } catch (e) { /* sem área de transferência */ } }));
+  P.querySelectorAll('[data-copiar]').forEach((a) => a.addEventListener('click', () => { try { navigator.clipboard.writeText(PEDIDO_DIRETO).then(() => CU.say('Pedido do PPAC copiado: cole no Gemini.', 'ok')).catch(() => {}); } catch (e) { /* sem área de transferência */ } }));
 
   function abrir(on) {
     P.hidden = !on; fab.setAttribute('aria-expanded', on ? 'true' : 'false'); fab.classList.toggle('aberto', on);

@@ -66,7 +66,7 @@
       itens: ['Via API: converse dentro do app com o Gemini (grátis) ou o GPT (OpenAI, pago). Cole a sua chave uma vez: ela fica só neste aparelho e pode ser apagada em "esquecer".',
         'As perguntas vão direto do navegador para o Google ou a OpenAI, com a sua chave. Não mande dados pessoais ou sigilosos.',
         'Gemini: se um modelo ficar sem cota ou indisponível, o assistente tenta o próximo sozinho e avisa. Chave grátis em aistudio.google.com/apikey (de preferência com conta Google pessoal).',
-        'Acesso direto: abre o Assistente PPAC no ChatGPT, o Gemini com o pedido do PPAC (copiado, para colar se não aparecer) ou o NotebookLM, sem chave.',
+        'Acesso direto, sem chave: ChatGPT com o pedido do PPAC já escrito, Gemini (o pedido vai copiado, é só colar), NotebookLM e o projeto Assistente PPAC no ChatGPT (só abre para quem o Sosthenis convidar).',
         'IA também erra conta e inventa referência: confira os números e as fontes.'] },
     { id: 'links', aba: 'links', titulo: 'Links do mestrado', novo: true, resumo: 'Os 30 links do Espaço PPAC_UFC_COGERH, com filtro.',
       itens: ['Seis grupos: Sistemas UFC, Ferramentas IA, Programa PPAC, Acadêmico e Normativos, Produção Científica e Comunicação.',

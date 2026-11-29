@@ -1,16 +1,18 @@
 /* Custodio · links.js — aba Links: os 30 links do "Espaço - PPAC_UFC_COGERH" do Portal PPAC (sosthenis.github.io/mestrado-ufc),
-   em seis grupos, com filtro. Abrem em outra aba. */
+   em seis grupos, com filtro. Abrem em outra aba.
+   Conferidos em 28/11/2026: os endereços do PPAC seguem o menu atual do site ppacprof.ufc.br (Formulários mudou para /pt/formularios/);
+   SIGAA, Portal UFC e CAPES passaram a https; SIGAA vai direto para a tela de login. */
 (function () {
   'use strict';
   const CU = window.CU, esc = CU.esc;
   const G = [
     ['Sistemas UFC', [
-      ['🎓', 'SIGAA UFC', 'Matrícula, notas, frequência e atestados', 'http://si3.ufc.br/sigaa'],
+      ['🎓', 'SIGAA UFC', 'Matrícula, notas, frequência e atestados', 'https://si3.ufc.br/sigaa/verTelaLogin.do'],
       ['📖', 'Repositório UFC', 'Acervo digital de teses e dissertações', 'https://repositorio.ufc.br/'],
-      ['📚', 'Biblioteca Universitária', 'Acervo, periódicos CAPES e normalização ABNT', 'https://www.biblioteca.ufc.br/'],
-      ['🔍', 'Periódicos CAPES', 'Acesso a milhares de periódicos científicos', 'http://www.periodicos.capes.gov.br/'],
-      ['🏛️', 'Portal UFC', 'Site institucional da Universidade', 'http://ufc.br/'],
-      ['💧', 'Portal COGERH', 'Companhia de Gestão dos Recursos Hídricos', 'https://www.cogerh.com.br'],
+      ['📚', 'Biblioteca Universitária', 'Acervo, periódicos CAPES e normalização ABNT', 'https://biblioteca.ufc.br/'],
+      ['🔍', 'Periódicos CAPES', 'Acesso a milhares de periódicos científicos', 'https://www.periodicos.capes.gov.br/'],
+      ['🏛️', 'Portal UFC', 'Site institucional da Universidade', 'https://www.ufc.br/'],
+      ['💧', 'Portal COGERH', 'Companhia de Gestão dos Recursos Hídricos', 'https://www.cogerh.com.br/'],
     ]],
     ['Ferramentas IA', [
       ['🤖', 'NotebookLM', 'Pesquisa com seus PDFs do mestrado', 'https://notebooklm.google.com/'],
@@ -29,7 +31,7 @@
     ]],
     ['Acadêmico e Normativos', [
       ['📚', 'Dissertações Defendidas', 'Repositório de dissertações dos egressos', 'https://ppacprof.ufc.br/pt/dissertacoes/'],
-      ['📋', 'Formulários Acadêmicos', 'Banca, prorrogação, trancamento, declarações', 'https://ppacprof.ufc.br/pt/regulamentacao-e-formularios/'],
+      ['📋', 'Formulários Acadêmicos', 'Banca, prorrogação, trancamento, declarações', 'https://ppacprof.ufc.br/pt/formularios/'],
       ['⚖️', 'Normativos', 'Regulamento interno e resoluções do programa', 'https://ppacprof.ufc.br/pt/normativos/'],
       ['🛠️', 'Produtos Técnicos', 'Catálogo de produtos do mestrado profissional', 'https://ppacprof.ufc.br/pt/produtos-tecnicos-tecnologicos/'],
       ['📕', 'Livros do PPAC', 'Publicações de docentes e egressos do programa', 'https://ppacprof.ufc.br/pt/livros-desenvolvidos-no-ambito-do-ppac-profissional/'],
