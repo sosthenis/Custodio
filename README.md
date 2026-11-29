@@ -39,7 +39,7 @@ Dá para pular qualquer passo e voltar depois em **Início → Leve no celular e
 
 - **Novidades no ícone:** quando chega algo novo (solução de colega, aviso no mural, resposta a uma dúvida, boletim, versão nova), o ícone do Custodio brilha em vermelho e solta estrelas até você clicar nele. A aba do navegador pisca um ponto vermelho e, no app instalado, o sistema mostra um número sobre o ícone, quando permite.
 - **Mural e tira-dúvidas:** os professores publicam avisos, notícias, exercícios extras e leituras; os alunos perguntam, apoiam as dúvidas dos colegas e recebem a resposta. Professores são marcados pelo administrador.
-- **O Custódio:** cumprimenta conforme a hora do dia (bom dia, boa tarde, boa noite).
+- **O Custódio:** cumprimenta conforme a hora do dia (bom dia, boa tarde, boa noite). No mesmo cartão, o botão **SIGAA UFC** abre a tela de entrada do SIGAA (matrícula, notas e frequência).
 - **Onda:** o cartão da trilha tem ondas azul-clarinhas animadas no pé (efeito do Portal PPAC); param para quem pede menos movimento no sistema.
 - **Boletim e e-mails** (quando o Apps Script da conta do Custodio estiver ligado): boas-vindas por e-mail, boletim diário às 6h45 para quem se inscrever e resumo diário de acessos para o administrador. O código está em `apps-script/`.
 

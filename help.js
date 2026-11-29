@@ -33,7 +33,7 @@
         'Quando sair uma versão nova, aparece no alto a faixa "Há uma versão nova do Custodio": clique em "Atualizar agora".'],
       acoes: [['Configurar este aparelho', () => { fechar(); if (window.CUW) CUW.abrir(); }], ['Rever as boas-vindas', () => { fechar(); if (window.CUB) CUB.abrir(); }]] },
     { id: 'inicio', aba: 'inicio', titulo: 'Início', resumo: 'O painel do dia: onde você parou, o que fazer hoje e o material da disciplina.',
-      itens: ['O Custódio cumprimenta você conforme a hora do dia: bom dia, boa tarde ou boa noite.',
+      itens: ['O Custódio cumprimenta você conforme a hora do dia: bom dia, boa tarde ou boa noite. Ao lado fica o botão do SIGAA UFC (matrícula, notas e frequência), que abre a tela de entrada do SIGAA em outra aba.',
         'Sua trilha em custos: o anel mostra quantas das 21 questões da LISTA 1 você marcou como estudadas. Toque em Exercícios para ver as listas numeradas (1. LISTA 1 – Exercícios Professores, 2. LISTA COMPLEMENTAR e, depois, as listas da turma, com o nome de quem enviou e a data) ou em Teoria para ir aos slides.',
         'Para hoje: a próxima questão, a teoria do bloco dela e a próxima parte do artigo que ainda não tem rascunho.',
         'Blocos da lista: o avanço em cada bloco do programa.',

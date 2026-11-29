@@ -473,7 +473,16 @@ html, body { background: #F2F5FC; }
 
 /* ---------- Custódio */
 .cx-cust { padding: 18px 20px !important; background: linear-gradient(120deg, #FFFFFF 0%, #FFF8E6 100%); }
-.cx-cust-in { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 14px; align-items: center; }
+.cx-cust-in { display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; gap: 14px; align-items: center; }
+.cu-app a.cx-sigaa { display: flex; align-items: center; gap: 12px; padding: 10px 16px 10px 10px; border-radius: 16px; background: #1F4FD6; color: #FFFFFF; text-decoration: none; box-shadow: 0 6px 18px rgba(31, 79, 214, .28); transition: transform .2s, box-shadow .2s; }
+.cu-app a.cx-sigaa:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(31, 79, 214, .36); }
+.cu-app a.cx-sigaa:focus-visible { outline: 2px solid #FFC24A; outline-offset: 2px; }
+.cx-sigaa-ic { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: rgba(255, 255, 255, .18); flex: none; }
+.cx-sigaa-t { flex: 1; min-width: 0; }
+.cx-sigaa-t b { display: block; font-weight: 800; font-size: 16px; line-height: 1.2; }
+.cx-sigaa-t small { display: block; font-size: 12.5px; color: #D6E1FF; }
+.cx-sigaa-go { font-size: 18px; opacity: .85; margin-left: 4px; }
+@media (max-width: 760px) { .cx-cust-in { grid-template-columns: 56px minmax(0, 1fr); } .cu-app a.cx-sigaa { grid-column: 1 / -1; } }
 .cx-cust-t b { font-size: 1.15em; color: #101B33; }
 .cx-chip { display: inline-flex; align-items: center; padding: 3px 10px; border-radius: 999px; background: #EEF2FB; color: #0A2E7A; font-size: 12.5px; font-weight: 700; }
 .cx-chip.warm { background: #FFE7B8; color: #6B4A00; }

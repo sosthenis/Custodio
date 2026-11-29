@@ -1,4 +1,4 @@
-/* Custodio · custodio.js — o Custódio cumprimenta conforme a hora do dia (bom dia, boa tarde, boa noite).
+/* Custodio · custodio.js — o Custódio cumprimenta conforme a hora do dia (bom dia, boa tarde, boa noite) e o cartão traz o atalho do SIGAA UFC.
    As missões em forma de história continuam aqui (window.CUD.abrirMissao), mas sem botão no cartão. */
 (function () {
   'use strict';
@@ -57,9 +57,11 @@
   // ---------- cartão
   function saudacao() { const h = new Date().getHours(); return h < 5 ? 'Boa noite' : h < 12 ? 'Bom dia' : h < 18 ? 'Boa tarde' : 'Boa noite'; }
   const rosto = '<svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><rect x="2" y="2" width="52" height="52" rx="17" fill="#1F4FD6"/><path d="M40 17.5a15 15 0 1 0 0 21" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/><circle cx="23" cy="25" r="3" fill="#FFFFFF"/><circle cx="33" cy="25" r="3" fill="#FFFFFF"/><path d="M22 33q6 5 12 0" fill="none" stroke="#FFC24A" stroke-width="3" stroke-linecap="round"/></svg>';
+  // acesso rápido ao SIGAA (matrícula, notas, frequência), sempre visível no topo do Início
+  const SIGAA = '<a class="cx-sigaa" href="https://si3.ufc.br/sigaa/verTelaLogin.do" target="_blank" rel="noopener" aria-label="Abrir o SIGAA UFC (abre em outra aba)"><span class="cx-sigaa-ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 9L12 4 2 9l10 5 10-5z"/><path d="M6 11.2V16c0 1.4 2.7 3 6 3s6-1.6 6-3v-4.8"/><path d="M22 9v6"/></svg></span><span class="cx-sigaa-t"><b>SIGAA UFC</b><small>Matrícula, notas e frequência</small></span><span class="cx-sigaa-go" aria-hidden="true">↗</span></a>';
   dash.draw('custodio', (el) => {
     const n = nome();
-    el.innerHTML = `<div class="cx-cust-in">${rosto}<div class="cx-cust-t"><b>${saudacao()}${n ? ', ' + esc(n) : ''}!</b></div></div>`;
+    el.innerHTML = `<div class="cx-cust-in">${rosto}<div class="cx-cust-t"><b>${saudacao()}${n ? ', ' + esc(n) : ''}!</b></div>${SIGAA}</div>`;
   });
   // a saudação acompanha a hora: troca sozinha ao virar o período, mesmo com o app aberto
   let periodo = saudacao();
