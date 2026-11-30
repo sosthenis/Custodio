@@ -1,0 +1,38 @@
+{
+  "data": "2026-11-30",
+  "gerado": "2026-11-30T08:58:23Z",
+  "itens": [
+    {
+      "titulo": "PIB do 3º trimestre sai na quarta e mercado espera retração de 0,2%",
+      "resumo": "O IBGE divulga na quarta-feira o PIB do terceiro trimestre, com expectativa de queda de 0,2% sobre o trimestre anterior, projeção também do Bradesco. A semana traz ainda o Caged e a produção industrial de outubro.",
+      "custos": "Atividade em retração pode aliviar preços de insumos e influir nos juros, mudando o custo de financiar obras hídricas.",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/calendario-economico-da-semana-pib-no-brasil-e-emprego-nos-eua-sao-destaques/",
+      "data": "2026-11-29"
+    },
+    {
+      "titulo": "Opep+ adia para junho a definição das cotas de produção de petróleo de 2027",
+      "resumo": "Em reunião virtual no domingo (29), a Opep+ adiou a decisão sobre os níveis de produção de cada membro, base das cotas de 2027; a nova avaliação fica para junho. A incerteza vem da guerra dos EUA contra o Irã.",
+      "custos": "Petróleo sem rumo definido afeta diesel, energia e insumos químicos, itens que pesam no custo operacional de sistemas de abastecimento.",
+      "fonte": "O Tempo (com AFP)",
+      "url": "https://www.otempo.com.br/economia/2026/11/29/opep-adia-decisao-sobre-cotas-de-producao-de-petroleo-entenda",
+      "data": "2026-11-29"
+    },
+    {
+      "titulo": "Maílson da Nóbrega lista três reformas fiscais que Trabuco deveria tocar na Fazenda",
+      "resumo": "Em entrevista à CNN, Maílson defendeu desvincular gastos previdenciários do salário mínimo, rever os pisos de saúde e educação e elevar a idade mínima de aposentadoria para 67 anos. Citou estimativa de Marcos Mendes de corte de R$ 300 bilhões nas despesas.",
+      "custos": "Um ajuste fiscal federal pode reduzir repasses e convênios aos estados, exigindo das estatais hídricas mais controle de custos e receitas próprias.",
+      "fonte": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/as-3-reformas-essenciais-que-trabuco-deve-tocar-segundo-mailson-da-nobrega/",
+      "data": "2026-11-29"
+    },
+    {
+      "titulo": "Sabesp aplicou R$ 12 bilhões em saneamento até setembro e triplicou frentes de obra",
+      "resumo": "Segundo o governo paulista, a Sabesp investiu R$ 12 bilhões nos nove primeiros meses de 2026, ante R$ 3,9 bilhões no mesmo período de 2023. As frentes de obras chegaram a 1,2 mil no terceiro trimestre, o triplo de 2024.",
+      "custos": "Obras em ritmo acelerado exigem orçamento de capital, apropriação de custos por obra e indicadores de eficiência, temas centrais da disciplina.",
+      "fonte": "Agência SP",
+      "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/sp-triplica-numero-de-obras-de-saneamento-apos-desestatizacao-da-sabesp/",
+      "data": "2026-11-28"
+    }
+  ]
+}
