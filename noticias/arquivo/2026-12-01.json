@@ -1,0 +1,54 @@
+{
+  "data": "2026-12-01",
+  "gerado": "2026-12-01T08:52:43Z",
+  "itens": [
+    {
+      "titulo": "Focus eleva IPCA de 2026 para 5,17% e mantém Selic em 13,75% no fim do ano",
+      "resumo": "O boletim Focus de 30 de novembro elevou a inflação projetada para 2026 de 5,15% para 5,17% e a de 2027 de 5,12% para 5,19%. A Selic esperada para o fim de 2026 seguiu em 13,75%, e a de 2027 ficou em 13%.",
+      "custos": "Inflação esperada mais alta pressiona contratos de obras e serviços reajustados por índice; juros altos encarecem financiamentos de infraestrutura hídrica.",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/economia/boletim-focus-projecoes-30112026/",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Dólar sobe 0,95%, fecha a R$ 5,568 e acumula alta de 2,27% em novembro",
+      "resumo": "Na segunda-feira (30), o dólar comercial fechou a R$ 5,5680, pressionado pelo cenário externo, e terminou novembro com alta de 2,27%. O Ibovespa subiu 1,01%, aos 178.348 pontos.",
+      "custos": "Câmbio mais alto encarece equipamentos, bombas e insumos químicos importados usados no tratamento de água, afetando orçamentos de compras.",
+      "fonte": "O Repórter",
+      "url": "https://oreporter.com/economia/fechamento-dolar-ibovespa-30-novembro-2026",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Aneel mantém bandeira verde e conta de luz não terá cobrança extra em dezembro",
+      "resumo": "Pelo terceiro mês seguido, a bandeira tarifária fica verde, sem acréscimo na conta de luz em dezembro. A melhora dos reservatórios no período chuvoso reduziu a necessidade de térmicas; a bandeira amarela custaria R$ 1,88 por 100 kWh.",
+      "custos": "Energia pesa no bombeamento e na adução; a bandeira verde evita adicional na tarifa e ajuda a cumprir o orçamento de custos variáveis.",
+      "fonte": "Mercado&Consumo (com Agência Brasil)",
+      "url": "https://mercadoeconsumo.com.br/30/11/2026/noticias/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-dezembro/",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Caged tem pior outubro desde 2020, com cortes de vagas na construção e na indústria",
+      "resumo": "O país abriu só 3.271 vagas formais em outubro, ante expectativa de 77,5 mil. Construção (-15.486) e indústria (-11.764) cortaram postos; analistas atribuem a fraqueza aos juros altos, que freiam investimento e contratações.",
+      "custos": "Desaquecimento da construção pode moderar custos de obras contratadas, mas indica economia fraca, com reflexo na arrecadação que financia o setor público.",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/economia/caged-outubro-cria-3271-vagas-pior-resultado-desde-2020/",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Setor público tem superávit de R$ 49,1 bi em outubro; dívida bruta vai a 83,7% do PIB",
+      "resumo": "Pelas estatísticas fiscais do Banco Central, o superávit primário consolidado de outubro superou os R$ 32,4 bilhões de um ano antes. Os juros nominais somaram R$ 125 bilhões, e a dívida bruta subiu 0,8 ponto, para R$ 11,3 trilhões.",
+      "custos": "Estatais tiveram déficit de R$ 404 milhões no mês; em empresas públicas, controlar custos protege o resultado primário e reduz dependência do Tesouro.",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/setor-publico-tem-superavit-primario-de-r-491-bilhoes-em-outubro",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Vale do Paraíba terá R$ 6,7 bilhões da Sabesp para universalizar saneamento até 2029",
+      "resumo": "O governo paulista prevê cerca de R$ 6,7 bilhões até 2029 nos 24 municípios do Vale do Paraíba atendidos pela Sabesp; R$ 649 milhões já foram aplicados em dois anos. A meta é 99% com água e 90% com esgoto coletado e tratado.",
+      "custos": "Plano de investimentos com metas e prazos ilustra orçamento de capital e custo por habitante atendido, referência para comparar a gestão de obras hídricas.",
+      "fonte": "Agência SP",
+      "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/vale-do-paraiba-concentra-r-67-bilhoes-em-investimentos-para-antecipar-universalizacao-do-saneamento-ate-2029/",
+      "data": "2026-11-30"
+    }
+  ]
+}

@@ -1,38 +1,54 @@
 {
-  "data": "2026-11-30",
-  "gerado": "2026-11-30T08:58:23Z",
+  "data": "2026-12-01",
+  "gerado": "2026-12-01T08:52:43Z",
   "itens": [
     {
-      "titulo": "PIB do 3º trimestre sai na quarta e mercado espera retração de 0,2%",
-      "resumo": "O IBGE divulga na quarta-feira o PIB do terceiro trimestre, com expectativa de queda de 0,2% sobre o trimestre anterior, projeção também do Bradesco. A semana traz ainda o Caged e a produção industrial de outubro.",
-      "custos": "Atividade em retração pode aliviar preços de insumos e influir nos juros, mudando o custo de financiar obras hídricas.",
+      "titulo": "Focus eleva IPCA de 2026 para 5,17% e mantém Selic em 13,75% no fim do ano",
+      "resumo": "O boletim Focus de 30 de novembro elevou a inflação projetada para 2026 de 5,15% para 5,17% e a de 2027 de 5,12% para 5,19%. A Selic esperada para o fim de 2026 seguiu em 13,75%, e a de 2027 ficou em 13%.",
+      "custos": "Inflação esperada mais alta pressiona contratos de obras e serviços reajustados por índice; juros altos encarecem financiamentos de infraestrutura hídrica.",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/calendario-economico-da-semana-pib-no-brasil-e-emprego-nos-eua-sao-destaques/",
-      "data": "2026-11-29"
+      "url": "https://www.infomoney.com.br/economia/boletim-focus-projecoes-30112026/",
+      "data": "2026-11-30"
     },
     {
-      "titulo": "Opep+ adia para junho a definição das cotas de produção de petróleo de 2027",
-      "resumo": "Em reunião virtual no domingo (29), a Opep+ adiou a decisão sobre os níveis de produção de cada membro, base das cotas de 2027; a nova avaliação fica para junho. A incerteza vem da guerra dos EUA contra o Irã.",
-      "custos": "Petróleo sem rumo definido afeta diesel, energia e insumos químicos, itens que pesam no custo operacional de sistemas de abastecimento.",
-      "fonte": "O Tempo (com AFP)",
-      "url": "https://www.otempo.com.br/economia/2026/11/29/opep-adia-decisao-sobre-cotas-de-producao-de-petroleo-entenda",
-      "data": "2026-11-29"
+      "titulo": "Dólar sobe 0,95%, fecha a R$ 5,568 e acumula alta de 2,27% em novembro",
+      "resumo": "Na segunda-feira (30), o dólar comercial fechou a R$ 5,5680, pressionado pelo cenário externo, e terminou novembro com alta de 2,27%. O Ibovespa subiu 1,01%, aos 178.348 pontos.",
+      "custos": "Câmbio mais alto encarece equipamentos, bombas e insumos químicos importados usados no tratamento de água, afetando orçamentos de compras.",
+      "fonte": "O Repórter",
+      "url": "https://oreporter.com/economia/fechamento-dolar-ibovespa-30-novembro-2026",
+      "data": "2026-11-30"
     },
     {
-      "titulo": "Maílson da Nóbrega lista três reformas fiscais que Trabuco deveria tocar na Fazenda",
-      "resumo": "Em entrevista à CNN, Maílson defendeu desvincular gastos previdenciários do salário mínimo, rever os pisos de saúde e educação e elevar a idade mínima de aposentadoria para 67 anos. Citou estimativa de Marcos Mendes de corte de R$ 300 bilhões nas despesas.",
-      "custos": "Um ajuste fiscal federal pode reduzir repasses e convênios aos estados, exigindo das estatais hídricas mais controle de custos e receitas próprias.",
-      "fonte": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/as-3-reformas-essenciais-que-trabuco-deve-tocar-segundo-mailson-da-nobrega/",
-      "data": "2026-11-29"
+      "titulo": "Aneel mantém bandeira verde e conta de luz não terá cobrança extra em dezembro",
+      "resumo": "Pelo terceiro mês seguido, a bandeira tarifária fica verde, sem acréscimo na conta de luz em dezembro. A melhora dos reservatórios no período chuvoso reduziu a necessidade de térmicas; a bandeira amarela custaria R$ 1,88 por 100 kWh.",
+      "custos": "Energia pesa no bombeamento e na adução; a bandeira verde evita adicional na tarifa e ajuda a cumprir o orçamento de custos variáveis.",
+      "fonte": "Mercado&Consumo (com Agência Brasil)",
+      "url": "https://mercadoeconsumo.com.br/30/11/2026/noticias/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-dezembro/",
+      "data": "2026-11-30"
     },
     {
-      "titulo": "Sabesp aplicou R$ 12 bilhões em saneamento até setembro e triplicou frentes de obra",
-      "resumo": "Segundo o governo paulista, a Sabesp investiu R$ 12 bilhões nos nove primeiros meses de 2026, ante R$ 3,9 bilhões no mesmo período de 2023. As frentes de obras chegaram a 1,2 mil no terceiro trimestre, o triplo de 2024.",
-      "custos": "Obras em ritmo acelerado exigem orçamento de capital, apropriação de custos por obra e indicadores de eficiência, temas centrais da disciplina.",
+      "titulo": "Caged tem pior outubro desde 2020, com cortes de vagas na construção e na indústria",
+      "resumo": "O país abriu só 3.271 vagas formais em outubro, ante expectativa de 77,5 mil. Construção (-15.486) e indústria (-11.764) cortaram postos; analistas atribuem a fraqueza aos juros altos, que freiam investimento e contratações.",
+      "custos": "Desaquecimento da construção pode moderar custos de obras contratadas, mas indica economia fraca, com reflexo na arrecadação que financia o setor público.",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/economia/caged-outubro-cria-3271-vagas-pior-resultado-desde-2020/",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Setor público tem superávit de R$ 49,1 bi em outubro; dívida bruta vai a 83,7% do PIB",
+      "resumo": "Pelas estatísticas fiscais do Banco Central, o superávit primário consolidado de outubro superou os R$ 32,4 bilhões de um ano antes. Os juros nominais somaram R$ 125 bilhões, e a dívida bruta subiu 0,8 ponto, para R$ 11,3 trilhões.",
+      "custos": "Estatais tiveram déficit de R$ 404 milhões no mês; em empresas públicas, controlar custos protege o resultado primário e reduz dependência do Tesouro.",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/setor-publico-tem-superavit-primario-de-r-491-bilhoes-em-outubro",
+      "data": "2026-11-30"
+    },
+    {
+      "titulo": "Vale do Paraíba terá R$ 6,7 bilhões da Sabesp para universalizar saneamento até 2029",
+      "resumo": "O governo paulista prevê cerca de R$ 6,7 bilhões até 2029 nos 24 municípios do Vale do Paraíba atendidos pela Sabesp; R$ 649 milhões já foram aplicados em dois anos. A meta é 99% com água e 90% com esgoto coletado e tratado.",
+      "custos": "Plano de investimentos com metas e prazos ilustra orçamento de capital e custo por habitante atendido, referência para comparar a gestão de obras hídricas.",
       "fonte": "Agência SP",
-      "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/sp-triplica-numero-de-obras-de-saneamento-apos-desestatizacao-da-sabesp/",
-      "data": "2026-11-28"
+      "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/vale-do-paraiba-concentra-r-67-bilhoes-em-investimentos-para-antecipar-universalizacao-do-saneamento-ate-2029/",
+      "data": "2026-11-30"
     }
   ]
 }
