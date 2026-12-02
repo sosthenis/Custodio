@@ -1,0 +1,54 @@
+{
+  "data": "2026-12-02",
+  "gerado": "2026-12-02T08:52:58Z",
+  "itens": [
+    {
+      "titulo": "Juros altos devem levar PIB à primeira queda trimestral desde 2021, preveem analistas",
+      "resumo": "O IBGE divulga nesta quarta (2) o PIB do 3º trimestre. Bancos e consultorias projetam de -0,3% a -0,07% ante o trimestre anterior; a perda de fôlego é atribuída à Selic de 13,75%, ao endividamento das famílias e ao crédito restrito.",
+      "custos": "Economia fraca tende a reduzir arrecadação e repasses ao setor público; juros altos encarecem o capital de obras hídricas financiadas.",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/economia/previa-pib-3-trimestre-2026-o-que-esperar/",
+      "data": "2026-12-01"
+    },
+    {
+      "titulo": "Dólar fecha em R$ 5,5865 com juros americanos em alta; Ibovespa recua 2,08%",
+      "resumo": "Na terça (1º), o dólar comercial subiu 0,33%, acompanhando a alta dos rendimentos dos títulos dos EUA depois de dados de vagas americanas acima do esperado. O Ibovespa fechou aos 174.631 pontos.",
+      "custos": "Real mais fraco encarece bombas, tubulações e produtos químicos importados, pedindo revisão de orçamentos de compras e de contratos atrelados ao câmbio.",
+      "fonte": "O Repórter",
+      "url": "https://oreporter.com/economia/dolar-sobe-ibovespa-cai-2-08-por-cento-1-dezembro-2026",
+      "data": "2026-12-01"
+    },
+    {
+      "titulo": "Tarifas da Equatorial Piauí sobem 6,7% em média; alta tensão tem aumento de 8,5%",
+      "resumo": "A diretoria da Aneel aprovou na terça (1º) o reajuste anual da distribuidora, em vigor desde 2 de dezembro. O efeito médio é de 6,7%, com 8,5% para a alta tensão e 6,29% para a baixa tensão.",
+      "custos": "Bombeamento ligado em alta tensão sente o maior aumento; energia é custo variável relevante na adução e precisa de revisão no orçamento.",
+      "fonte": "Diário do Grande ABC",
+      "url": "https://www.dgabc.com.br/Noticia/4371755/aneel-aprova-reajuste-medio-de-6-7-nas-tarifas-da-equatorial-piaui",
+      "data": "2026-12-01"
+    },
+    {
+      "titulo": "Trabuco, futuro ministro da Fazenda, promete cumprir metas fiscais e conter gastos",
+      "resumo": "No almoço da Febraban, em São Paulo, Luiz Carlos Trabuco disse que vai cumprir as metas fiscais, frear o crescimento das despesas e estabilizar a dívida pública. Ele defendeu harmonia entre política fiscal e monetária para chegar a juros mais baixos.",
+      "custos": "Contenção de despesas federais pode limitar transferências e convênios; empresas públicas terão de justificar custos e priorizar investimentos com mais rigor.",
+      "fonte": "Agência Brasil (Radioagência Nacional)",
+      "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-12/em-primeira-fala-trabuco-promete-cumprir-metas-fiscais-e-conter-gasto",
+      "data": "2026-12-01"
+    },
+    {
+      "titulo": "Sabesp terá reajuste de 6,2% em 2027; SP usa R$ 4 bilhões de fundo para conter alta",
+      "resumo": "A Arsesp fixou reajuste de 6,2% nas tarifas de água e esgoto dos 371 municípios atendidos pela Sabesp a partir de 1º de janeiro: 4,6% de inflação e 1,5% de ganho real. Sem o aporte do Fausp, o aumento real seria de 16,24%.",
+      "custos": "Mostra como um subsídio externo separa o custo do serviço da tarifa cobrada; bom caso para discutir formação de preço e modicidade tarifária.",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/%20governo-de-sp-utiliza-4-bi-para-conter-reajuste-nas-tarifas-de-agua",
+      "data": "2026-12-01"
+    },
+    {
+      "titulo": "Ceará tem água para atravessar 2027 mesmo com chuvas fracas, diz secretário",
+      "resumo": "Os açudes cearenses guardam 7,6 bilhões de m³, ou 42,12% da capacidade, segundo o Portal Hidrológico. O secretário Ramon Rodrigues citou novas adutoras em Mulungu, Aratuba, Itatira e Crateús e a retomada da obra do Lago de Fronteiras.",
+      "custos": "Planejar pelo pior cenário exige orçar adutoras, poços e transferências emergenciais; a estiagem pode elevar custos de operação e manutenção da Cogerh.",
+      "fonte": "Diário do Nordeste",
+      "url": "https://diariodonordeste.verdesmares.com.br/ceara/ceara-tem-agua-garantida-ate-fim-de-2027-afirma-secretario-dos-recursos-hidricos-1.3808610",
+      "data": "2026-11-30"
+    }
+  ]
+}

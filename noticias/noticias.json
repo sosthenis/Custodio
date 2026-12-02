@@ -1,53 +1,53 @@
 {
-  "data": "2026-12-01",
-  "gerado": "2026-12-01T08:52:43Z",
+  "data": "2026-12-02",
+  "gerado": "2026-12-02T08:52:58Z",
   "itens": [
     {
-      "titulo": "Focus eleva IPCA de 2026 para 5,17% e mantém Selic em 13,75% no fim do ano",
-      "resumo": "O boletim Focus de 30 de novembro elevou a inflação projetada para 2026 de 5,15% para 5,17% e a de 2027 de 5,12% para 5,19%. A Selic esperada para o fim de 2026 seguiu em 13,75%, e a de 2027 ficou em 13%.",
-      "custos": "Inflação esperada mais alta pressiona contratos de obras e serviços reajustados por índice; juros altos encarecem financiamentos de infraestrutura hídrica.",
+      "titulo": "Juros altos devem levar PIB à primeira queda trimestral desde 2021, preveem analistas",
+      "resumo": "O IBGE divulga nesta quarta (2) o PIB do 3º trimestre. Bancos e consultorias projetam de -0,3% a -0,07% ante o trimestre anterior; a perda de fôlego é atribuída à Selic de 13,75%, ao endividamento das famílias e ao crédito restrito.",
+      "custos": "Economia fraca tende a reduzir arrecadação e repasses ao setor público; juros altos encarecem o capital de obras hídricas financiadas.",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/economia/boletim-focus-projecoes-30112026/",
-      "data": "2026-11-30"
+      "url": "https://www.infomoney.com.br/economia/previa-pib-3-trimestre-2026-o-que-esperar/",
+      "data": "2026-12-01"
     },
     {
-      "titulo": "Dólar sobe 0,95%, fecha a R$ 5,568 e acumula alta de 2,27% em novembro",
-      "resumo": "Na segunda-feira (30), o dólar comercial fechou a R$ 5,5680, pressionado pelo cenário externo, e terminou novembro com alta de 2,27%. O Ibovespa subiu 1,01%, aos 178.348 pontos.",
-      "custos": "Câmbio mais alto encarece equipamentos, bombas e insumos químicos importados usados no tratamento de água, afetando orçamentos de compras.",
+      "titulo": "Dólar fecha em R$ 5,5865 com juros americanos em alta; Ibovespa recua 2,08%",
+      "resumo": "Na terça (1º), o dólar comercial subiu 0,33%, acompanhando a alta dos rendimentos dos títulos dos EUA depois de dados de vagas americanas acima do esperado. O Ibovespa fechou aos 174.631 pontos.",
+      "custos": "Real mais fraco encarece bombas, tubulações e produtos químicos importados, pedindo revisão de orçamentos de compras e de contratos atrelados ao câmbio.",
       "fonte": "O Repórter",
-      "url": "https://oreporter.com/economia/fechamento-dolar-ibovespa-30-novembro-2026",
-      "data": "2026-11-30"
+      "url": "https://oreporter.com/economia/dolar-sobe-ibovespa-cai-2-08-por-cento-1-dezembro-2026",
+      "data": "2026-12-01"
     },
     {
-      "titulo": "Aneel mantém bandeira verde e conta de luz não terá cobrança extra em dezembro",
-      "resumo": "Pelo terceiro mês seguido, a bandeira tarifária fica verde, sem acréscimo na conta de luz em dezembro. A melhora dos reservatórios no período chuvoso reduziu a necessidade de térmicas; a bandeira amarela custaria R$ 1,88 por 100 kWh.",
-      "custos": "Energia pesa no bombeamento e na adução; a bandeira verde evita adicional na tarifa e ajuda a cumprir o orçamento de custos variáveis.",
-      "fonte": "Mercado&Consumo (com Agência Brasil)",
-      "url": "https://mercadoeconsumo.com.br/30/11/2026/noticias/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-dezembro/",
-      "data": "2026-11-30"
+      "titulo": "Tarifas da Equatorial Piauí sobem 6,7% em média; alta tensão tem aumento de 8,5%",
+      "resumo": "A diretoria da Aneel aprovou na terça (1º) o reajuste anual da distribuidora, em vigor desde 2 de dezembro. O efeito médio é de 6,7%, com 8,5% para a alta tensão e 6,29% para a baixa tensão.",
+      "custos": "Bombeamento ligado em alta tensão sente o maior aumento; energia é custo variável relevante na adução e precisa de revisão no orçamento.",
+      "fonte": "Diário do Grande ABC",
+      "url": "https://www.dgabc.com.br/Noticia/4371755/aneel-aprova-reajuste-medio-de-6-7-nas-tarifas-da-equatorial-piaui",
+      "data": "2026-12-01"
     },
     {
-      "titulo": "Caged tem pior outubro desde 2020, com cortes de vagas na construção e na indústria",
-      "resumo": "O país abriu só 3.271 vagas formais em outubro, ante expectativa de 77,5 mil. Construção (-15.486) e indústria (-11.764) cortaram postos; analistas atribuem a fraqueza aos juros altos, que freiam investimento e contratações.",
-      "custos": "Desaquecimento da construção pode moderar custos de obras contratadas, mas indica economia fraca, com reflexo na arrecadação que financia o setor público.",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/economia/caged-outubro-cria-3271-vagas-pior-resultado-desde-2020/",
-      "data": "2026-11-30"
+      "titulo": "Trabuco, futuro ministro da Fazenda, promete cumprir metas fiscais e conter gastos",
+      "resumo": "No almoço da Febraban, em São Paulo, Luiz Carlos Trabuco disse que vai cumprir as metas fiscais, frear o crescimento das despesas e estabilizar a dívida pública. Ele defendeu harmonia entre política fiscal e monetária para chegar a juros mais baixos.",
+      "custos": "Contenção de despesas federais pode limitar transferências e convênios; empresas públicas terão de justificar custos e priorizar investimentos com mais rigor.",
+      "fonte": "Agência Brasil (Radioagência Nacional)",
+      "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-12/em-primeira-fala-trabuco-promete-cumprir-metas-fiscais-e-conter-gasto",
+      "data": "2026-12-01"
     },
     {
-      "titulo": "Setor público tem superávit de R$ 49,1 bi em outubro; dívida bruta vai a 83,7% do PIB",
-      "resumo": "Pelas estatísticas fiscais do Banco Central, o superávit primário consolidado de outubro superou os R$ 32,4 bilhões de um ano antes. Os juros nominais somaram R$ 125 bilhões, e a dívida bruta subiu 0,8 ponto, para R$ 11,3 trilhões.",
-      "custos": "Estatais tiveram déficit de R$ 404 milhões no mês; em empresas públicas, controlar custos protege o resultado primário e reduz dependência do Tesouro.",
+      "titulo": "Sabesp terá reajuste de 6,2% em 2027; SP usa R$ 4 bilhões de fundo para conter alta",
+      "resumo": "A Arsesp fixou reajuste de 6,2% nas tarifas de água e esgoto dos 371 municípios atendidos pela Sabesp a partir de 1º de janeiro: 4,6% de inflação e 1,5% de ganho real. Sem o aporte do Fausp, o aumento real seria de 16,24%.",
+      "custos": "Mostra como um subsídio externo separa o custo do serviço da tarifa cobrada; bom caso para discutir formação de preço e modicidade tarifária.",
       "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/setor-publico-tem-superavit-primario-de-r-491-bilhoes-em-outubro",
-      "data": "2026-11-30"
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/%20governo-de-sp-utiliza-4-bi-para-conter-reajuste-nas-tarifas-de-agua",
+      "data": "2026-12-01"
     },
     {
-      "titulo": "Vale do Paraíba terá R$ 6,7 bilhões da Sabesp para universalizar saneamento até 2029",
-      "resumo": "O governo paulista prevê cerca de R$ 6,7 bilhões até 2029 nos 24 municípios do Vale do Paraíba atendidos pela Sabesp; R$ 649 milhões já foram aplicados em dois anos. A meta é 99% com água e 90% com esgoto coletado e tratado.",
-      "custos": "Plano de investimentos com metas e prazos ilustra orçamento de capital e custo por habitante atendido, referência para comparar a gestão de obras hídricas.",
-      "fonte": "Agência SP",
-      "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/vale-do-paraiba-concentra-r-67-bilhoes-em-investimentos-para-antecipar-universalizacao-do-saneamento-ate-2029/",
+      "titulo": "Ceará tem água para atravessar 2027 mesmo com chuvas fracas, diz secretário",
+      "resumo": "Os açudes cearenses guardam 7,6 bilhões de m³, ou 42,12% da capacidade, segundo o Portal Hidrológico. O secretário Ramon Rodrigues citou novas adutoras em Mulungu, Aratuba, Itatira e Crateús e a retomada da obra do Lago de Fronteiras.",
+      "custos": "Planejar pelo pior cenário exige orçar adutoras, poços e transferências emergenciais; a estiagem pode elevar custos de operação e manutenção da Cogerh.",
+      "fonte": "Diário do Nordeste",
+      "url": "https://diariodonordeste.verdesmares.com.br/ceara/ceara-tem-agua-garantida-ate-fim-de-2027-afirma-secretario-dos-recursos-hidricos-1.3808610",
       "data": "2026-11-30"
     }
   ]
