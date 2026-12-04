@@ -1,54 +1,54 @@
 {
-  "data": "2026-12-02",
-  "gerado": "2026-12-02T08:52:58Z",
+  "data": "2026-12-04",
+  "gerado": "2026-12-04T08:50:56Z",
   "itens": [
     {
-      "titulo": "Juros altos devem levar PIB à primeira queda trimestral desde 2021, preveem analistas",
-      "resumo": "O IBGE divulga nesta quarta (2) o PIB do 3º trimestre. Bancos e consultorias projetam de -0,3% a -0,07% ante o trimestre anterior; a perda de fôlego é atribuída à Selic de 13,75%, ao endividamento das famílias e ao crédito restrito.",
-      "custos": "Economia fraca tende a reduzir arrecadação e repasses ao setor público; juros altos encarecem o capital de obras hídricas financiadas.",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/economia/previa-pib-3-trimestre-2026-o-que-esperar/",
-      "data": "2026-12-01"
+      "titulo": "Copom deve manter Selic em 13,75% na próxima reunião, avalia ASA",
+      "resumo": "Para a ASA, o Banco Central deve segurar a Selic em 13,75% ao ano, sem sinalizar cortes, mesmo com o PIB em queda. A piora das expectativas, com o Focus para o IPCA de 2027 perto de 5,2%, ainda pede cautela.",
+      "custos": "Juro alto por mais tempo mantém caro o financiamento de obras hídricas e eleva o custo de oportunidade do caixa da empresa.",
+      "fonte": "BPMoney",
+      "url": "https://bpmoney.com.br/noticias/copom-deve-manter-selic-em-1375-projeta-asa/",
+      "data": "2026-12-03"
     },
     {
-      "titulo": "Dólar fecha em R$ 5,5865 com juros americanos em alta; Ibovespa recua 2,08%",
-      "resumo": "Na terça (1º), o dólar comercial subiu 0,33%, acompanhando a alta dos rendimentos dos títulos dos EUA depois de dados de vagas americanas acima do esperado. O Ibovespa fechou aos 174.631 pontos.",
-      "custos": "Real mais fraco encarece bombas, tubulações e produtos químicos importados, pedindo revisão de orçamentos de compras e de contratos atrelados ao câmbio.",
+      "titulo": "Dólar sobe 1,77% e fecha a R$ 5,6864 com dúvidas sobre o ajuste fiscal",
+      "resumo": "Na quinta (3), o dólar comercial teve forte alta e o Ibovespa caiu 1,11%, aos 170.703 pontos. Pesaram as incertezas sobre o alcance do pacote fiscal do governo e os sinais de desaceleração da economia.",
+      "custos": "A alta do dólar eleva o custo de reposição de equipamentos importados e recomenda orçar compras com margem para variação cambial.",
       "fonte": "O Repórter",
-      "url": "https://oreporter.com/economia/dolar-sobe-ibovespa-cai-2-08-por-cento-1-dezembro-2026",
-      "data": "2026-12-01"
+      "url": "https://oreporter.com/economia/dolar-sobe-56864-ibovespa-recua-3-dezembro-2026",
+      "data": "2026-12-03"
     },
     {
-      "titulo": "Tarifas da Equatorial Piauí sobem 6,7% em média; alta tensão tem aumento de 8,5%",
-      "resumo": "A diretoria da Aneel aprovou na terça (1º) o reajuste anual da distribuidora, em vigor desde 2 de dezembro. O efeito médio é de 6,7%, com 8,5% para a alta tensão e 6,29% para a baixa tensão.",
-      "custos": "Bombeamento ligado em alta tensão sente o maior aumento; energia é custo variável relevante na adução e precisa de revisão no orçamento.",
-      "fonte": "Diário do Grande ABC",
-      "url": "https://www.dgabc.com.br/Noticia/4371755/aneel-aprova-reajuste-medio-de-6-7-nas-tarifas-da-equatorial-piaui",
-      "data": "2026-12-01"
+      "titulo": "Produção industrial cai 0,2% em outubro e fica abaixo do nível pré-pandemia",
+      "resumo": "A Pesquisa Industrial Mensal do IBGE mostrou recuo de 0,2% ante setembro e de 2,8% ante outubro de 2025. Metalurgia e veículos lideraram as perdas; o IBGE liga o quadro ao crédito caro e ao endividamento.",
+      "custos": "Indústria em retração pode aliviar preços de alguns insumos, mas sinaliza menor demanda de grandes usuários de água bruta e receita mais incerta.",
+      "fonte": "Agência Brasil (via Acessa.com)",
+      "url": "https://www.acessa.com/economia/2026/12/345408-producao-industrial-recua-02-em-outubro.html",
+      "data": "2026-12-03"
     },
     {
-      "titulo": "Trabuco, futuro ministro da Fazenda, promete cumprir metas fiscais e conter gastos",
-      "resumo": "No almoço da Febraban, em São Paulo, Luiz Carlos Trabuco disse que vai cumprir as metas fiscais, frear o crescimento das despesas e estabilizar a dívida pública. Ele defendeu harmonia entre política fiscal e monetária para chegar a juros mais baixos.",
-      "custos": "Contenção de despesas federais pode limitar transferências e convênios; empresas públicas terão de justificar custos e priorizar investimentos com mais rigor.",
-      "fonte": "Agência Brasil (Radioagência Nacional)",
-      "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-12/em-primeira-fala-trabuco-promete-cumprir-metas-fiscais-e-conter-gasto",
-      "data": "2026-12-01"
+      "titulo": "PIB recua 0,4% no 3º trimestre, primeira queda desde 2021, informa IBGE",
+      "resumo": "Serviços caíram 0,4% e o comércio, 1,3%; a indústria subiu 1,0%, com alta de 3,1% em eletricidade, gás, água e esgoto. No acumulado do ano até setembro, o PIB cresce 1,9%.",
+      "custos": "Economia em queda pode reduzir arrecadação e repasses ao setor público, exigindo orçamentos de custeio com cenários de contingenciamento.",
+      "fonte": "Agência Gov",
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/pib-avanca-1-9-no-acumulado-do-ano-ate-setembro",
+      "data": "2026-12-02"
     },
     {
-      "titulo": "Sabesp terá reajuste de 6,2% em 2027; SP usa R$ 4 bilhões de fundo para conter alta",
-      "resumo": "A Arsesp fixou reajuste de 6,2% nas tarifas de água e esgoto dos 371 municípios atendidos pela Sabesp a partir de 1º de janeiro: 4,6% de inflação e 1,5% de ganho real. Sem o aporte do Fausp, o aumento real seria de 16,24%.",
-      "custos": "Mostra como um subsídio externo separa o custo do serviço da tarifa cobrada; bom caso para discutir formação de preço e modicidade tarifária.",
-      "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/%20governo-de-sp-utiliza-4-bi-para-conter-reajuste-nas-tarifas-de-agua",
-      "data": "2026-12-01"
+      "titulo": "Sanepar aprova R$ 13,8 bilhões em investimentos em água e esgoto até 2031",
+      "resumo": "O conselho da companhia paranaense aprovou o plano para 2027 a 2031, segundo fato relevante. Estão previstos R$ 5,41 bilhões para água e R$ 7,53 bilhões para esgoto; R$ 9,57 bilhões vão ampliar o mercado atendido.",
+      "custos": "Planos plurianuais que separam investimentos por sistema (água, esgoto) ajudam a ratear custos, projetar depreciação e justificar tarifas.",
+      "fonte": "CNN Brasil (Reuters)",
+      "url": "https://www.cnnbrasil.com.br/infra/sanepar-aprova-plano-de/",
+      "data": "2026-12-02"
     },
     {
-      "titulo": "Ceará tem água para atravessar 2027 mesmo com chuvas fracas, diz secretário",
-      "resumo": "Os açudes cearenses guardam 7,6 bilhões de m³, ou 42,12% da capacidade, segundo o Portal Hidrológico. O secretário Ramon Rodrigues citou novas adutoras em Mulungu, Aratuba, Itatira e Crateús e a retomada da obra do Lago de Fronteiras.",
-      "custos": "Planejar pelo pior cenário exige orçar adutoras, poços e transferências emergenciais; a estiagem pode elevar custos de operação e manutenção da Cogerh.",
-      "fonte": "Diário do Nordeste",
-      "url": "https://diariodonordeste.verdesmares.com.br/ceara/ceara-tem-agua-garantida-ate-fim-de-2027-afirma-secretario-dos-recursos-hidricos-1.3808610",
-      "data": "2026-11-30"
+      "titulo": "Governo revisa regras da CBS e do IBS sobre notas fiscais e créditos para 2027",
+      "resumo": "O Decreto 13.194/2026 altera o regulamento da CBS e a Resolução CGIBS 23/2026 revisa o IBS, com regras para corrigir documentos fiscais e créditos sobre estoques. A CBS substitui PIS e Cofins em 2027.",
+      "custos": "Controle de créditos por item e documentos fiscais corretos passam a pesar diretamente no custo tributário líquido das compras de insumos e serviços.",
+      "fonte": "IstoÉ Dinheiro",
+      "url": "https://istoedinheiro.com.br/reforma-tributaria-2027-notas-fiscais-creditos-cbs-ibs",
+      "data": "2026-12-03"
     }
   ]
 }
