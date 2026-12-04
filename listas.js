@@ -54,7 +54,9 @@
     const s = st();
     if (!window.CUC || typeof CUC.db !== 'function') return 'A conta da turma não está ativa neste aparelho.';
     if (!s.user) return 'Entre na conta da turma (Início → Turma e sincronização) para compartilhar.';
-    if (!s.member) return 'Seu acesso à turma ainda não foi aprovado pelo administrador.';
+    if (s.status === 'verificar') return 'Falta confirmar o seu e-mail: abra o link que o Custodio enviou (veja também o spam) e toque em "Já confirmei" em Início → Turma e sincronização. Só depois disso o pedido de acesso chega ao administrador.';
+    if (s.status === 'checando') return 'Verificando o seu acesso à turma…';
+    if (!s.member) return 'Seu pedido de acesso está esperando a aprovação do administrador da turma.';
     return 'Sem conexão com a turma agora. Tente de novo em instantes.';
   }
   const enviadas = () => lget(KEY_ENV, {});
