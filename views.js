@@ -127,6 +127,8 @@
       const novo = (r) => Date.now() - (Date.parse(r.criadoEm || '') || 0) < 864e5;
       h += `<div class="cu-grp">Seus documentos importados (${I.length})</div>` + (I.map((r) => `<button type="button" class="cu-li ${CU.state.teoDoc === r.id ? 'on' : ''}" data-doc="${esc(r.id)}"><span class="t">${terms.length ? mark(r.titulo || '', raw) : esc(r.titulo)}</span><span class="s">${esc((r.formato || '').toUpperCase())} · ${esc(CU.when(r.criadoEm))}${novo(r) ? ' · <b>novo</b>' : ''}</span>${terms.length ? `<span class="cu-snip">${mark(snippet(r.texto || '', terms), raw)}</span>` : ''}</button>`).join('') || `<p class="cu-foot">${terms.length ? 'Nenhum documento importado com esses termos.' : 'Nenhum ainda. Importe teoria na aba Importar e exportar.'}</p>`);
     }
+    // documentos de teoria que os colegas compartilharam (leituras.js), logo depois dos seus
+    if (window.CUT) h += CUT.grupo(hit, terms, raw, mark, snippet);
     if (sec !== 'imp') {
       if (N.status !== 'ok') h += `<p class="cu-foot">${CU.statusMsg(N.status, 'as notas de aula')}</p>`;
       else {
@@ -138,14 +140,18 @@
     el.innerHTML = h;
     el.querySelectorAll('[data-slide]').forEach((b) => (b.onclick = () => { CU.state.slide = +b.dataset.slide; CU.state.teoDoc = null; dash.draw('teo-view'); dash.draw('teo-list'); }));
     el.querySelectorAll('[data-doc]').forEach((b) => (b.onclick = () => { CU.state.teoDoc = b.dataset.doc; dash.draw('teo-view'); dash.draw('teo-list'); }));
+    if (window.CUT) CUT.ligarLista(el);
   });
   dash.draw('teo-view', (el) => {
+    if (window.CUT && CUT.ehTurma(CU.state.teoDoc)) { CUT.ver(el, CU.state.teoDoc); return; }
     if (CU.state.teoDoc) {
       const r = rowsOf('importados').find((x) => x.id === CU.state.teoDoc); if (!r) { el.innerHTML = dash.data('importados').status === 'ok' ? '<p class="cu-foot">Este documento não está guardado neste aparelho. Se você o importou em outro aparelho, entre com a mesma conta da turma nos dois para ele aparecer aqui.</p>' : '<p class="cu-foot">Carregando os documentos…</p>'; return; }
       el.innerHTML = `<div class="cu-card cu-pad"><div class="cu-crumb">Documento importado · ${esc((r.formato || '').toUpperCase())}${r.paginas ? ' · ' + esc(r.paginas) + ' p.' : ''} · ${esc(CU.when(r.criadoEm))}</div><h2 class="cu-h2">${esc(r.titulo)}</h2>${r.aprox ? '<p class="cu-foot">Texto extraído de .doc antigo de forma aproximada.</p>' : ''}${r.cortado ? '<p class="cu-foot">Texto muito longo: foi guardado só o início (180 mil caracteres).</p>' : ''}
         <div class="cu-row">${r.assetId ? `<a class="cu-btn cu-ghost" href="#" data-asset="${esc(r.assetId)}">Abrir original</a>` : ''}<button type="button" class="cu-btn cu-ghost" data-llm>Pedir explicação a uma LLM</button><button type="button" class="cu-btn cu-ghost" data-pdf>Exportar texto em PDF</button></div>
+        ${window.CUT ? '<div class="cx-share cu-mt" data-share-teo></div>' : ''}
         <div class="cu-teo-text cu-mt" data-source="importados" data-where="id=${encodeURIComponent(r.id)}" data-field="texto">${esc(r.texto || '')}</div></div>`;
       el.querySelector('[data-llm]').onclick = () => CU.levarLLM('imp:' + r.id, 'explicar');
+      if (window.CUT) CUT.botao(el.querySelector('[data-share-teo]'), r);
       el.querySelector('[data-pdf]').onclick = () => { const pdf = new CU.PDF(r.titulo); pdf.h1(r.titulo); pdf.text(r.texto || ''); CU.download('Custodio_teoria.pdf', pdf.bytes()); };
       return;
     }
@@ -215,7 +221,7 @@
     const secs = [...new Map(N.map((r) => [r.secao, r.secaoNome])).entries()];
     const grp = (lab, opts) => (opts.length ? `<optgroup label="${esc(lab)}">${opts.join('')}</optgroup>` : '');
     const o = (v, t) => `<option value="${esc(v)}">${esc(t)}</option>`;
-    sel.innerHTML = o('nenhum', 'Nada da base (só o complemento)') + grp('Lista de exercícios', L.map((r) => o('lista:' + r.code, r.code + ' · ' + r.titulo))) + grp('Exercícios complementares', CU.parse('complementares').rows.map((r) => o('lista:' + r.code, CU.codeLabel(r.code) + ' · ' + r.titulo))) + (CU.state.imp ? grp('Importação atual', CU.state.imp.itens.map((it, k) => o('item:' + k, it.titulo))) : '') + (CU.state.turmaAberta ? grp('Lista da turma: ' + CU.state.turmaAberta.nome, CU.state.turmaAberta.itens.map((it, k) => o('turma:' + CU.state.turmaAberta.id + '|' + k, it.titulo || 'Questão ' + (k + 1)))) : '') + grp('Documentos importados', I.map((r) => o('imp:' + r.id, r.titulo))) + grp('Soluções salvas', S.map((r) => o('sol:' + r.id, r.titulo))) + grp('Teoria (seção inteira)', secs.filter((s) => s[0] !== '0').map(([k, n]) => o('teo:' + k, k + '. ' + n))) + grp('Artigo (seu rascunho)', CU.ART_PARTES.map(([k, n]) => o('art:' + k, n)));
+    sel.innerHTML = o('nenhum', 'Nada da base (só o complemento)') + grp('Lista de exercícios', L.map((r) => o('lista:' + r.code, r.code + ' · ' + r.titulo))) + grp('Exercícios complementares', CU.parse('complementares').rows.map((r) => o('lista:' + r.code, CU.codeLabel(r.code) + ' · ' + r.titulo))) + (CU.state.imp ? grp('Importação atual', CU.state.imp.itens.map((it, k) => o('item:' + k, it.titulo))) : '') + (CU.state.turmaAberta ? grp('Lista da turma: ' + CU.state.turmaAberta.nome, CU.state.turmaAberta.itens.map((it, k) => o('turma:' + CU.state.turmaAberta.id + '|' + k, it.titulo || 'Questão ' + (k + 1)))) : '') + grp('Documentos importados', I.map((r) => o('imp:' + r.id, r.titulo))) + (window.CUT ? grp('Documentos da turma', CUT.lista().filter((x) => x.texto).map((x) => o('leit:' + x.id, `${x.titulo} (${x.autorNome || 'colega'})`))) : '') +grp('Soluções salvas', S.map((r) => o('sol:' + r.id, r.titulo))) + grp('Teoria (seção inteira)', secs.filter((s) => s[0] !== '0').map(([k, n]) => o('teo:' + k, k + '. ' + n))) + grp('Artigo (seu rascunho)', CU.ART_PARTES.map(([k, n]) => o('art:' + k, n)));
     const want = CU.state.llmCtx; if (want && [...sel.options].some((x) => x.value === want)) sel.value = want; else if (want && want.startsWith('slide:')) { sel.insertAdjacentHTML('afterbegin', o(want, 'Slide ' + want.slice(6))); sel.value = want; }
     sel.onchange = () => { CU.state.llmCtx = sel.value; };
   });
@@ -227,6 +233,7 @@
     if (k === 'item' && CU.state.imp) { const it = CU.state.imp.itens[+id]; return it ? { titulo: it.titulo, texto: it.texto } : null; }
     if (k === 'turma') { const [lid, ix] = id.split('|'); const L = window.CUL && CUL.get(lid); const it = L && L.itens[+ix]; return it ? { titulo: `${L.num}. ${L.nome} – ${it.titulo || 'Questão ' + (+ix + 1)} (lista da turma, enviada por ${L.autorNome || 'colega'})`, texto: it.texto } : null; }
     if (k === 'imp') { const r = rowsOf('importados').find((x) => x.id === id); return r ? { titulo: r.titulo, texto: String(r.texto || '').slice(0, 30000) } : null; }
+    if (k === 'leit') { const x = window.CUT && CUT.get(id); return x && x.texto ? { titulo: `${x.titulo} (documento da turma, enviado por ${x.autorNome || 'colega'})`, texto: String(x.texto).slice(0, 30000) } : null; }
     if (k === 'sol') { const r = rowsOf('solucoes').find((x) => x.id === id); return r ? { titulo: r.titulo, texto: r.enunciado || '', solucao: r.blocos ? CU.blocksText(parseJ(r.blocos, [])) : r.resposta || '' } : null; }
     if (k === 'teo' || k === 'slide') { const N = dash.data('notas').status === 'ok' ? dash.data('notas').data : []; const xs = N.filter((r) => (k === 'teo' ? String(r.secao) === id : String(r.slide) === id)); return xs.length ? { titulo: k === 'teo' ? 'Seção ' + id + ' das Notas de Aula (' + xs[0].secaoNome + ')' : 'Slide ' + id + ' das Notas de Aula', texto: xs.map((r) => `[Slide ${r.slide}] ${r.titulo}\n${r.texto}`).join('\n\n') } : null; }
     if (k === 'art') { const p = CU.ART_PARTES.find((x) => x[0] === id); return { titulo: 'Artigo – ' + (p ? p[1] : id), texto: CU.artTexto(id) || '(rascunho vazio)', parte: id }; }
@@ -367,8 +374,10 @@
         const prev = R.texto.length > 900 ? R.texto.slice(0, 900).replace(/\s+\S*$/, '') + '…' : R.texto;
         el.innerHTML = `<div class="cu-card cu-pad cu-imp-res"><div class="cu-row"><span class="cu-chip ok">Teoria</span><h2 class="cu-h2">${esc(R.titulo)}</h2></div>${porque}
           <p class="cu-foot">Está na aba Teoria, no topo da lista, em <b>Seus documentos importados</b> (aparece em qualquer seção escolhida) e entra na busca. ${window.CUC && CUC.isMember && CUC.isMember() ? 'Vai também para os seus outros aparelhos pela conta da turma.' : 'Fica guardado neste aparelho; para vê-lo também no celular ou no computador, entre com a conta da turma nos dois (Início → Turma e sincronização).'}</p><div class="cu-imp-txt">${esc(prev)}</div>
-          <div class="cu-row cu-mt"><button type="button" class="cu-btn" data-ir-teoria>Abrir na aba Teoria</button>${trocar}</div></div>`;
+          <div class="cu-row cu-mt"><button type="button" class="cu-btn" data-ir-teoria>Abrir na aba Teoria</button>${trocar}</div>
+          ${window.CUT ? '<div class="cx-share cu-mt" data-share-teo></div>' : ''}</div>`;
         el.querySelector('[data-ir-teoria]').onclick = () => CU.abrirDocTeoria(R.id);
+        if (window.CUT) CUT.botao(el.querySelector('[data-share-teo]'), rowsOf('importados').find((x) => x.id === R.id) || { id: R.id, titulo: R.titulo, texto: R.texto, paginas: R.paginas });
         el.querySelector('[data-trocar]').onclick = trocarTipo;
         return;
       }
