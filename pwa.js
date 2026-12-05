@@ -33,6 +33,8 @@
       if (reg.waiting && navigator.serviceWorker.controller) showUpdate(reg);
       reg.addEventListener('updatefound', () => { const nw = reg.installing; if (!nw) return; nw.addEventListener('statechange', () => { if (nw.state === 'installed') { if (navigator.serviceWorker.controller) showUpdate(reg); else setOff(true); } }); });
       setInterval(() => reg.update().catch(() => {}), 60 * 60 * 1000);
+      // app instalado volta do segundo plano sem recarregar a página: procura versão nova ao voltar (no máximo 1 vez por minuto)
+      let ultima = Date.now(); document.addEventListener('visibilitychange', () => { if (document.hidden || Date.now() - ultima < 60000) return; ultima = Date.now(); reg.update().catch(() => {}); });
     }).catch((e) => { console.warn('[Custodio] service worker:', e); setOff(false); });
     navigator.serviceWorker.ready.then(() => setOff(true));
   } else setOff(false);
