@@ -499,7 +499,13 @@ html, body { background: #F2F5FC; }
 .cx-sigaa-t small { display: block; font-size: 12.5px; color: #D6E1FF; }
 .cx-sigaa-go { font-size: 18px; opacity: .85; margin-left: 4px; }
 .cx-atalhos { display: grid; gap: 10px; min-width: 0; }
-@media (max-width: 760px) { .cx-cust-in { grid-template-columns: 56px minmax(0, 1fr); } .cu-app a.cx-sigaa, .cx-atalhos { grid-column: 1 / -1; } }
+/* banner do Painel El Niño: abaixo da saudação (no computador, à esquerda dos atalhos) */
+.cu-app a.cx-elnino { display: block; min-width: 0; border-radius: 999px; line-height: 0; box-shadow: 0 6px 18px rgba(16, 27, 51, .22); transition: transform .2s, box-shadow .2s; }
+.cu-app a.cx-elnino img { display: block; width: 100%; height: auto; border-radius: 999px; }
+.cu-app a.cx-elnino:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(16, 27, 51, .3); }
+.cu-app a.cx-elnino:focus-visible { outline: 2px solid #FFC24A; outline-offset: 3px; }
+@media (min-width: 761px) { .cu-app a.cx-elnino { grid-column: 1 / 3; grid-row: 2; max-width: 520px; } .cx-atalhos { grid-column: 3; grid-row: 1 / span 2; } }
+@media (max-width: 760px) { .cx-cust-in { grid-template-columns: 56px minmax(0, 1fr); } .cu-app a.cx-sigaa, .cx-atalhos, .cu-app a.cx-elnino { grid-column: 1 / -1; } }
 .cx-cust-t b { font-size: 1.15em; color: #101B33; }
 .cx-chip { display: inline-flex; align-items: center; padding: 3px 10px; border-radius: 999px; background: #EEF2FB; color: #0A2E7A; font-size: 12.5px; font-weight: 700; }
 .cx-chip.warm { background: #FFE7B8; color: #6B4A00; }

@@ -61,9 +61,11 @@
   const SIGAA = '<a class="cx-sigaa" href="https://si3.ufc.br/sigaa/verTelaLogin.do" target="_blank" rel="noopener" aria-label="Abrir o SIGAA UFC (abre em outra aba)"><span class="cx-sigaa-ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 9L12 4 2 9l10 5 10-5z"/><path d="M6 11.2V16c0 1.4 2.7 3 6 3s6-1.6 6-3v-4.8"/><path d="M22 9v6"/></svg></span><span class="cx-sigaa-t"><b>SIGAA UFC</b><small>Matrícula, notas e frequência</small></span><span class="cx-sigaa-go" aria-hidden="true">↗</span></a>';
   // logo abaixo do SIGAA: atalho para a aba Links do mestrado (abre dentro do app)
   const LINKS = '<a class="cx-sigaa" href="#links" data-ir="links" aria-label="Abrir a aba Links do mestrado"><span class="cx-sigaa-ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg></span><span class="cx-sigaa-t"><b>Links do mestrado</b><small>PPAC, UFC, CAPES e normativos</small></span><span class="cx-sigaa-go" aria-hidden="true">→</span></a>';
+  // banner do Painel El Niño 2026–2027 (imagem enviada pelo Sosthenis), logo abaixo da saudação
+  const ELNINO = '<a class="cx-elnino" href="https://painel-el-nino-ceara-2026-2027.sosthenis.chatgpt.site/?utm_source=chatgpt.com" target="_blank" rel="noopener" aria-label="Painel El Niño 2026–2027, resposta climática no Ceará: saiba mais (abre em outra aba)"><img src="assets/painel-el-nino.webp" width="1130" height="240" alt="Painel El Niño 2026–2027 · Resposta climática · Ceará · Saiba mais" decoding="async"></a>';
   dash.draw('custodio', (el) => {
     const n = nome();
-    el.innerHTML = `<div class="cx-cust-in">${rosto}<div class="cx-cust-t"><b>${saudacao()}${n ? ', ' + esc(n) : ''}!</b></div><div class="cx-atalhos">${SIGAA}${LINKS}</div></div>`;
+    el.innerHTML = `<div class="cx-cust-in">${rosto}<div class="cx-cust-t"><b>${saudacao()}${n ? ', ' + esc(n) : ''}!</b></div>${ELNINO}<div class="cx-atalhos">${SIGAA}${LINKS}</div></div>`;
     const ir = el.querySelector('[data-ir]');
     if (ir) ir.addEventListener('click', (e) => { e.preventDefault(); CU.openTab(ir.dataset.ir); const t = document.getElementById('cu-app'); if (t && t.scrollIntoView) t.scrollIntoView({ block: 'start' }); });
   });
