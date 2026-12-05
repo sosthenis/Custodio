@@ -71,7 +71,7 @@
     { id: 'links', aba: 'links', titulo: 'Links do mestrado', novo: true, resumo: 'Os 30 links do Espaço PPAC_UFC_COGERH, com filtro.',
       itens: ['Seis grupos: Sistemas UFC, Ferramentas IA, Programa PPAC, Acadêmico e Normativos, Produção Científica e Comunicação.',
         'Digite no filtro para achar um link (ex.: CAPES, formulário, docentes).',
-        'No celular, a aba fica em Mais → Links do mestrado. Os links abrem em outra aba.'] },
+        'Atalho no Início: o botão Links do mestrado, logo abaixo do SIGAA UFC. No celular, a aba também está no menu lateral Mais → Links do mestrado. Os links abrem em outra aba.'] },
     { id: 'solucoes', aba: 'solucoes', titulo: 'Soluções', resumo: 'Tudo o que está resolvido, num lugar só.',
       itens: ['Reúne a lista oficial resolvida, os complementares resolvidos, as soluções que você salvou e as dos colegas.',
         'Busque por tema, código ou palavra e filtre por tipo.',

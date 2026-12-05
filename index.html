@@ -53,14 +53,16 @@
     <button type="button" class="cu-tab" data-tab="teoria"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/></svg>Teoria</button>
     <button type="button" class="cx-mais" aria-expanded="false" aria-controls="cx-mais-menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="5" cy="12" r="1.2"/><circle cx="12" cy="12" r="1.2"/><circle cx="19" cy="12" r="1.2"/></svg>Mais</button>
   </nav>
-  <div class="cx-mais-menu" id="cx-mais-menu" hidden>
+  <div class="cx-mais-fundo" id="cx-mais-fundo" hidden></div>
+  <nav class="cx-mais-menu" id="cx-mais-menu" aria-label="Mais seções" hidden>
+    <div class="cx-mais-topo"><b>Mais seções</b><button type="button" class="cx-mais-fechar" aria-label="Fechar o menu">×</button></div>
     <button type="button" class="cu-tab" data-tab="mural">Mural e tira-dúvidas</button>
     <button type="button" class="cu-tab" data-tab="disciplina">Disciplina</button>
     <button type="button" class="cu-tab" data-tab="artigo">Artigo</button>
     <button type="button" class="cu-tab" data-tab="llms">LLMs</button>
     <button type="button" class="cu-tab" data-tab="links">Links do mestrado</button>
     <button type="button" class="cu-tab" data-tab="importar">Importar e exportar</button>
-  </div>
+  </nav>
 
   <div class="cu-banner" id="pwa-banner" hidden><span>Há uma versão nova do Custodio.</span><button type="button" class="cu-btn cu-sm" id="pwa-atualizar">Atualizar agora</button><button type="button" class="cu-btn cu-ghost cu-sm" id="pwa-depois">Depois</button></div>
   <div class="cu-msg" data-draw="msg" aria-live="polite"></div>

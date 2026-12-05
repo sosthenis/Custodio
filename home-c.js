@@ -88,14 +88,30 @@
   if (av) av.addEventListener('click', () => { const u = window.CUC && CUC.state && CUC.state.user; if (!u && window.CUW) { CUW.abrir('conta'); return; } CU.openTab('inicio'); const t = document.getElementById('turma'); if (t && t.scrollIntoView) t.scrollIntoView({ block: 'start', behavior: 'smooth' }); });
   const cfg = document.getElementById('cx-config'); if (cfg) cfg.addEventListener('click', () => window.CUW && CUW.abrir());
 
-  // menu "Mais" do celular
-  const mais = document.querySelector('.cx-mais'), menu = document.getElementById('cx-mais-menu');
-  const fechaMenu = () => { if (menu) menu.hidden = true; if (mais) mais.setAttribute('aria-expanded', 'false'); };
+  // menu "Mais" do celular: painel que desliza da esquerda, com fundo escurecido
+  const mais = document.querySelector('.cx-mais'), menu = document.getElementById('cx-mais-menu'), fundo = document.getElementById('cx-mais-fundo');
+  let fechando = null;
+  const fechaMenu = (devolverFoco) => {
+    if (!menu || menu.hidden) return;
+    menu.classList.remove('aberto'); if (fundo) fundo.classList.remove('aberto'); if (mais) mais.setAttribute('aria-expanded', 'false');
+    document.documentElement.classList.remove('cx-menu-aberto');
+    clearTimeout(fechando); fechando = setTimeout(() => { menu.hidden = true; if (fundo) fundo.hidden = true; }, 230);
+    if (devolverFoco === true && mais) mais.focus();
+  };
+  const abreMenu = () => {
+    clearTimeout(fechando); menu.hidden = false; if (fundo) fundo.hidden = false; mais.setAttribute('aria-expanded', 'true');
+    document.documentElement.classList.add('cx-menu-aberto');
+    requestAnimationFrame(() => requestAnimationFrame(() => { menu.classList.add('aberto'); if (fundo) fundo.classList.add('aberto'); const on = menu.querySelector('.cu-tab.on') || menu.querySelector('.cu-tab'); if (on) on.focus({ preventScroll: true }); }));
+  };
   if (mais && menu) {
-    mais.addEventListener('click', (e) => { e.stopPropagation(); const abre = menu.hidden; menu.hidden = !abre; mais.setAttribute('aria-expanded', abre ? 'true' : 'false'); });
-    menu.querySelectorAll('.cu-tab').forEach((b) => b.addEventListener('click', fechaMenu));
-    document.addEventListener('click', (e) => { if (!menu.hidden && !menu.contains(e.target)) fechaMenu(); });
+    mais.addEventListener('click', (e) => { e.stopPropagation(); if (menu.classList.contains('aberto')) fechaMenu(true); else abreMenu(); });
+    menu.querySelectorAll('.cu-tab').forEach((b) => b.addEventListener('click', () => fechaMenu()));
+    const x = menu.querySelector('.cx-mais-fechar'); if (x) x.addEventListener('click', () => fechaMenu(true));
+    if (fundo) fundo.addEventListener('click', () => fechaMenu(true));
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && menu.classList.contains('aberto')) fechaMenu(true); });
+    // se a tela crescer (celular deitado, janela maior), o painel some junto com a barra de baixo
+    const mq = window.matchMedia && window.matchMedia('(max-width: 760px)'); if (mq && mq.addEventListener) mq.addEventListener('change', (m) => { if (!m.matches) fechaMenu(); });
   }
   const orig = CU.openTab;
-  CU.openTab = (id) => { orig(id); if (mais) mais.classList.toggle('on', ['disciplina', 'artigo', 'llms', 'links', 'importar'].includes(CU.state.tab)); fechaMenu(); };
+  CU.openTab = (id) => { orig(id); if (mais) mais.classList.toggle('on', ['mural', 'disciplina', 'artigo', 'llms', 'links', 'importar'].includes(CU.state.tab)); fechaMenu(); };
 })();
