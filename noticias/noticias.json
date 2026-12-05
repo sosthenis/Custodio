@@ -1,54 +1,46 @@
 {
-  "data": "2026-12-04",
-  "gerado": "2026-12-04T08:50:56Z",
+  "data": "2026-12-05",
+  "gerado": "2026-12-05T08:51:46Z",
   "itens": [
     {
-      "titulo": "Copom deve manter Selic em 13,75% na próxima reunião, avalia ASA",
-      "resumo": "Para a ASA, o Banco Central deve segurar a Selic em 13,75% ao ano, sem sinalizar cortes, mesmo com o PIB em queda. A piora das expectativas, com o Focus para o IPCA de 2027 perto de 5,2%, ainda pede cautela.",
-      "custos": "Juro alto por mais tempo mantém caro o financiamento de obras hídricas e eleva o custo de oportunidade do caixa da empresa.",
-      "fonte": "BPMoney",
-      "url": "https://bpmoney.com.br/noticias/copom-deve-manter-selic-em-1375-projeta-asa/",
-      "data": "2026-12-03"
-    },
-    {
-      "titulo": "Dólar sobe 1,77% e fecha a R$ 5,6864 com dúvidas sobre o ajuste fiscal",
-      "resumo": "Na quinta (3), o dólar comercial teve forte alta e o Ibovespa caiu 1,11%, aos 170.703 pontos. Pesaram as incertezas sobre o alcance do pacote fiscal do governo e os sinais de desaceleração da economia.",
-      "custos": "A alta do dólar eleva o custo de reposição de equipamentos importados e recomenda orçar compras com margem para variação cambial.",
-      "fonte": "O Repórter",
-      "url": "https://oreporter.com/economia/dolar-sobe-56864-ibovespa-recua-3-dezembro-2026",
-      "data": "2026-12-03"
-    },
-    {
-      "titulo": "Produção industrial cai 0,2% em outubro e fica abaixo do nível pré-pandemia",
-      "resumo": "A Pesquisa Industrial Mensal do IBGE mostrou recuo de 0,2% ante setembro e de 2,8% ante outubro de 2025. Metalurgia e veículos lideraram as perdas; o IBGE liga o quadro ao crédito caro e ao endividamento.",
-      "custos": "Indústria em retração pode aliviar preços de alguns insumos, mas sinaliza menor demanda de grandes usuários de água bruta e receita mais incerta.",
+      "titulo": "Dólar sobe pelo quinto pregão seguido e termina a semana em R$ 5,70",
+      "resumo": "Na sexta (4), o dólar à vista fechou em R$ 5,7084, com alta de 3,50% na semana, enquanto o Ibovespa caiu 3,56% no período. O mercado aguarda o pacote fiscal e a decisão do Copom sobre a Selic.",
+      "custos": "Câmbio em alta encarece bombas, peças e insumos importados; contratos com cláusula cambial pedem revisão do orçamento de 2027.",
       "fonte": "Agência Brasil (via Acessa.com)",
-      "url": "https://www.acessa.com/economia/2026/12/345408-producao-industrial-recua-02-em-outubro.html",
+      "url": "https://www.acessa.com/economia/2026/12/345563-dolar-fecha-acima-de-rs-570-e-sobe-35-na-semana.html",
+      "data": "2026-12-04"
+    },
+    {
+      "titulo": "CNI vê perda de competitividade da indústria após queda do PIB no 3º trimestre",
+      "resumo": "Para a CNI, juros altos, avanço das importações e endividamento recorde das famílias travaram consumo e investimento. A indústria de transformação recuou pelo quarto trimestre seguido e acumula queda de 2,5% desde o 4º trimestre de 2024.",
+      "custos": "Indústria em retração pode reduzir a demanda por água bruta de clientes industriais, afetando a receita que cobre custos fixos.",
+      "fonte": "TrendsCE",
+      "url": "https://www.trendsce.com.br/2026/12/03/competitividade-industria-retracao-pib-2026/",
       "data": "2026-12-03"
     },
     {
-      "titulo": "PIB recua 0,4% no 3º trimestre, primeira queda desde 2021, informa IBGE",
-      "resumo": "Serviços caíram 0,4% e o comércio, 1,3%; a indústria subiu 1,0%, com alta de 3,1% em eletricidade, gás, água e esgoto. No acumulado do ano até setembro, o PIB cresce 1,9%.",
-      "custos": "Economia em queda pode reduzir arrecadação e repasses ao setor público, exigindo orçamentos de custeio com cenários de contingenciamento.",
-      "fonte": "Agência Gov",
-      "url": "https://agenciagov.ebc.com.br/noticias/202612/pib-avanca-1-9-no-acumulado-do-ano-ate-setembro",
-      "data": "2026-12-02"
+      "titulo": "Governo adia para a próxima semana envio do pacote de ajuste fiscal ao Congresso",
+      "resumo": "A segunda fase do ajuste, com potencial de até R$ 80 bilhões entre arrecadação, corte de gastos da máquina e de emendas, deve chegar ao Congresso na segunda (7) ou terça (8), em uma PEC e um projeto de lei.",
+      "custos": "Aperto fiscal na máquina pública reforça a disciplina de custos em estatais: vale mapear despesas discricionárias e priorizar as essenciais.",
+      "fonte": "SpaceMoney",
+      "url": "https://www.spacemoney.com.br/politica/ajuste-fiscal-congresso-adiado/",
+      "data": "2026-12-04"
     },
     {
-      "titulo": "Sanepar aprova R$ 13,8 bilhões em investimentos em água e esgoto até 2031",
-      "resumo": "O conselho da companhia paranaense aprovou o plano para 2027 a 2031, segundo fato relevante. Estão previstos R$ 5,41 bilhões para água e R$ 7,53 bilhões para esgoto; R$ 9,57 bilhões vão ampliar o mercado atendido.",
-      "custos": "Planos plurianuais que separam investimentos por sistema (água, esgoto) ajudam a ratear custos, projetar depreciação e justificar tarifas.",
-      "fonte": "CNN Brasil (Reuters)",
-      "url": "https://www.cnnbrasil.com.br/infra/sanepar-aprova-plano-de/",
-      "data": "2026-12-02"
-    },
-    {
-      "titulo": "Governo revisa regras da CBS e do IBS sobre notas fiscais e créditos para 2027",
-      "resumo": "O Decreto 13.194/2026 altera o regulamento da CBS e a Resolução CGIBS 23/2026 revisa o IBS, com regras para corrigir documentos fiscais e créditos sobre estoques. A CBS substitui PIS e Cofins em 2027.",
-      "custos": "Controle de créditos por item e documentos fiscais corretos passam a pesar diretamente no custo tributário líquido das compras de insumos e serviços.",
-      "fonte": "IstoÉ Dinheiro",
-      "url": "https://istoedinheiro.com.br/reforma-tributaria-2027-notas-fiscais-creditos-cbs-ibs",
+      "titulo": "Duplicação do Eixão das Águas deve chegar à Grande Fortaleza até o fim de dezembro",
+      "resumo": "Segundo o secretário dos Recursos Hídricos, em audiência na Alece, a vazão na saída do Castanhão passará de 11 m³/s para 22 m³/s, reforçando açudes como Gavião e Pacoti. A pasta trabalha com cenário pessimista por causa do El Niño.",
+      "custos": "Mais água transferida muda o rateio de custos de operação e energia do sistema; bom caso para recalcular o custo por m³ entregue.",
+      "fonte": "O Povo",
+      "url": "https://www.opovo.com.br/noticias/ceara/2026/12/03/eixao-das-aguas-duplicacao-chega-a-regiao-metropolitana-de-fortaleza-ate-o-fim-de-dezembro.html",
       "data": "2026-12-03"
+    },
+    {
+      "titulo": "Nota fiscal de aluguéis no IBS e na CBS fica para 1º de janeiro de 2027",
+      "resumo": "Receita Federal e Comitê Gestor do IBS adiaram de dezembro para janeiro de 2027 a emissão de NFS-e por locadores contribuintes. O TCU calculou em 11,3% a alíquota de referência da CBS para 2027, que ainda passa pelo Senado.",
+      "custos": "Aluguéis de locadores contribuintes trarão IBS e CBS na nota; convém simular créditos e o efeito nos custos de 2027.",
+      "fonte": "Mix Vale",
+      "url": "https://www.mixvale.com.br/2026/12/04/receita-federal-e-comite-gestor-do-ibs-adiam-para-1o-de-janeiro-de-2027-nota-fiscal-sobre-alugueis/",
+      "data": "2026-12-04"
     }
   ]
 }
