@@ -72,6 +72,10 @@
 .cu-btn.cu-ghost { background: #fff; color: var(--cg-blue); }
 .cu-btn.cu-sm { padding: 4px 10px; font-size: 13.5px; }
 .cu-btn.cu-danger { border-color: var(--cg-bad); background: #fff; color: var(--cg-bad); }
+/* link com cara de botão (<a class="cu-btn">): a cor dos links (.cu-app a) não pode vencer o branco do botão azul */
+.cu-app a.cu-btn { color: #fff; text-decoration: none; }
+.cu-app a.cu-btn.cu-ghost { color: var(--cg-blue); }
+.cu-app a.cu-btn.cu-danger { color: var(--cg-bad); }
 .cu-chip { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; padding: 2px 9px; border-radius: 999px; border: 1px solid var(--cg-line); background: var(--cg-soft); color: var(--cg-ink); }
 .cu-chip.warn { border-color: #E6CC9C; color: var(--cg-warn); background: #FBF4E7; }
 .cu-chip.ok { border-color: #BFE3CF; color: var(--cg-ok); background: #E8F6EF; }
