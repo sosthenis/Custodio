@@ -1,5 +1,5 @@
 // Endereço /exec do Apps Script do coletor (el-nino/coletor-noticias.gs). Vazio = News Up usa só a coleta automática (noticias.json).
-const NEWS_API = ''
+const NEWS_API = 'https://script.google.com/macros/s/AKfycbwVjpx4Ofom17ceQCJieRCZR43txWZXR131ibHAnr76EncthLKazcNP3Pvc5V030VVffg/exec'
 const seeds = [
  ['internacional','OMM','2026-12-03','OMM atualiza o cenário global do El Niño para 2026–2027','https://wmo.int/resources/publication-series/el-ninola-nina-updates/november-2026'],
  ['internacional','Reuters','2026-12-03','Supersized El Niño to persist into 2027, prolonging extreme weather risk, WMO says','https://www.reuters.com/business/environment/supersized-el-nio-persist-into-2027-prolonging-extreme-weather-risk-wmo-says-2026-12-03/'],
