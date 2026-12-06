@@ -10,6 +10,8 @@ self.addEventListener('message', (e) => { if (e.data && e.data.type === 'SKIP_WA
 self.addEventListener('fetch', (e) => {
   const r = e.request; if (r.method !== 'GET') return;
   const u = new URL(r.url); if (u.origin !== self.location.origin) return;
+  // Painel El Niño: página própria, sempre da rede (as notícias são atualizadas pelo GitHub a cada 6 h)
+  if (u.pathname.includes('/el-nino/')) return;
   // notícias do dia: sempre tenta a rede primeiro; sem internet, mostra a última guardada
   if (u.pathname.includes('/noticias/')) { e.respondWith(caches.open(V).then((c) => fetch(r).then((res) => { if (res.ok) c.put(r, res.clone()); return res; }).catch(() => c.match(r, { ignoreSearch: true }).then((h) => h || Response.error())))); return; }
   e.respondWith(caches.open(V).then((c) => c.match(r, { ignoreSearch: true }).then((hit) => hit || fetch(r).then((res) => {
