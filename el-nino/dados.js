@@ -1,0 +1,190 @@
+export const municipios = [
+  'Acopiara', 'Aiuaba', 'Alto Santo', 'Ararendá', 'Araripe', 'Aratuba', 'Arneiroz',
+  'Assaré', 'Baixio', 'Barro', 'Beberibe', 'Boa Viagem', 'Campos Sales', 'Canindé',
+  'Caririaçu', 'Catunda', 'Caucaia', 'Choró', 'Crateús', 'Deputado Irapuan Pinheiro',
+  'Ereré', 'Farias Brito', 'Guaramiranga', 'Ibaretama', 'Ibicuitinga', 'Independência',
+  'Ipaumirim', 'Iracema', 'Irauçuba', 'Itapajé', 'Itatira', 'Jaguaretama',
+  'Jaguaribara', 'Jaguaribe', 'Limoeiro do Norte', 'Madalena', 'Milagres', 'Milhã',
+  'Mombaça', 'Monsenhor Tabosa', 'Morada Nova', 'Mulungu', 'Nova Olinda',
+  'Novo Oriente', 'Pacoti', 'Palhano', 'Parambu', 'Paramoti', 'Pedra Branca',
+  'Pereiro', 'Piquet Carneiro', 'Porteiras', 'Potengi', 'Potiretama', 'Quiterianópolis',
+  'Quixadá', 'Quixeramobim', 'Saboeiro', 'Salitre', 'Senador Pompeu', 'Solonópole',
+  'Tabuleiro do Norte', 'Tauá', 'Tianguá', 'Umari',
+]
+
+export const fontes = {
+  decreto: {org: 'Diário Oficial do Ceará', date: '13/11/2026 · pp. 1–3', title: 'Decreto nº 37.608 e anexo dos 65 municípios', url: 'https://imagens.seplag.ce.gov.br/PDF/20261113/do20261113p01.pdf#page=1'},
+  boletim: {org: 'INPE e parceiros federais', date: '01/12/2026', title: 'Boletim nº 6 do Painel El Niño 2026–2027', url: 'https://www.gov.br/inpe/pt-br/assuntos/ultimas-noticias/painel-el-nino-2026-2027-sexto-boletim-sobre-o-monitoramento-do-fenomeno-no-brasil-e-publicado'},
+  funceme: {org: 'Alece · entrevista com a Funceme', date: '30/11/2026', title: 'Influência do Pacífico e do Atlântico nas chuvas do Ceará', url: 'https://www.al.ce.gov.br/noticias/54504-diretor-da-funceme-explica-influencia-do-el-nino-na-temperatura-e-nas-chuvas-no-ceara-no-conexao-alece'},
+  cish: {org: 'Governo do Ceará', date: '06/11/2026', title: 'CISH acompanha reservatórios e obras estratégicas', url: 'https://www.ce.gov.br/2026/11/06/governador-elmano-de-freitas-acompanha-acoes-para-reforcar-a-seguranca-hidrica-e-destaca-obras-estruturantes-no-ceara/'},
+  cishOut: {org: 'Governo do Ceará', date: '15/10/2026', title: 'Reunião estadual sobre cenário hídrico e El Niño', url: 'https://www.ce.gov.br/2026/10/15/comite-estadual-de-monitoramento-hidrico-se-reune-com-o-governador-elmano-de-freitas/'},
+  bancada: {org: 'Governo do Ceará', date: '11/11/2026', title: 'Governador trata de recursos com a bancada federal', url: 'https://www.ce.gov.br/2026/11/11/governador-elmano-dialoga-com-bancada-federal-sobre-recursos-para-reduzir-os-efeitos-do-el-nino-no-ceara/'},
+  adutoras: {org: 'TCE Ceará · clipping de imprensa', date: '18/11/2026 no clipping', title: 'Locais das quatro adutoras anunciadas', url: 'https://www.tce.ce.gov.br/comunicacao/clipping#:~:text=Efeitos%20do%20El%20Ni%C3%B1o%3A%20munic%C3%ADpios'},
+  alece: {org: 'Alece · justificativa legislativa', date: 'Novembro de 2026 · p. 2', title: 'Registro do anúncio de início de obras em 2026', url: 'https://www.al.ce.gov.br/legislativo/tramit/tramit2026/up_CO3JAWFnUbja1nIxptBvMsKxNwtrtxOdNSGDCtDO.pdf?v=2#page=2'},
+  escala: {org: 'Diário Oficial do Ceará · reprodução', date: '24/09/2026 · caderno 2, p. 15', title: 'Ato Declaratório nº 01/2026/SRH, republicado', url: 'https://diaoficial.com/documento/2558981/DOE-2026-09-24-Caderno-2'},
+  hidro: {org: 'Cogerh e Funceme', date: 'Consulta contínua', title: 'Portal Hidrológico do Ceará', url: 'https://www.hidro.ce.gov.br/'},
+  agua: {org: 'Diário Oficial do Ceará', date: '13/11/2026 · p. 6', title: 'Concorrência nº 20260005–SRH · Água Doce', url: 'https://imagens.seplag.ce.gov.br/PDF/20261113/do20261113p01.pdf#page=6'},
+  malha: {org: 'Seplag · relatório de entregas prioritárias', date: 'Jan–ago/2026 · p. 165', title: 'Execução do Sistema Adutor Banabuiú–Sertão Central', url: 'https://www.ce.gov.br/seplag/wp-content/uploads/sites/62/2026/11/Relatorio-de-Acompanhamento-das-Entregas-Prioritarias-LDO-jan-ago-2026.pdf#page=165'},
+  visitec: {org: 'SRH · Visitec', date: 'Página do projeto', title: 'Sistema Adutor Banabuiú–Sertão Central', url: 'https://visitec.srh.ce.gov.br/'},
+  jaburu: {org: 'Cogerh', date: 'Novembro de 2026', title: 'Operação de liberação de água do Açude Jaburu II', url: 'https://www.cogerh.com.br/operacao-de-liberacao-de-agua-do-acude-jaburu-ii-em-independencia-registra-saldo-positivo/'},
+  seca: {org: 'ANA', date: 'Mapa de referência · outubro/2026', title: 'Monitor de Secas · mapas e indicadores', url: 'https://www.gov.br/ana/pt-br/assuntos/monitoramento-e-eventos-criticos/eventos-criticos/monitor-de-secas'},
+  cedec: {org: 'CEDEC / Corpo de Bombeiros', date: '14/11/2026', title: 'Parecer técnico que subsidiou o decreto de emergência', url: 'https://www.ce.gov.br/bombeiros/2026/11/14/parecer-tecnico-da-defesa-civil-subsidia-decretacao-de-situacao-de-emergencia/'},
+  fogo: {org: 'Diário Oficial do Ceará · reprodução', date: '19/11/2026 · caderno 1', title: 'Decreto nº 37.624 · emergência ambiental por incêndios', url: 'https://www.escavador.com/diarios/20142560/DOECE/caderno-01/2026-11-19'},
+  coco: {org: 'SAP · Governo do Ceará', date: '24/11/2026', title: 'Limpeza preventiva no Parque Estadual do Cocó', url: 'https://www.ce.gov.br/sap/2026/11/24/egressos-do-sistema-prisional-atuam-na-limpeza-do-parque-do-coco-para-a-prevencao-de-incendios/'},
+  sda: {org: 'Secretaria do Desenvolvimento Agrário', date: '13/11/2026', title: 'Intercâmbio técnico sobre palma forrageira em Taperoá', url: 'https://www.sda.ce.gov.br/2026/11/13/sda-participa-de-intercambio-tecnico-sobre-cultivo-e-manejo-da-palma-forrageira-em-taperoa-pb/'},
+  palma: {org: 'Diário Oficial do Ceará', date: '13/11/2026 · p. 27', title: 'Resultado final do credenciamento de palma forrageira', url: 'https://imagens.seplag.ce.gov.br/PDF/20261113/do20261113p01.pdf#page=27'},
+  saude: {org: 'Secretaria da Saúde do Ceará', date: 'Plano 2026–2027', title: 'Plano estadual do setor saúde para o El Niño', url: 'https://www.ce.gov.br/saude/download/guias-e-manuais/#:~:text=Plano%20Estadual%20de%20Prepara%C3%A7%C3%A3o'},
+  cib: {org: 'Sesa · Comissão Intergestores Bipartite', date: 'Resolução nº 270/2026', title: 'Resolução CIB e anexo do plano estadual', url: 'https://www.ce.gov.br/saude/download/resolucoes-cib-2026/#:~:text=Resolu%C3%A7%C3%A3o%20270'},
+}
+
+export const riscos = {
+  agua: {title: 'Escassez e abastecimento', summary: 'Baixa disponibilidade em algumas bacias e risco de comprometimento de sistemas municipais.', fontes: ['decreto', 'escala', 'hidro']},
+  estiagem: {title: 'Seca e estiagem', summary: 'O Estado registrou agravamento da seca em municípios cearenses. O prognóstico da quadra de 2027 segue sujeito à influência do Atlântico.', fontes: ['decreto', 'seca', 'funceme']},
+  calor: {title: 'Calor e saúde pública', summary: 'Temperaturas elevadas e escassez hídrica exigem preparação da rede de saúde e vigilância da água para consumo.', fontes: ['boletim', 'saude']},
+  fogo: {title: 'Incêndios florestais', summary: 'O cenário de calor e estiagem agrava o risco de incêndios. A emergência ambiental usa janelas distintas por mesorregião.', fontes: ['decreto', 'fogo']},
+  rural: {title: 'Perdas agropecuárias', summary: 'A estiagem pode reduzir a oferta de forragem e afetar a produção agropecuária e a renda rural.', fontes: ['decreto', 'sda']},
+}
+
+export const situacoes = {
+  'Vigente': 'Ato formal publicado, com vigência identificada na data do levantamento.',
+  'Em andamento': 'A fonte registra execução ou acompanhamento de uma intervenção, com data de referência.',
+  'Contínuo': 'Rotina de monitoramento ou acompanhamento documentada.',
+  'Realizada': 'Atividade ou etapa já registrada. Aplica-se apenas à ação descrita na ficha.',
+  'Plano publicado': 'Documento de planejamento disponível para consulta.',
+  'Prevista': 'Medida indicada ou determinada em ato ou plano, com execução a confirmar.',
+  'Anunciada': 'Compromisso, intenção ou articulação comunicada, com execução a confirmar.',
+  'Em licitação': 'Aviso publicado com procedimento de contratação em curso na data de corte.',
+}
+
+export const areas = {
+  water: 'Recursos hídricos',
+  defense: 'Defesa civil',
+  climate: 'Clima e monitoramento',
+  fire: 'Meio ambiente e incêndios',
+  health: 'Saúde',
+  rural: 'Agropecuária',
+  governance: 'Articulação e financiamento',
+}
+
+const adutoraBase = {
+  area: 'water', agencies: ['Governo do Ceará'], risk: 'agua', scope: 'Direto', status: 'Anunciada',
+  date: '2026-11-18', periods: ['2026'], deadline: 'Início anunciado até o fim de 2026',
+  detail: 'A intervenção integra o anúncio do governador de 11/11. A justificativa legislativa registra a previsão de início em 2026 e o clipping do TCE identifica os municípios. Ordem de serviço, órgão executor e prazo de entrega ainda sem confirmação nas fontes consultadas.',
+  fontes: ['adutoras', 'alece'],
+}
+
+export const acoes = [
+  {
+    id: 'emergencia', title: 'Situação de emergência em 65 municípios',
+    area: 'defense', agencies: ['Governo do Ceará', 'CEDEC / CBMCE'], location: '65 municípios do anexo', locations: ['Municípios do decreto', ...municipios],
+    date: '2026-11-13', periods: ['2026', '2027'], deadline: '180 dias a partir de 13/11/2026', status: 'Vigente', scope: 'Direto', risk: 'estiagem',
+    detail: 'O decreto mobiliza órgãos estaduais para prevenção e resposta, mapeamento de vulnerabilidades e articulação com prefeituras. A vigência é a da declaração estadual. O anexo traz a lista de 65 municípios.',
+    fontes: ['decreto', 'cedec'],
+  },
+  {
+    id: 'cish', title: 'Acompanhar reservatórios e obras prioritárias',
+    area: 'water', agencies: ['SRH', 'CISH', 'Cogerh', 'Cagece', 'Funceme'], location: 'Ceará · abrangência estadual', locations: ['Todo o Ceará'],
+    date: '2026-11-06', periods: ['Contínuo'], deadline: 'Acompanhamento contínuo', status: 'Contínuo', scope: 'Direto', risk: 'agua',
+    detail: 'O CISH, coordenado pela SRH, discutiu volumes armazenados, situações de abastecimento e o andamento de obras. Há reuniões documentadas em outubro e novembro. A Nota Técnica Conjunta nº 02/2026 do comitê é citada no decreto.',
+    fontes: ['cish', 'cishOut', 'decreto', 'hidro'],
+  },
+  {
+    id: 'sistemas', title: 'Identificar sistemas de abastecimento prioritários',
+    area: 'water', agencies: ['Governo do Ceará', 'Órgãos estaduais competentes'], location: 'Ceará · abrangência estadual', locations: ['Todo o Ceará'],
+    date: '2026-11-13', periods: ['Sem prazo informado'], deadline: 'Sem prazo informado', status: 'Prevista', scope: 'Direto', risk: 'agua',
+    detail: 'O art. 2º, IV, do Decreto nº 37.608 determina a identificação dos sistemas de abastecimento de água e dos recursos hídricos que demandem acompanhamento prioritário. O dispositivo prevê a ação de diagnóstico. A lista dos sistemas priorizados e o cronograma ainda precisam de confirmação documental.',
+    fontes: ['decreto'],
+  },
+  ...[
+    ['adutora-mulungu', 'Adutora de Mulungu', 'Mulungu', 'Maciço de Baturité'],
+    ['adutora-aratuba', 'Adutora de Aratuba', 'Aratuba', 'Maciço de Baturité'],
+    ['adutora-itatira', 'Adutora de Itatira', 'Itatira', 'Sertão de Canindé'],
+    ['adutora-batalhao', 'Adutora do Batalhão', 'Crateús', 'Sertões de Crateús'],
+  ].map(([id, title, municipio, regiao]) => ({
+    ...adutoraBase, id, title, location: municipio + ' · ' + regiao, locations: [municipio, regiao],
+  })),
+  {
+    id: 'ato-srh', title: 'Declarar escassez hídrica crítica em quatro regiões',
+    area: 'water', agencies: ['SRH'], location: 'Banabuiú, Sertões de Crateús, Baixo e Médio Jaguaribe', locations: ['Banabuiú (região hidrográfica)', 'Sertões de Crateús', 'Baixo Jaguaribe', 'Médio Jaguaribe'],
+    date: '2026-09-24', periods: ['Sem prazo informado'], deadline: 'Vigência desde a publicação, sem termo final no ato', status: 'Vigente', scope: 'Complementar', risk: 'agua',
+    detail: 'O Ato nº 01/2026/SRH, republicado em 24/09, declara a situação de escassez crítica nas quatro regiões com base em notas técnicas da Cogerh. A fundamentação registra prioridade do abastecimento humano. O ato é anterior ao decreto estadual específico do El Niño.',
+    fontes: ['escala'],
+  },
+  {
+    id: 'agua-doce', title: 'Licitar dessalinização em 17 comunidades',
+    area: 'water', agencies: ['SRH', 'Casa Civil'], location: '17 comunidades rurais do Ceará', locations: ['Comunidades rurais'],
+    date: '2026-11-13', periods: ['2026'], deadline: 'Propostas até 08/12/2026, às 9h30', status: 'Em licitação', scope: 'Complementar', risk: 'agua',
+    detail: 'A Concorrência nº 20260005–SRH prevê sistemas de dessalinização para água de consumo humano. O prazo publicado se refere ao recebimento de propostas (horário de Brasília). Relação das localidades e prazo de implantação devem ser consultados no edital e seus anexos.',
+    fontes: ['agua'],
+  },
+  {
+    id: 'malha-banabuiu', title: 'Implantar o Sistema Adutor Banabuiú–Sertão Central',
+    area: 'water', agencies: ['SRH'], location: 'Sertão Central · 9 municípios', locations: ['Sertão Central', 'Banabuiú', 'Pedra Branca', 'Milhã', 'Senador Pompeu', 'Deputado Irapuan Pinheiro', 'Jaguaretama', 'Piquet Carneiro', 'Mombaça', 'Solonópole'],
+    date: '2026-08-31', periods: ['Sem prazo informado'], deadline: 'Avanço até ago/2026 · entrega sem data confirmada', status: 'Em andamento', scope: 'Complementar', risk: 'agua',
+    detail: 'O relatório da Seplag registra 97,65% de execução do projeto no acumulado até agosto de 2026. O índice é de execução reportada, com a entrada em operação ainda a confirmar. A SRH identifica nove municípios atendidos pelo projeto.',
+    fontes: ['malha', 'visitec'],
+  },
+  {
+    id: 'jaburu', title: 'Acompanhar as liberações do Açude Jaburu II',
+    area: 'water', agencies: ['Cogerh'], location: 'Independência · Sertões de Crateús', locations: ['Independência', 'Sertões de Crateús'],
+    date: '2026-11-28', periods: ['2026'], deadline: 'Acompanhamento no segundo semestre de 2026', status: 'Contínuo', scope: 'Complementar', risk: 'agua',
+    detail: 'A regional da Cogerh apresentou a situação dos reservatórios do sistema de Independência e registrou saldo positivo na operação de liberação de água do Jaburu II. O resultado é local e datado. Para o volume atual, consulte o Portal Hidrológico.',
+    fontes: ['jaburu', 'hidro'],
+  },
+  {
+    id: 'funceme', title: 'Atualizar prognósticos e acompanhar a estiagem',
+    area: 'climate', agencies: ['Funceme'], location: 'Ceará · abrangência estadual', locations: ['Todo o Ceará'],
+    date: '2026-11-30', periods: ['Contínuo'], deadline: 'Monitoramento permanente', status: 'Contínuo', scope: 'Direto', risk: 'estiagem',
+    detail: 'O Decreto nº 37.608 atribui à Funceme a atualização dos prognósticos e a sinalização sobre eventual ampliação da emergência. A avaliação de 30/11 aponta cenário preliminar desfavorável para a quadra de 2027, ainda influenciado pelas condições do Atlântico.',
+    fontes: ['decreto', 'funceme', 'boletim'],
+  },
+  {
+    id: 'planos', title: 'Atualizar planos de contingência e protocolos',
+    area: 'defense', agencies: ['Órgãos estaduais competentes', 'CEDEC / CBMCE'], location: 'Ceará · articulação com municípios', locations: ['Todo o Ceará'],
+    date: '2026-11-13', periods: ['Sem prazo informado'], deadline: 'Sem prazo informado', status: 'Prevista', scope: 'Direto', risk: 'estiagem',
+    detail: 'O Decreto nº 37.608 prevê atualização de planos e protocolos e articulação com os municípios para identificar necessidades de apoio. A medida é uma diretriz transversal. O plano setorial de saúde tem registro próprio neste painel.',
+    fontes: ['decreto', 'cedec'],
+  },
+  {
+    id: 'recursos', title: 'Articular recursos com a bancada federal',
+    area: 'governance', agencies: ['Governo do Ceará'], location: 'Brasília (DF) · benefício previsto no Ceará', locations: ['Brasília (DF)', 'Todo o Ceará'],
+    date: '2026-11-11', periods: ['2026'], deadline: 'Reunião em 10/11/2026', status: 'Realizada', scope: 'Direto', risk: 'agua',
+    detail: 'O Governo do Ceará registrou reunião com a bancada federal para discutir destinação de recursos contra a estiagem. A data e a realização da reunião estão documentadas. Valores aprovados e desembolsos seguem sem confirmação na fonte.',
+    fontes: ['bancada'],
+  },
+  {
+    id: 'emergencia-fogo', title: 'Reforçar a prevenção e o combate a incêndios',
+    area: 'fire', agencies: ['Governo do Ceará', 'Sema / Previna', 'Órgãos estaduais competentes'], location: 'Ceará · calendário por mesorregião', locations: ['Todo o Ceará', 'Sul Cearense', 'Centro-Sul Cearense', 'Sertões Cearenses', 'Jaguaribe', 'Metropolitana de Fortaleza', 'Noroeste Cearense', 'Norte Cearense'],
+    date: '2026-11-19', periods: ['2026', '2027'], deadline: 'Dez/2026 a fev/2027, conforme a mesorregião', status: 'Vigente', scope: 'Direto', risk: 'fogo',
+    detail: 'O Decreto nº 37.624 estabelece períodos de emergência ambiental e reforço das ações coordenadas pelo Previna. O encerramento varia por região: dezembro/2026 no Norte Cearense, janeiro/2027 no Noroeste e na Metropolitana de Fortaleza, e fevereiro/2027 no Sul, Centro-Sul, Sertões Cearenses e Jaguaribe.',
+    fontes: ['fogo', 'coco'],
+  },
+  {
+    id: 'coco', title: 'Retirar material combustível no Parque do Cocó',
+    area: 'fire', agencies: ['SAP'], location: 'Fortaleza · Parque Estadual do Cocó', locations: ['Fortaleza'],
+    date: '2026-11-24', periods: ['2026'], deadline: 'Ação registrada em 24/11/2026', status: 'Realizada', scope: 'Direto', risk: 'fogo',
+    detail: 'A SAP registrou a ação preventiva de limpeza no Parque Estadual do Cocó, com participação de egressos do sistema prisional. A notícia vincula a iniciativa ao Decreto nº 37.624.',
+    fontes: ['coco', 'fogo'],
+  },
+  {
+    id: 'saude', title: 'Preparar a rede de saúde para a seca e o calor',
+    area: 'health', agencies: ['Sesa', 'CIB Ceará'], location: 'Ceará · rede estadual e articulação municipal', locations: ['Todo o Ceará'],
+    date: '2026-11-26', periods: ['2026', '2027'], deadline: 'Horizonte do plano 2026–2027', status: 'Plano publicado', scope: 'Direto', risk: 'calor',
+    detail: 'A Sesa disponibiliza o plano estadual associado ao El Niño e o anexo da Resolução CIB nº 270. O plano trata da preparação frente aos impactos da seca, da estiagem e da escassez hídrica, com ações de vigilância e assistência. O estágio apresentado se refere à disponibilização do documento.',
+    fontes: ['saude', 'cib'],
+  },
+  {
+    id: 'intercambio', title: 'Avaliar técnicas de cultivo da palma forrageira',
+    area: 'rural', agencies: ['SDA'], location: 'Taperoá (PB) · aplicação avaliada para o Ceará', locations: ['Taperoá (PB)'],
+    date: '2026-11-13', periods: ['2026'], deadline: 'Intercâmbio registrado em 13/11/2026', status: 'Realizada', scope: 'Direto', risk: 'rural',
+    detail: 'A equipe da SDA conheceu práticas de manejo de palma forrageira para apoiar a alimentação de rebanhos durante a estiagem. A atividade técnica ocorreu em Taperoá. A difusão das práticas entre produtores cearenses foi indicada como intenção.',
+    fontes: ['sda'],
+  },
+  {
+    id: 'hora-de-plantar', title: 'Credenciar fornecedores de palma forrageira',
+    area: 'rural', agencies: ['SDA'], location: 'Ceará · Projeto Hora de Plantar', locations: ['Todo o Ceará'],
+    date: '2026-11-13', periods: ['2026'], deadline: 'Resultado final em 13/11/2026', status: 'Realizada', scope: 'Complementar', risk: 'rural',
+    detail: 'O DOE publicou o resultado final do credenciamento para produção, transporte e entrega de palma forrageira. A situação corresponde à conclusão da etapa de credenciamento do edital nº 07/2026.',
+    fontes: ['palma'],
+  },
+]
