@@ -18,7 +18,7 @@
     return r.bottom <= vh + 40 || (fimDaTela && r.top < vh);
   }
   function conferir() {
-    if (chegouAoFim()) { if (!atual.timer) atual.timer = setTimeout(() => { atual.timer = null; if (chegouAoFim()) perguntar(); }, 1300); }
+    if (chegouAoFim()) { if (!atual.timer) atual.timer = setTimeout(() => { atual.timer = null; if (chegouAoFim()) perguntar(); }, 5000); }
     else if (atual && atual.timer) { clearTimeout(atual.timer); atual.timer = null; }
   }
   window.addEventListener('scroll', conferir, { passive: true });
