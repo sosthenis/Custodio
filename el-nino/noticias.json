@@ -1,0 +1,832 @@
+{
+ "geradoEm": "2026-12-06T03:31:21.849Z",
+ "updates": {
+  "internacional": {
+   "status": "success",
+   "checkedAt": "2026-12-06T03:31:21.849Z",
+   "count": 30
+  },
+  "brasil": {
+   "status": "success",
+   "checkedAt": "2026-12-06T03:31:21.849Z",
+   "count": 30
+  },
+  "ceara": {
+   "status": "success",
+   "checkedAt": "2026-12-06T03:31:21.849Z",
+   "count": 30
+  }
+ },
+ "items": [
+  {
+   "channel": "internacional",
+   "title": "Record-breaking El Niño set to continue until at least March 2027",
+   "source": "World Meteorological Organization WMO",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcURxODBza2ZUZGtNUEM1ZHpvMmVjTENFYW5KYnFXb3pIZTRwbkFoWnFGWGprU043WlZZYmQ5UFFXUVk0VkUyQzlwNXYwTWMtd01aWWxyaGtRZWJDRmV1cVhnalNfUkJ5TmJnOHR5T2RLemJJaGVrSFBNZzY1dElhUEduTTFxb2g4Q1M4UFhUVXpCUjBval9oQg?oc=5",
+   "date": "2026-12-03T07:04:15.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "internacional",
+   "title": "'Crazy' November record heat was so far above normal, it hit levels not expected until the 2030s",
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNGZMUXZWclVIdHdBT2VpZXNLQ2xxU1dpN1o3MndaMHd2c0h6bGF2c0IyTWo0VGdHSy1mMUpZdDlpcEhDR3N0ZlI4VmdwbEIycHRRdkJMdldmM3JOTEhzejAyekJGYkhRZ21mSTlMOFc4TkFCRjlEQ2dmb0tBQXIxSV9nV1NpUHFWeXltQzdkMnZBdlNNQ2Rfb1AwOE9lSXNRLXpkOURUZw?oc=5",
+   "date": "2026-12-03T03:29:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "internacional",
+   "title": "As El Niño looms, NOAA debuts experimental Northeast Pacific regional ocean forecast",
+   "source": "NOAA Research (.gov)",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSDRXajc0dTdPTldGX1FOaUpuOFdpdVdxMTlUY1ZUbVIxNmlJYUNFV1lvWW14WEpRbXdSQ1ppN0NSbmJDNDJKQmVrZEZLV2ZBWWliWncxZWU4Z3dqekRIR0JIOUpaR1p6RmZCeExtb1pjVlJoYWxtZkxER2ZSd3ZmWDRxV2U1eHA3MkhjbU13SEYydzRYVkZVd3I2WmFXRFA2ZWJyeWpqcmNMX0FwVk53?oc=5",
+   "date": "2026-12-03T15:27:37.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "internacional",
+   "title": "Hurricane season wrap-up: El Nino fueled record number of Pacific storms but calmed Atlantic",
+   "source": "NOAA (.gov)",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbnRobUx5bDJ6emRwaUN2ejl1QlpsVXhIcVdWaDEyQ3kyb0E0ZVVaOXV3MU4zNWx5c0x1UTk5NWJpam56TjFyUHBtVVJEdDRDVHlfSUVZcUI5X0UtemxqdnJqNTUyX01LbkxXM0Rhd3BDUTZXOWZVdDJZWjdmX1hObzV0SC1kZjZXOFZJRlBoR1JSRlNrcHRpdU0xa2ptaUNLUDRXSnVTcGFPMURaVEVRTmg0QjFoWC1RQ2Vsc1BDeXZzZU0?oc=5",
+   "date": "2026-11-24T08:00:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "internacional",
+   "title": "Somali cholera and diarrhoea cases hit yearly high as El Niño flooding worsens outbreaks",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONXpQbktYTlQzSlFVSUMzV3RHdUt1UkJCQkp6bVlmdnk3dU8yM09QNzN0SlA0NW55Qm93Yzg2VV9fU2tYeXFybVppa1c1SEo5aG1UdExITHo3ejZNVzZKVjBXOWNGUDJGdDM3bWxMZTRUNkNjSHNoaEVxdEttRlF1ZWN5SjlidWRXbW53a2Y0elRidHRYeHUtODJBZ21qSW9wcEd3cFN6NF9PalRZa1k5RUtNT2g0LUdZWDNwdlRtOGZuZGRzSFZ4MzJR?oc=5",
+   "date": "2026-12-04T12:08:40.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "internacional",
+   "title": "Supersized El Niño to persist into 2027, prolonging extreme weather risk, WMO says",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbzVpOTlUTW5xRlVyRXB4d1JPakt1UGwwSUptSkdRSnRjQjJOc0M3dWZ1V2xUSkhxWE41N095cHQ1WWxEZklwQ2wtSFVGSFBsRmoxY2hZVWFLd2JvTjk4QjZLZ1VOcHhyNzBUTDBCTURhc0FZMXhoOWR3SG50eWlkN0xuOFJBSldPbVI2YjBod3R1Z0UyWTYwajFhQ3pENkRTakJJMjgtcmtiN0duS2RHNXdRVGNsdXZtMk1ZU3FjNTQtQmhGWVlNNjI3aktnZw?oc=5",
+   "date": "2026-12-03T11:07:57.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "internacional",
+   "title": "El Niño/La Niña Update (November 2026)",
+   "source": "World Meteorological Organization WMO",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQR3BPNE9nNlE5QWY3aDRPUUtOWWZHWV9UckJ4c1hMSTE0bEJUR3ZGSXdiWkdzamw1T3F0RTR1XzJZY2cySkpYV1NITFQydW5oVG9iUE5mbzlFbWNVcGZhY3VOVlpnek9RVEZ2YjZXSlJ3eWRqb3lkNXotQy1UWS1aQWowdGV0bjNq?oc=5",
+   "date": "2026-12-03T09:13:32.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "internacional",
+   "title": "Global Seasonal Climate Update for December 2026 - February 2027",
+   "source": "World Meteorological Organization WMO",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNY3dSU19JVDZpMzFkUWpCVl9uOE1HTEg4aUpIVFltVllxN2J6bkhoTUNpaFNnYWFwYnJCamRGWVh5WmRBT3pTbVJxV1dhSU13S2pzLVlwRmhKY0ViWkxISXE2LUt5ZFFBRVcyTDZZSHlDYVlaekpyekNsZlNkU0lhTUZtZTV2Z1c2VTYwX0JHdTExLUVoNnMzeFZB?oc=5",
+   "date": "2026-12-03T08:36:26.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "internacional",
+   "title": "UN weather agency forecasts El Niño to last through March as effects spur drought and floods",
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTVFEU1NIcWdseFlNdk5qOTlld203UERTa2N0UllEUXgzbGxCMjUteVRZdFpWUk80RUJGeWMzWHJYYUVWazlMdmxkQkk0ZXpvMGNXOXRYQ2pGdnNEN1MtemxpUXR1ajNIRE41SDVFY0FCbnNXWVVhNWF1bW9QYWZmS2hJOGRoSF9DY1M0TW5XLTU4S1laa2JTUHJuRWVTR2w1NExjQ2hQNzJqUQ?oc=5",
+   "date": "2026-12-03T10:34:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "internacional",
+   "title": "Statement El Niño forecasts, impacts and preparedness",
+   "source": "World Meteorological Organization WMO",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaTFFNDA3Sm03TXFSTm12dGpnXzBLN3hiMzJqdUFrSjdJaFZQZ2V0ODlGbVNzcmRWNGNacV9tZ3JxV21MdHd4STN1Z1pudGxUbElkRE12S0pyMlliZ2JaUFpCRVhIOHZ0ZHlJLWJuOW1reGVva0hfaUYxb0IxVUNaODdMQ3VIQjJ6bzV1dDRCeEppWFI4WU5TRUt3?oc=5",
+   "date": "2026-12-03T09:24:03.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "internacional",
+   "title": "Climate Prediction Center",
+   "source": "Climate Prediction Center (.gov)",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5nUDNGNE1pbjRUSGhGb1QwZnJvbnp3Sm1Ic292Q2RKSE4zM1B5VmpkdV8xZDRQajdKdDVZRERuRjVzSGZM?oc=5",
+   "date": "2026-11-13T08:00:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "internacional",
+   "title": "El Nino looms large over U.S. Winter Outlook",
+   "source": "NOAA (.gov)",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYnFPNU5pbEhnYVotTVZBQ2pBZFh2VXgwNENLVmJnZ3FtRkxRY2tiTXBkck84bjYza21idXNNUVJqZEFIbUYyVGtZNWtYS1dCdWZaMlJFSWpYWlh0T19UZVJ0NG40QkE1b0tFV0FvWEg4Q2xucS1zZ1JDZ3gySnVzQnd3?oc=5",
+   "date": "2026-10-15T07:00:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "internacional",
+   "title": "El Niño / La Niña Phenomena",
+   "source": "World Meteorological Organization WMO",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80X1h2alZkeU9fZTBLckNKMjdVYmd2SGYxNFdPSE9XUzhFVmNUbTQ1OHk3Mmg5RGo4RG1BdU8tblhjXzl0S2hmdUpxQmF0bENtVHhpQmc2M1Nid1hK?oc=5",
+   "date": "2026-12-03T08:00:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "internacional",
+   "title": "El Niño fuels Amazon wildfires as offenders replace chain saws with flames, officials say",
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZE9NMWEydl93clY1ZGVLSUt4OHlaWGJwZWoyZnNtbUdvX2VndlAtaTI2WmNLaF9uTHRMNWd4aXlyRk5rVzI3MU5KWUY5bDVFWkRObTBRNjZrcmY2Z2ZBVGxwWmVxbDM3UzdZbU1xQXYweXJRb1hfcjNhZllBUFlPcG01dkNsdUZLbTZNbTlpUTV1aGpoMnNaazRkS2MwelpVdGZZeWdIWktCNkFpZmlN?oc=5",
+   "date": "2026-12-02T14:03:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "internacional",
+   "title": "Pacific Islands drought deepens as El Nino pushes island communities to the brink",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMXZDbUdkTkZ3RkItei1UYkVabnQyWWdmV3VQTmU5ZzV0VEwzQlo2Z0M4SjZSRnB4U3I3cnRnUVg1QU9xX1Z3c2lKb3pNWGtLdmlVZ2x4ZGdOaXJOTUozazBWRzRaaDVfTC1fVHEyRmR0WGNPUzlQTHJkVjlTNmNmRWphSnNLTDh5YzJndHcxVzhVazNJU1RfNXkxLUJienNBNTIxOUg1RUVXZjlpZDMtaGZPTFJjZzFVVkNQb21qU0xQMVVvLVpN?oc=5",
+   "date": "2026-12-02T02:03:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "internacional",
+   "title": "NEWSLETTER: El Nino toll hits India and South Africa",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOC0tZENETlBXWDg2WGR1anQ0MmpWZXgxdmZ5SmZWOGNyNkZNY3pZUmptLW52QVpuUTAxUEtUNXJoWXA2N2tudnlPX0U1SlpNU1h0UXI5Ui1JbGZrbVpVRTU2SFBoNE5NQXpPNEtGc3l4c0tnUjdnMTE0Y0VwNWRKbTFNVmd0aHhyeE1XeEhBT0Y?oc=5",
+   "date": "2026-12-01T14:59:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "internacional",
+   "title": "Hail and tornadoes could hit Texas, and heavy snow is expected in Colorado as storms march east",
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSl80OEprRXFSRjI4X04wZV9tLS1kaW1VR3JoN2FwYWNYWXE2RTNTTDVPWXk1b284dUdiOXpCc3pCYVNuRUZtdklnZlFkalJxTXdmMVU5Y0RSV2Q4TjdGeUYxNEhKUElKU1hQaW5vc3BBcmlMbHIxM0oxbEZBbXVFV2c1WU5KZTctRmk1Y2ZUbkl1djNneXplRUR3bExERVA3cXV6OA?oc=5",
+   "date": "2026-12-06T00:43:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "internacional",
+   "title": "Floodwaters sweep through Tijuana as Pacific storms batter Mexico",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLTlKLVJ0TVdwS2FfOXFqdGlVVmRoSDk5OEVaekJFQkhEcGN2MHd1NU1LaENzb3RybHVHYUFaQmUwbkJOQWlhMjY3ZkZ5R3lva2hqNTlOejhrSENpY2VWY0tvZ0p5bDlsbGgtaDVVVF9ETy1Dd3JaYUo2TXVZYXJ1ZXBnQjhZbXhBaUJQa3RFQlF3SHh1NTh1U2dRN2NSVWRQYVBRNk5pWWRqd0QtbnltY3N0aFhqQmE0dDln?oc=5",
+   "date": "2026-12-02T18:29:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "internacional",
+   "title": "In Sudan's capital, food price shock puts basic staples out of reach",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdG1jV2llbGN4bXJSVGlXNmduRVUwOFBuR05LMmpYdHNCT0xkcm1RWU9EQTM5dnI2ZFd6TENYSzFwbE1rZkh1UmViQzc4bC1HVUNEN0ozSWF6ZUtNRGd1T3FSZnl3V2pOWEZGWXpTenpHbjNYZlBJVE5mRVh1QWxxdjJkbkJzUjV2N3l4clpIS1RaZWNvMkZYLWd5ZnMzUXFtYVpXS3piUnQ3QV9FdVE?oc=5",
+   "date": "2026-12-04T00:57:54.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "internacional",
+   "title": "Cape Town imposes water restrictions as El Niño looms over parts of South Africa",
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTmRXM0QyYjVid2VZdHJDUnJ5eEViSGp3TlAwYl9LZmEwSS1JVUZDS0J0UkNPU2JaOGhTZXBQamhJNEpnend3NzVYaGE5UU5jRGh2aTBvNlNMREVPUU9raHBpUm91c2VfTHdqbFYzN3BLT0JXTm05RVBqQTJGUl9HTF85a1hoTE40Z1RBeXRieUdMN1Z0Qkx6RmNlaDhtRTVJU1V1dzV5NA?oc=5",
+   "date": "2026-12-01T13:34:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "internacional",
+   "title": "What are El Nino and La Nina?",
+   "source": "NOAA's National Ocean Service (.gov)",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kN2RTWVRTaW4wcTNWZzdvaHFjSWpXRmp5Q180V2tlUlNmWTk2OF8yQVRWREw2NDZ4ZmEteXQ2dGhXSW5KSXdMbFZka3poVVVVOXFBSVZNOWRvTUxPcXc?oc=5",
+   "date": "2026-09-23T07:00:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "internacional",
+   "title": "Datagro sees substantial recovery in Brazil sugar output in 2027/28",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObjB6dUk4QkFVYmF1WS1RZm5TQ19ickoxRjkwajNjWGgzOFJ2cnlYMkFrdWpYOEJJcUtEMUFRWHJQa25vbFV2UTVFV2JtNDd5bzlreWdmLXJESzRhNVBUSHBQbFRuWEROZE1hS0NGMGpaZ2VEUkpwTWxHRUJmOXpKN1l3enMtS1VsLUFVMFgzOTl5X2ZvQ3BCN0tSOG15eWxvb0Rxcjg2TkZ6YndoOFdZcWlB?oc=5",
+   "date": "2026-12-02T07:27:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "internacional",
+   "title": "EXCLUSIVE: Indian lenders seek RBI relief as gold price slump strains borrowers, sources say",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbHdVQ19PREV2WUUyNlR2TTBfM3hWbXhMTTNoSXRyMUJZNkJJMUdqd0Q5OHpiV1dGQ2xSWFVpVWpMaExpajFxZ3c3eGV4aHU4ZlBNYVdwMGJzNG1reE1oSnhoXy1OX0hvRmU2NTRCcTVxUW9pb3l3UDczeEZQUjhlVTY0dFhjUmZVVlVMVFVOVHBVLXg1ZW9pdWNCcXpfMHdxYkpnN3RKTmI2ZGRqRFNRbEtUSDcxN1BFVVdsS2FtUFpTWjQ?oc=5",
+   "date": "2026-12-03T06:34:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "internacional",
+   "title": "Active hurricane season in Pacific contrasts with quiet Atlantic one",
+   "source": "World Meteorological Organization WMO",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbkc2TnhZWUM3THpXeEdfbC0takpYMTlUOTcxOVlpUS02T19zTi1pQTZyX0p0RURZajVzX0QwMG5hV2ktX3ZETi1zMXpPMHJ4b1ZyOFB0emJjRGNiOVVEY2dYcklaeldwOC15R21PNkRqMkd3LVJPN3pLYWZhbGtJTnNrSkRDT19oUlZYX1h4R2U?oc=5",
+   "date": "2026-11-30T10:37:52.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "internacional",
+   "title": "India's coal-fired power generation rises for eighth month in November",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTGFGTlhSNjZ4NzRpekhYYUJjeEJZSkxZRWx2dHZWVTcwUGh6YlkxNjZGcjlaRG15UGhhNXA1NmxLOVBlZGY3Z3NQbHV2ZTRGTzNZMVFmRXdoUXRTLWtWVEwwcFpSQ1ZnOE84aVNqVU1RYWxDa2IxazY0a3o5TUZrMm8ySFFGUG9UbU8tc0tsOWp3SkRvZkFVMVZlN3lpOElWTmtUWmNVV1JPeVhsZGxN?oc=5",
+   "date": "2026-12-01T09:24:49.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "internacional",
+   "title": "Unfavourable weather sows uncertainty for India's farmers, economic growth",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMFM0U29VZEpLSERsUmFOUTRqd0lnZlB0cHhUNFZjWm10R0tNN1l2VjRSLWhFcDduT1hEUmJCSDNiQ0lfbzN3ZVdnMWhCcVZXSUJpc1pjMms2TVh3bGl1NnJYR0VNcnhHTzZqUFR3SnJEalZJVThzQm5jUGxSaWF4aWpXVmpvQ3h1M0kyamJyVm5jM2tKakNNMmNnSEtHWHVibGNNMFgxMXFnNWNvY01OZE5vanVwQ0lWY01GX3lnVlpsc00?oc=5",
+   "date": "2026-12-01T06:34:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "internacional",
+   "title": "Australia's southeast faces high bushfire risk in heatwave",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONi1hVkFiYnZYdGp1bHI0SkxLNHJ3ZEl4aUltRklIcWZGQnk0eHRTUV9MYTF3V1l6dWt3SE0wY2Q1WmZJdHFKaEVsRWNtbVkwejFadlVKRXhPZEpuc2pWcHV1aHdXYVIxWW01WnRNeENJRGVXYXpNWU9McC1xaEtNdkRURWg4dUMzRXRyZmVyOTZKOXpEOU9STmtfLUVOZXVwNVN1aFI5WWRRUDRadWRVSw?oc=5",
+   "date": "2026-12-05T02:39:44.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "internacional",
+   "title": "Sydney swelters as Australia's first major bushfire-season heatwave takes hold",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaWRJN1hvaUEweGJBX2swNDRROHlxTTdVS2lVc2VaX2NvSk43X3A0WXZlZmlrb0RIN2w5d1NmWllCLU9DVlMybHQzR0M2Tlk4eGNVOFphcmcwVENwdzN1cTZQOEpmVHRBQzFSMFVEbFNFSHBIcjN0UnpRaTZLaXlGN3FnNnpIdjBSZkRoc2ZDenV2V0FsS1dtajVvTWw0amlZeWRnNXZaNU45eGRYcjJXWmVFQ25WRUM5cVpodUFMMzZZckc4aXp6YjV3MA?oc=5",
+   "date": "2026-12-04T01:08:09.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "internacional",
+   "title": "UN report shows historic low in progress on human development",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc2ZVaTBrNjdXd2ItT3JQb0F2Sm9lUFFSNUI2NElGajk3WVpjMkJaYThkODJaMHVsTjFXTnh3R0RESFlJZDhjVXdKX0NmeEI0TmhjQ1pvbnlESUU4Y1kwQ2YtbTFVR3hSTUYyU0hzYUVTS0dkWXN2ZS1HaEhDbE5WT1VJeUxvOUJWdFByMW4wUFVkYWVRN3VQeWRMNDlSQQ?oc=5",
+   "date": "2026-12-01T05:09:07.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "internacional",
+   "title": "China's central bank to assess AI impact, keep policy supportive",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbENLOWRXU1NkRUpHZGxDUjF3Qi11V25SeVljd0pFVS0xdVBocnZwaWpRcnNZMVRRZkRKekh4eGlPTmVUY0JncENKRG5xZnE0X2VQR2QzbXJSR29fbldybmhPTTl3eGFqR3p6SkRIWjhEUmVsdFZTcy12RTBDb1p6TnByX2Rmbl9pRElKZDUtZjFBM0RPblA4dkxiRnZuTXZ1TzdQeW9pbVktVVIwUnVySlRuLUNxbDd3Q1Rkdm5R?oc=5",
+   "date": "2026-12-04T01:44:19.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Comitê Estadual de Enfrentamento dos Efeitos do El Niño",
+   "source": "Agência Brasil",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNEEtNGMtT1JEYWNWdUV3Sm9NYzdyQWtKMVNkUTFMa2FHRUJuWjVVb3JMU2FUckJPcXMwZjV5M1l1a083aFRKdkpwZkRsdW1QOVZaQmJ0UUh2SnUzR2kxbExHR0FmNTBuVjhjZEUtUFlNcjJxSVRpQ2R5THZneHcyaWVVRXlPTTA2X0tCVTRFQjVzdHc2Tl9wN1JlSEs4S0hSREZOUFl2OFlVWE1mS2RrOVdFMWxTS2xP?oc=5",
+   "date": "2026-08-20T07:00:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Comitê Estadual de Enfrentamento dos Efeitos do El Niño",
+   "source": "Agência Brasil",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNclNSemFtUzI3MUtfTWhuSmwwZjhzcVNsQUVaZnk2ekpyc3llVHR6dFlWMTZWb2N2ZEcwcFdXV1BXX0lraWpHUk5ncm1JMFEwT19sRWpxeUlvMG01bXhpWU5sUjFHcjVQU2tLblhNdUZUQ1kxRV93QkNYNlpla0RjX0FhejdZLTIzemIxMjBNb3RmNTRxbFQ0RE5XN0ZWSE91bFhGQW8yLWFSMnJudTZrWXAta005WlA1?oc=5",
+   "date": "2026-08-20T07:00:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "El Niño será o mais intenso desde o início dos registros modernos",
+   "source": "Agência Brasil",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaE1CYmxMRTNnNkxxZW5Ddm9OcTBWdmNyRkFJMnVhMWFlN3NObjBnTnVMUS01TlhiV01TTjZreS0zaVZIRTdrVVpveUREM3VQdFRsY0Y2OGp5TGhIcnpydm1LcGwwMDdfOERfenZZTTZKdGNrZWZwZGpRQkRFd3VISU9zaE55bUczS2xEMHVoV2JCNWgzWkZCSVNtUURpRlRYSTJVejV5YUpKVWhDcE1Nb2ZsaS02dEc3dlFlaF8zcW5hZmp5UWYyek5SNlZpUGFkR2FSTmJ5ZDV6RlFjSnR0T1dn?oc=5",
+   "date": "2026-12-04T00:03:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "BNDES participa de simulado inédito e contribui para integração federal na resposta a desastres do El Niño",
+   "source": "Agência BNDES de Notícias",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNOG1NdzBFM1doOU5JbDY4YW8tM3pXc2lUVFF2YzhDMVVpQkplT0tnb01NdGFKam15aXpDdEp2cmR1RDFGT0gzZ3d4LW5HOUdpWWVTX0JtYm5BYlVuVDQ5aXFZZElsaEpndkxjNTlPYm05ZUEtWTRESHFOZGU1dEU0UXFTc040TjFZeVluZ19aR1NwRkZXVnBqWmRyWDhlYTNqZ1djTkFxMjdZNzRZLVd4aWNxZ3FVcnc4WDdWbWk1SENwelBFV19ObE1nRXF2bTU0dnRLbmo2UGhHTXI3RkgxVHZ1MG1jUy1iS0E?oc=5",
+   "date": "2026-12-03T12:45:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "OMM: Super El Niño segue em 2027 e prolonga risco de eventos extremos",
+   "source": "Agência Brasil",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRjNHN1ktZjV4QzFSMThGOGRYaElmc0gzdHFBTktqU3VmbXhURVJZTU9JSV9qU2E5a2RBSFRVeHBCaHd0eEYxSXQwSXQyM2lkTkNKNHBBckJ5TEVVZFRfWjZKY0NKY0xSZUN0emUxTld6eEdFYmwtZ3lyWFE1eDh4bHJKRllOd3lGM2E4QmExUlktRHlNZnFzQW5hOGpkQV9CT2V6ZmthWGlha19uSUFEbDdWN0hMb24wZURpM2NSLVVqMEJHNnhpeWI2aw?oc=5",
+   "date": "2026-12-03T12:15:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Secretaria de Defesa Animal de Volta Redonda promove reunião para ampliar alcance do planejamento para possíveis efeitos do El Niño",
+   "source": "Prefeitura de Volta Redonda",
+   "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPUFdFN3pIaGp1S0UyNUd0NE9jdVA2a0VacDQ1QXRScFdFWnQ2UGtHWWNsaXlycG1lcGdmeFZNTTNyM0x3YlpWZHdFSE9ScEdEYmxIRnQ1eXM1eHJGcjJ2aHp0THR3QU1ybndnS05NSFJBeGpSemRuVkVsNEo3WkFwRDUtQWt2aVBSWGlOLW9QVHFvWktmN3BwZDdzZWEzR0RjWGczSGwzVXo2WVc0S2hOcHJXWlRqOUVpR0pST0ZDVDBicXRCMmdJTG1QRGw0a2luSDAxY2VWdUtNb2dhYUR1V3BQUEhWSUN0NzMzZ1F5bmJ0bU5jR0p2UDFiR3pyNzhFX1cxUXdQdkFlTjRPMXhmX0JPaUd6WS1taUZOZzRIbHVhOE1MOEFSdUNLRUxTeDhCaFJsUmp4aWxFSVNvbW5ucw?oc=5",
+   "date": "2026-12-03T14:24:26.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "El Niño pode reduzir PIB do país em até 1,1%, aponta estudo da Firjan",
+   "source": "Agência Brasil",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTVIzWW1DMjBnY0FONkowcTBKeV91NFkwX2hNZ2tQS2dvcnhSUnpNLTVXc3hDdlhoRlhoQTJTeG5vVFA0MHM3dDhWaVFnUFN5TUJ4MDRmRUVMLXhOLTRrbUxURU94WlhicHJDN3owc3JuQm4tNDdsU09wM3NJYmNsUUMzTzRxZ0xBNjVESkV5ZURqRng3a3RMRS1Cb2J4TmNhQ3VFYndacENyWVBRb3BkWG9fT1BPeVM0QUNDT0pyaV9yRGpKVDlIZGtQbmJxcmdmWVdBX19kc25LNVox?oc=5",
+   "date": "2026-12-03T01:20:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Painel El Niño - Boletim Mensal No 04",
+   "source": "INMET",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMjgtMHlGc21CR2NlTURhdk9rS1VWd2tQTkEyd1ZJTl9KcW1tZ3dFT0xWUlB5NndyTkU1OTc3R0hzd2tmalJyNGYybS1tTFNMdXpUa1lSMWV4QkNwMWxkVEhRYmd6ajk5bDlMckhaNm5mSzZ2Z3FMMzhxRzhuclpBdFYzSU8zQ0FNT09ETzV2WmxUME5uTWo4?oc=5",
+   "date": "2026-11-23T08:00:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Recorde no El Niño 1+2",
+   "source": "INMET",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE15bkFuMS1WOG15aGtSOEd5Q01iNzBMNVYzRWFNbGhuQlJwcFQ0VzJWeFVJOVROMXVEaVdibkNFRDUtbWNvbzIwNW9jeDl1VEl3ZEpNcHhqZEpab1p5ZVhPUEtMUHdoaUdMRENfZzB0dmVlQQ?oc=5",
+   "date": "2026-12-02T12:51:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Estudo da Firjan estima que El Niño pode reduzir PIB em 1,1%",
+   "source": "Agência Brasil",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRHdVR0F1YWhLbmc3bXhSWUh6ZmxGNjNaTGZRczRXX1VEOTRHWEdBUE9KVmFoSnVjSTJzWS1WYW52OW5Yb0JLMUF4WXhhWnRJR25Qa19IVXJ2NnRHQ0pLVUh5bnhKYzhlc1NlNEhpZkpyM0cwSUdUZlNZRzU4WVdHc0h1WWhDb1c3X3hDbURrNFNJam1UVnNEc3RhbmI0amozN3BkU0Q2M3NXZW9RZzYxU1g1WE5YR1k?oc=5",
+   "date": "2026-12-01T22:47:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Defesa Civil de Sorocaba inicia Operação El Niño 2026/2027",
+   "source": "Prefeitura de Sorocaba",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNksxWjNLZlg5NE1RSFFlZHBJRFVzWUMxUmNhYmpjZEJmR1VEdXdIMmhPRHo3czJvdTVlZUF2STJIbHRtdkdSY3NydzJDbl9FV1NZc3ZybHhGbFhLR1RfUVhlYklQWW4wd3hPNllLSFh1dUU2WDB0M1ZWS2pfUE9Hblc3UTdtSlBRcFZ0cDVSX3BUY1RzcFhDOUNEcw?oc=5",
+   "date": "2026-12-01T17:21:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Painel El Niño 2026-2027: sexto boletim sobre o monitoramento do fenômeno no Brasil é publicado",
+   "source": "GOV.BR",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQOTQzS3FIUkpCNS1WUFhqNzFURktEQVFBdFlWejZ5ODlKTWpZTlJnOXpWdEQxLW9xNzItcUhCZ1NvbkdxaUhSSlJvdmI5ak51VVk2OC1CMG5Sb1JBd0hEMXZuNlhfQVZPby1nak9RanZCZXlfVGJLZkZLUTBxS3VfWlNlVTBVdGx1azAtTjNxREt1bkdHZjJYQ1FtNDZxTnllUEtzLXhVeWxVVTQ2amxaU1BxYW92anRld1hBMDlYUUFpY0U1VnFsdG51LXBXdlYwWkN6Ums1bi1HNDY0ME5zV3B2QXo?oc=5",
+   "date": "2026-12-01T21:19:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "HOMEPAGE CPTEC - 2025",
+   "source": "Cptec/Inpe",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZV9lWmo2b3BFaDFVWlQzbXUzZVdFUjBGRDhWczdlb3V4N1FpeDZNcFJnc1RvOVRNbGhUZ2pHTngzMUx6eVg4bFlPUkt0bVJidGhRcjVqY0xlSHlYMTBMSFRaMnJrZ3hnaV8zVDd1UFlUQmQzWW9ITlE0TDRyRGQwenVlODhCVEUyTnc?oc=5",
+   "date": "2018-03-06T13:00:35.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Painel El Niño: Boletim de novembro é divulgado",
+   "source": "INMET",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQelBkZXFFdUpNbUk3c1Y5Q3BMbFplcXFpV1lNRHpLRWtXS0k3aklScWtzR0NEYTdBZ001bEpVeGk1amRMOUx0QzJlRW1mZnVhd2NDMVRxZWdUMFdoV200QXY3WUJqdjRUbTQyYVNHM3F2RGdpNFdvcW5HNWl2OHlKUEpTb0tURFktVkdDdC0tNDlfeXh2bTRBdA?oc=5",
+   "date": "2026-12-01T21:15:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Bolsa Família: governo antecipa e unifica parcelas para 10 de dezembro",
+   "source": "Agência Brasil",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeGRidXlGdUFNSlpHU243VnJ2YkQwZVY0VUlraEUyRm5HTHJaa1lWX0pfNnZwa0xJZzV1RWVIbFBsaDNtaFdRdksxdjNJcFlHbE1tajRRbV9CUk9rUV9KdENDakxrQUFsQ2ZGd3I2dDNVaWozcWg0cDNCNENmWlNySGd0NDdBZnl1Q1pmeVNpdzlCMFJGaldrTmVXUVhZMEFRMFh2VkpSUkg1OGIwYXBGMGNiV0VNYmJmdHdnVC01UXBRbkpCUHc?oc=5",
+   "date": "2026-12-03T14:45:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Rios do Amazonas devem apresentar recuperação até janeiro de 2027",
+   "source": "Agência Brasil",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRDZubEhFaFhPaTZ4ZTRlSVVfWDhCUVVZcTlmMHVXNlZRTGNrc1QwNldhR09CZmhrcGhLOVVxRDVEYlpUOFRiRHU4aDM2Q2Q3RDRmUnI3UzVMSEhDT1hoX1pfZ25PTVIwdF9sRTJGdF9IX2hPVTk3cElVODRtSm5OQTV6Q3dZSFFLaFZTVnpuVzF3R1ZrTGhRU3RjLVJCRGxJOHdudTBrM3pwTXQ2YmJlZTZ1WjhxQXNrZkJLVWtFSXU1Z2xRN19BM1BfNnlzRER4dm1yVzdtNA?oc=5",
+   "date": "2026-12-04T15:00:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Cemaden divulga dados que confirmam a situação do El Niño de intensidade muito forte, com potencial para superar episódios de anos anteriores",
+   "source": "GOV.BR",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNbzFkeVVWbGs4RmxyUTJlVmtaajNmZlRzMlhJdnVHZ3Q0NFVaRGQ5TnRTMzhzYk5yeVNHam5mQjFBQzZuRE5jQzJNWlliRXlVNmRLTTZTQW5Vcy1YUWw0alpfNlMwNG5wdW5BTFJyTUprSmhLRlVnWm9pMDNOcldhdEc5VTBqM3h3am96S1B3MmtIRnVpcDlGQ1prSlNSWE5nLXFLbmZ5cUMtRlcyZFRadmZ6YV92ZkpsSkdyTEgteXdfRm9JY2xxcnlXeXFxdG94ZS1tdzU5NzU3QjNPdjFFWlJXQkRRZUN2OEM5cnFKSG9xTTlYbDd2b1ZuRDNaanlZc1dITXFEZmJBcVlXM29PQVg3bXk?oc=5",
+   "date": "2026-11-30T13:49:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Petrópolis teve em novembro volume de chuva 90% superior ao esperado",
+   "source": "Agência Brasil",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQ3kzd3V1TnN5dExUVEZ4WHFrV3RMQW5jWUF0S2plQzBLdllUdy1TQ04yZzVpX1duUWRwWGxncWNRT3N0RjYzUEhxRDdmalYtVlhGNUFVNFltX3ZVNmpLNFA3UVJZZl9mSjVLbXRJTldzZURYSGNScE9yRk02WTFrb1I3cjJSd3ZXNHphVlUtX1dvd2Y3OVZKX2Q4aERlNG5GczIzbGR3a085WnY3emVfN1p6SGxMMHVETFZPSHdQRHJWLUwxaWV0a0Nn?oc=5",
+   "date": "2026-12-01T09:45:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Defesa Civil renova alerta para chuvas persistentes em todo o Estado de São Paulo até terça-feira (1º)",
+   "source": "agenciasp.sp.gov.br",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5RS2NJYTg3czhCUUl6Wk4yQ1hiV3BjOHVXd295MTJiTEgzNnUzZWthdWpwek1iTDIzb05LZTJsalNPTUJtWHFqNTB0RjNWVjRBejJUaEVWX2dvQUFReXZlUHhMSDRmSWJfUzVMTG9ET3J3SDdoSWNmRjRNMDQ?oc=5",
+   "date": "2026-11-30T15:20:25.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Inmet prevê chuvas para aliviar queimadas na Região Norte",
+   "source": "Agência Brasil",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaWRuSjk2VEt4Wnd0MU1BWW0zV21NeC1Wamk5SC1hSV9jcWVrYWx1eTJiSFVsekRzaEVKM1JFNlk2aloxWFJzVFFrYjJpYWl2ejFQWUVIQXA3M0ZRNEo2Zk11b3VTSmpmb2p5Mi1CWFQzUW96U21hM1ktenhqWktmMnBZMzFXR3ZLcEtMS1dmdktOZndfTHZLWUswZzJUaFdYWEVFLWo4ZEdzME5veHg1d3M1eEFVUFczbE1LWWdJc093cm5SWnZydjdIZlM?oc=5",
+   "date": "2026-12-04T13:09:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Campo Grande intensifica prevenção contra a dengue com nova etapa do Meu Bairro Limpo – CGNotícias",
+   "source": "Prefeitura de Campo Grande",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWU1IY25TLWlaT3JUR1JFUFp4bGttdjlybjFIZXl1elVZVE5KN1ludloyMGVQWFVUNzVaeUkyMUktT3ZFcElQS1BJN1d6SDV6dFVuRS1HaUZYQXR6S1B4WEdIR1Y1aUR2UG1oTU5Wb0tCSWlXR3lzTHpKdWpVcktEeVRORVF3ZVdXek51eWQ2NnJOdFlwNmE4b2Z6WHRaZm00V2pTUUdESTFvdGppa09QQlZubjRiWmktV1lYNmFHbGN1WDdPdnE5aVlSUXBLZ0lXSXltSE1n?oc=5",
+   "date": "2026-12-01T18:55:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Justiça determina que PF investigue incêndios criminosos no Pará",
+   "source": "Agência Brasil",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNjgzdFU4QmNoaXJScElrbkl1ajhtYVNhVDJaeU5qZFN4VUFDYm5wUXV1N2xYYmtCZ1hfUF9kVlI2RUJOcG54QklsdUJINGRzTUFFQURDQXBsZVRLMlpGc1F2dGdLb2JoQUlKc2YxSVZlMGUwa3YycUhQOWwxd2NSQmU1TUx5WVQyeVBHWU42cWUwaGM0LUJ2T1VwU0FtOHNkbDBFaVJySE1ZTDVWT0k2NC1hTkJ4dms5ODRMZ1hUSlJzS19CS0E?oc=5",
+   "date": "2026-12-04T19:34:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Dino cobra medidas para punir responsáveis por incêndios florestais",
+   "source": "Agência Brasil",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPS2JHZXdYbmJrQ1J4ZHVLNUotMTE2aUxrYnNLV1NHNXJQejQwdnF0QjN5dU54TzU4N3E0N181aU1xenNrbEZTaEFJOF95LWVOTWZVRWJfQ3RjT01RNDFfdms5TlR1REtvanJjRmpsQXVBRHV6NzlIbVFkUkw1bGlLa29nMGxNS1VfTU9lNnFzb1BGWFByRXI0YnZrM2tta3BUc0pJSl94Zl8tdVp0ek12clBlYlpfb0swWFVPbXIyeXBfRGc5alJURllLc29QamxVSUl0US1BeVFMTDBk?oc=5",
+   "date": "2026-12-01T21:39:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Governo tem cinco dias para reforçar combate à incêndios no PA e MA",
+   "source": "Agência Brasil",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPLUU5WGNQZkV0TGFZM2Y0N2lQVWVQeEhnSlU0M2daVG5SUWF3Q1JHQzVhRGQ0YnR0bTlwRFFXSlhSX2NMS0t0UUhfV0lrcjRkS1BtQlNDV29YdmdaaUoyYlg4QkRQWnpiM3puVWQxTEZzT3VUSTl5d2x1aXBUelk0eF9veHBOVm5lWEpRb3ZvSk1ZMk9VQ1N6Y3dLSnlYb0ZQcUVsX204Q2pKUm5YMkVEd3FYVDNSX2JNNXVobWxsQld4dkpLcGVleEVEWEZibVBuT2NQaXdNZmJPQQ?oc=5",
+   "date": "2026-11-30T21:46:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Dino dá cinco dias para governo reforçar combate a queimadas no Pará",
+   "source": "Agência Brasil",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTkRRRk00N050Q2pEZ2syWGo5N0l3U0dQWnA1bHhDNzlub0R2U0EtcTNNRVRmRWEydnNISTh0aW9VQjd5NlpzaGJaU0w4b2NBTF95c3NNQ1lwUzBja0NjYkRraUxNengzWnhoWnk1N3BQcThFVlpSakdLdHM5MHhhcGtjd0liVXg2RFBjTmQ1R1FmeEoxNkRjWVBqdkUzT1NWN1BmVE5Ea1FCODc1TklhT0FhOUE5aExfSTVkWUJmSUo?oc=5",
+   "date": "2026-11-30T16:27:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Amapá tem todos os 16 municípios em situação de emergência",
+   "source": "Agência Brasil",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVkEtQnpzNjVCMEtMZWhjRGR6a1JleTVyb1hQMmNtendnRWIxZWR6UWNvWGhkU0h6ZWxVNTN4MmZzd002ZkhGcW5GMGhtMmFPVVNMNUpOVjEtYm02c1pqT3kybXlhb0oyX0VJRXpqTkNTVlNkMFJFNEZWV1hNdHJuOG9lRTFZb2MxTHBOaW1QMXY4Z3A5TzM4aHdRRU04UDRBS1pfTFlZMDg0SjFITmd5VGhmZzIwTnBBZmFPVVZR?oc=5",
+   "date": "2026-12-02T23:00:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Governo de Sergipe",
+   "source": "Portal de Serviços de Sergipe",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdnRoQVh6V0tsYUxFb3QwS01qR00yVGNONE9HNzlZM09aTmZqempNQ2U1Vko1Vk80c3EzTUt1T0U3RDJ5Qm5sY09lRnFqa3N0aDR5MnpTTjdZNG8zR0d6WmxKQm9BWlBmZEwyMHdPR01vYWRONl92eXdDV281RVA5dDNQQ2s2Q2Vud19xajViWUxzekJhZW5BeXRYcDdESlZrdC16aS1hRTJISW5VOXVCbktRbkY2eTZsZTB0SHVoRGlSWFhMajFFdGl1amhCdXRBOUJBc3Iyb0xiZEU2WGlUY3BVUQ?oc=5",
+   "date": "2026-12-04T11:45:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Governo de Sergipe",
+   "source": "Portal de Serviços de Sergipe",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQX3F6LW5CUS05UlFvMU5ZNHhUb1VONXVuZkN0S3lvR3dOeUFfYTg5bDlLLVItUkgxaVMwWXBzUzlMSmRUNTdKc0FSVzRfSEUxX09GTlFpcFlKQi1uTThkX1RHcHlxeGhrSmJzVXd3NzlPWTZjOG81MGNDOWk4OFlERnlKR0YtNW01SXZlYmRRUXh4bVpsZ2t6Ulowa2w1NVJqTG4xZVFnZVltMjN0eUdGakpzWVpqQjhiQkVOWFF2QUJ5a2RoN2J2bVlLM1N4b1B5Q0xsS0dLdElPYjZxTnBacFIwNmUxTFlEa0lLWVpqV1p4VWs?oc=5",
+   "date": "2026-12-02T13:45:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Governo anuncia medidas para combater incêndios florestais no Pará",
+   "source": "Agência Brasil",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTktFZlQtV1Fpbnl4U0Y2N3ZyWnp4bG1RLTBuNms1UVQ5REd5WE9iWmc5Mkp5bWlUekhGN3JlZEVhS0hKbmFPcWlfb1FtR1pDYmlod3dQem9YNmFyVTg4eWVBaUM1Q0U4aERaNmV4LXJoM0o3V2dMa2JFa0R2TkUwU1ZmdkM5aVBFQkNZTF9jMzVVTnkwYkRhVGNmeXpvNmctT3ozRFB4amxRX1RtRjVFa0NGZkFQbndOVDRERUFLWEdibmxJQkhraEVnN2JkWE9fSVZjWHUyMjhzMEh4NGphWUZfVQ?oc=5",
+   "date": "2026-12-01T22:30:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Bolsa Família terá pagamento antecipado para 10 de dezembro",
+   "source": "GOV.BR",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVEJicmw2MlBHNGhjU29wMnh4SW5SS3JlaVBYbnNYOUpkLVQ2aXZwdk5MSzFqUUs3N2FPajRxN3Z4UDU0THpCZnFsT0xmNFpzaHFsQXFEZDNWcFhvTlBjeVY3ODE4X1pvRjc0VUdJa3VwWGxwem5zVVBqeGdqbnlmMUpZclFzcHBOMEt6THAtN1FpUEZlaks2bHZwVlczT3NnRS1fRWRDQ0lpbF95WDU2V0ZkMERDcGFWUEFDV1BQVnE?oc=5",
+   "date": "2026-12-02T14:40:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "ceara",
+   "title": "Da seca às chuvas intensas, como o El Niño pode afetar o preço dos alimentos no Brasil",
+   "source": "O POVO+",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYThVeGJ3bmY4YjNlN09ER1E1OG9MbGZIakItX3FGaUE0RHhsWUtueDM2NHY0akQyMmloeHZBdm1JWXFLUzZnbzhiTnRDVHBkZDl4NmwzVUhiaEFHcmJpWnVDTUNzQklpQkZPa0M4ckM2a1UwVTQ5Nk1laWxQOGRxY1lSbVhrWmVzVmxVSHJjZ1JKNjRPVkVtd3pCQXA5bkZEcGlfQmZZM0RMdFl5dUs3cE1zZUhZNlR1MmZnTFI5WGtKejFwT09UTllIS2FZZHN4QTViSA?oc=5",
+   "date": "2026-12-06T00:55:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "ceara",
+   "title": "Como ampliar a cobertura sobre o El Niño",
+   "source": "O POVO+",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd0htRktuSHo2NllHYUktekZCVUJYejYtTnJFeGwweVBuWGsyeUtfNWFGRVhvQ1ZwMmZjN3RWWG43UE5zb2tRZkVuQUdCUlp4ZnBNNEk4UkFabU1HNVBfMU5BMERGZ3JQWVFwSkhwQ1Rqem4tNWhpd05Kb0JaVzRNNTA0MkxDa0VxdVpmbXZzMWNBSE8xZTR3Q3F4WXhzUEVqUjdQaWhR?oc=5",
+   "date": "2026-12-06T00:51:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "ceara",
+   "title": "Exercício físico em tempos de El Niño",
+   "source": "Diário do Nordeste",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMzZibVdudUhXYkRRRUNuazdGLTFRdE9xM0dPUF83Yk03WUNlaVdDRkhXYUVabTRzdWhfdUF0VDZhUlV2OE9WdW96Skh5WXk4THZzNEo0V0hQc0R4eUxUaGRBN2dsVzhMTmV1SlZpNWNrU2lzaTVaZkpMTEhjVmlxc1hDNW43V2JDazZGa1ZGeUkzLUtDN2IzejBJQnd3TUhqQlBVTmpuNlgxQlhzazZ1ZGJ1Zw?oc=5",
+   "date": "2026-12-05T09:00:40.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "ceara",
+   "title": "El Niño deve persistir até março de 2027 e prolongar risco de eventos extremos",
+   "source": "O POVO+",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbXJDTzhmZ1VLbHQwSTZpc0IteDFpMnpxYlF5Nk1nY0JCeE9pckxSa0hQZWpsZ3VZWEN0ZXNkWllDYnZNYkhOMWdtMUJfYmFqQWhuY2Vzb0ZVc3VZWkdhczZKY3BYZWt6bmEzcEVtUGZfYlZwQm9LZ0ppODVWSnNFUGxIeVE1VDdHa0hDUFh3djJfZWxZRGdtanFnbmVpR3JhS2V2dFpDczVaZHRGZjVpNnN6OU9tTmJhbXRacWl1UkZNZG5Oc3dLRTJuSldiQjVZ?oc=5",
+   "date": "2026-12-04T02:10:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "ceara",
+   "title": "El Niño deve persistir até março de 2027 e prolongar risco de eventos extremos",
+   "source": "O POVO",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNck1BTE9JeHA1M2lLRkdmU01HNmZadmt0STNJVjViNnZLMi14V2E0OVFBN2wyYlhNR2RMMHkzMmRLTEZpTmpnT21BYXptSVItbWp6SlZ3ekFfRDI4OVRITmhYNFZCS0xGZHpNTk9rZFgyam5Qd0d3U0RrbHZwVXVSQjhWQzkzMTZoVU5jQk9jVUZPT1BSRjNVYzhETVNOellJZXNaV3dVT2FWUTlVcGhSdFh3?oc=5",
+   "date": "2026-12-03T23:02:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "ceara",
+   "title": "No Ancuri, escola transforma ecotrilha em sala de aula em meio a cenário de El Niño",
+   "source": "O POVO+",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVnZya1UxdDloSnB1aEZ5cmJHbndxbGd5Q2d4WGU0S0ZPdWdUZ1dqSktxWGVhZ3J1MzFsWWlrNFBzNUtwd1hGdzg2Z21DbWZ3dnZCRS1iQ3ZRWjlzS2NWUHpYNVVPeWlabTF2VzJTZVItTUxfb2VKQWNhRDZFMEhXVzZ6cXNWS2hRWEtyNWF0OEd2bW5GNjh2enNGcTdvaWlGOVlvaXVGOGx0aHVoT29yWTdUUXFMbS1CT09sNk9Ob25BQnpvbUNRX0ZEMmYzaC1XM1pHVmtR?oc=5",
+   "date": "2026-12-03T04:15:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "ceara",
+   "title": "El Niño, o flagelo climático que impacta o planeta",
+   "source": "O POVO",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSVRzc3dzc0hfb2ZDR0VwalhRbS1peGFqUllRcHpTZVN3SHZycU8zR1hTVFVwSzg0ZWdGdDc3U2piZ0UxSE8zSUk3bmVERHZXMG1GcGFTajhrMThKSEJ5NlNWRHN5NE4xeFNRMlVrMTZDNm5rb0JPeDZyVzlaSmRIYklDSFVFTHk4UG9PajVWRHRGUDh6ZVdhOW5UejJjMUlMdlZta285bVI?oc=5",
+   "date": "2026-12-03T16:52:09.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "ceara",
+   "title": "El Niño ultrapassa escalas de monitoramento e pode elevar calor até 2027",
+   "source": "O POVO",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxON0JsNEpYcS1fTldhaUVDeFFFbXBDREh0WVN2RW9HTXZFTVFkU1ROZFZZcm1BWUlwN0I0V3ZLYmhfS09xTWcxd01GYnNiMFFXVFZVSmxwc2U3eGFBanBoaDlNTzJaM0J0Y3p1cHg1eDBHLVpQN3o2bFJTaHNfTG1yNG1ZME14Mlc3MDdKd08tWmRmY0U3TUdGSDRhd1h2aVVvaDNVek41MmotM3ByM3FCeEZSc3NEU29rX3JrbnFzMTEwbTNYV2xiSXBfWC1nWW9n?oc=5",
+   "date": "2026-12-03T09:22:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "ceara",
+   "title": "No Ancuri, escola transforma ecotrilha em sala de aula em meio a cenário de El Niño",
+   "source": "O POVO",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcGVrT2JneERLendTRk5UWmVRRVY0amlTb0NTWWlzeTVJM2xISHAtUWZFX2xwOW9xUGZkNEhjb2ZMaFFIbGpDOGdYRXNpeG9QbkctREVYM1MxdEdZRWUwSWNiRTgzdVVLc0RBcWZvWVJuWld0ajAyQmd2LTYzMFJ3UVNpRTRSekRyWHNkNTNUQ1c3SXd5WUw2Sk9IeUxyY0FrdDh0RllWMmdHWFBTNmV0WVZQZEsxNE94UC1NaTZ2QTJiMERNdkxhNmtEWW03Z25MSzJvVmhxSVI1QQ?oc=5",
+   "date": "2026-12-02T23:03:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "ceara",
+   "title": "Com intensidade \"muito forte\", El Niño pode atingir recorde histórico",
+   "source": "O POVO+",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUlhRR3pRVUFId2RMWEhManVWZXpqLXUtVXI2UF8wSUs1QktFSWVzRjJ3RVZvY0JOR2FYTEdJeXhFQ1R6cmdvRG4zRDZtMmhSaHk1YWNUdnhKbXFlWFoxQlBpN2RhRnJVSkhoLXJZV1ZLUjRWVVZpclUzeW9QMThNMU9OTFROU2Y5Q1lBSGk4YlNsbTdOMnZTLXFXNWdZbjVyMWROSERaSjhBOC1ZaWZFYWhYU0VZTWh1akR2MERXRXc?oc=5",
+   "date": "2026-12-02T02:18:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "ceara",
+   "title": "Fiji segue exportando água de luxo em meio à seca agravada por El Niño",
+   "source": "O POVO",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZFZpNUdqWFZuRF9GTFdUUTZxNkdQbTQ2TUp2bFJ0TXFhUVpvQ1VmMkNHYUU4M2YzdS1PajdfNU1XVmxHbmF1QUpxQ0J4clJmUzZDMkp6VVhEYnJFb2tLMWQyNmcwcUJGQXYtMzJnWGNmZURLSGwtd1pual9mUzkzY1FRS2dGV0ZuTTVoNjJsT0VSUXpjOE12bTRqM0J3RVI0VjJZdV83QjdrSXVWWm43X2JVb2J0TU1LenNYT1lIR1ZoTWJ6?oc=5",
+   "date": "2026-12-03T03:06:55.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "ceara",
+   "title": "Com intensidade \"muito forte\", El Niño pode atingir recorde histórico",
+   "source": "O POVO",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeXd0bkpxY3FjbTg0T0p0MS1xYnZsR1ZnTjBvSDdIYUxyR3FKcHpWOC1rM1BOMlY1ZVRYSGdPTDdwcFJhWTJaMXllM0hwaUhWa0RucTN5VkEtb1VUcUx6Sm5ZRHU4d3RYb2JSeHBpY1BMcUhoTXR2RTFyR3VoSGk1TDh2RC1Kb1NtNkNJdlY4eFRwVEMyU19UV2NUQ2IzYTlKTWgyTHY2Q0JaTWdfaWVvYQ?oc=5",
+   "date": "2026-12-01T22:34:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "ceara",
+   "title": "Fiji exporta água de luxo enquanto o El Niño seca seus rios",
+   "source": "O POVO",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM1NzWGlqdk1zM1lxSTg4T1NpX3RDbldCaG9yZnZJVWVqYXo3R2NYMkdKSU1uR00xX3R4eDFfYnNkdVRmWC1JMG5vOXU1V3hxcWRzdUxfS3BEVUtLdWctal9uN2dkY0xDZ3Q0QmN6a0hyQVZnUWRpZEhROXUwUjllWF9Ta3hpNUhxM2lDalRZbi1BNlNGS2hXM3VQSkFxTGFDQnRfaGFCdXY0RERZZDU0MnU1WmhEdw?oc=5",
+   "date": "2026-12-02T11:51:59.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "ceara",
+   "title": "Incêndios atingem Amazônia em meio a seca agravada pelo El Niño",
+   "source": "O POVO",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVkhwZHZHSmhFSVU3U0haTW1vbkFGejZ2TGNQcm50bERIM2RGWG9LTDR0WlJZNkRoNmVZNVUtcUVTcGlESG1mT0xvd28zYkRLa0I3VklTdlJ3UWphaExYazFDYnFILXAzX2l5QWtUZzhzSW9uQWRRWVhLdTB3VzdJdUM2QkNkUVZ0TE90SXFfZV9PeFZtN0g3UGt1cWZzQzdFTl83YUpEQTc0YVpvSDNUUVY3VVFPS0pHRzVZ?oc=5",
+   "date": "2026-12-01T22:36:55.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "ceara",
+   "title": "CE tem 103 cidades sob alerta de perigo de tempestade com possibilidade de granizo em meio ao El Niño",
+   "source": "O POVO",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQM0IwZHhtOHJGcWdaTG5sRnEtMzBLaEFLYTBsaFZGNlFtdmNLVzhpWk55V2FKN2ZldTY3UlBFVlo5V2k1OWNOTlB1dkMwV3dlMThzSnd2T1JuMEU1V283dU5xTG12M2MzSmZSTFJpd2JHMTJlWnJuTjJoZ3ROb2dYanU2SnFCUmp6ZVhwVmc4QThwZnZJMlo5Y3hUanBCMTNLeEZCdmgtT1JhcEctN1hya2VMcllhbThYdXQzREF2LXAxUWNXdzlzeWhiWWdhMEpLRHJpQVVBeGYwcm1wSmFuRUJoWERLUUtkN2ktanRn?oc=5",
+   "date": "2026-12-04T18:21:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "ceara",
+   "title": "Onde o El Niño já deixa sua marca no Brasil e o que esperar para os próximos meses",
+   "source": "O POVO",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV3ZScUFTMUo0MWxneUtmaHdvOGx2NXc4Zmc2Y3E0MENjRnJzeUxUY2JsaVd3X1B1T1dSbFBLRW9NSVdrbmhwSkZUNVpCZXB6SFRrREhVazM2c2c0czNyaHV6bDBTdGt2VTI4Mzhqczg1MWNEbDhxUm5kREtoMGZfVTMtNHdoNUZHc0FNcUNTa1dRQUY3MFlKTGdlQ3V1S3V5ajk0SEs5cEFUVFRsNFVJSndRMFpCNHM?oc=5",
+   "date": "2026-12-01T13:44:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "ceara",
+   "title": "Ceará se prepara para o ápice dos efeitos do El Niño",
+   "source": "O POVO+",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV3N6OERsOXhoQVF3SERmRDFwVS04dE9NcDBkcjJiYm9HOUswQ2ZGWDYwbUJmOGR3QzQtOWQ5UkpsSlJDN2h0SWNwLXViNTFrZ1VrQjlQQkZza09XSm1CU0QwcmR6UWRkQUtSNHFhbHBVMVFkd1lzbnNTS2Y5ZHVQWGtFYlc5elpsaXVXSEdvbDBVVUQwckpmLWNnNFZyd0xxMy1UU0xna0NWRjA?oc=5",
+   "date": "2026-11-29T04:00:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "ceara",
+   "title": "Novembro de 2026 foi o mês mais quente já registrado",
+   "source": "O POVO",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTXlGaDJIWGZ3UlNxYk5NT1Zoc2hIT28xa3BiZmJfTWVEckQ2RnZjLXM1QmNVOXdfWTRfLW9vRGVMOU92MUc3U1dQZUpxbmlyUFNyQnp6X3U0ejdvbE96UHpvSjViQ1ZDVllYdlo1UmcwVHNMYWRzTmkyOGNmRFhDWTQxT1dDcGtGUzZWMEtoVWxQOVVyZ2o5eks0WHdDWUNEUWdSMnV3c2lNWW5D?oc=5",
+   "date": "2026-12-04T13:58:10.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "ceara",
+   "title": "Impacto do fenômeno El Niño nesta semana no mundo",
+   "source": "O POVO",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMG1iN3Zkdlh4MmRma1QwaUhKd3czY3JHeWE3YlJ5RTh2Zzl6eDR2allsWEdvZVM5Rzc4SHBKUzdoRXdCLXhWbTk5ck1oakhwdWcxYmZIRW9RQ3d0Uk56VFRraEtUY1NxelNpRlphWmVYQ3lmdG52OUV6TzkwWHkxWkNaQzRvQ1RTSmVQTmxlS3RCOEw1LXBoa1pPYUtaOUNIQXZQWTY4c0s?oc=5",
+   "date": "2026-12-01T09:11:51.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "ceara",
+   "title": "Forte tempestade associada ao El Niño atinge Los Angeles",
+   "source": "O POVO",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeU1uYUE4Yy1tMXZ1cXlzQU9nMXM4YmZiRlg2aldsbjZLVkI2MVJkdzV5WXJMeUIzVklMdExqUU5neWlKS2JqaEJCLThZQng2cEt3VmZUV09nZngzSkg2eUFwRTl3aUVWSF9hOFNWWTdPQ1NHZGYwQXNPZk9RRlNfbV9IQmNndjJ0N3JCUTZXSGZoT2dLMUZUUnZZLTJKQnZXamZuSUtTcW1uQ29nem01Wm13?oc=5",
+   "date": "2026-12-01T16:41:59.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "ceara",
+   "title": "LEIA MAIS - Ceará",
+   "source": "Diário do Nordeste",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQTTZPSzg3SjVDQW8xcEV5WkZ6MXotcENscEhLVlFEMUZ5U3hxVnZudzlsSURCcmw4UllzYWQtM1BPYVB3TU9VY3NTM3RZZERhcEdzQXlIWjZnaDBsTmwyTjdxQjJBT2lzbWloYTNHRHNyekpSX3dpNVBINlpRT0ZMNmxYNWJ4ZjRKNFJqYzZFLURFU0pVWkg4Mi1qRXc1dXh1SWIxS1hTdXhBZzN0ZHJObzkySDd4bV85X0ctUldSZEJUdnJEZ3ktRXZlVkUyc1hPdndvUXk3QnlxZWpWTGVfcDQtQmpCdEp3R0JmenZJQnJZZklKV3NBMWtBZ2Jna3JEX2N4bXFmMlRHVkhuSWc?oc=5",
+   "date": "2026-12-05T03:43:50.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "ceara",
+   "title": "Ceará tem água garantida até fim de 2027, afirma secretário dos Recursos Hídricos",
+   "source": "Diário do Nordeste",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUUE2MGYwc3pvbUkwb3g1cU5ZZUdSOHM2RHd4ZU5JbnktbTl6M0pvOXE5eVhubEhsRHZrTHNPLXVNdVVFbUxJRmNaN2Rsck5Yb3hSODR3YzNJcXdIazAwbXBNbjl5OGtwOVlWcHJxNEpMc1hiclQtRV80a1hVS0JyWEdQS1RLTFZBUGRyZ3hSQnc0OUNfMnZMOVJ2cXZyVjVCcDFQaFBtbGtOMEFrTUtobHpvNzBCeHI2VGZjdHBUZ204a2F4a2MyVHJINlctcUdFWVl0VjdGaw?oc=5",
+   "date": "2026-11-30T09:00:19.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "ceara",
+   "title": "Novembro de 2026 foi o mais quente dos últimos 36 anos no CE",
+   "source": "Diário do Nordeste",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRGlRODhWaUdWa21oZ1h1U1k5ZDNoU1dpMXhhTGNLWHU2b1FKT3ZBOWJHSDBoRGVDSU0xNjROTnA3ZWJsRFNJZzNPVlhNdVc5c0FrVm1EZVNoV19VQ0M3eE5tTjNuQTFvMEprUVBfNmhMR2RWQVRaZ2kzeG9FNE1qNWZxSjFnV0ljc01UaUg0VG5EZGc1ZVFsRUh2d2lWdExrTlZ0T3JqdUsyTGRFUXBjcjVJNXE5eVN4eDhfMQ?oc=5",
+   "date": "2026-12-02T09:00:23.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "ceara",
+   "title": "VCAN favorece chuvas e trovoadas no Ceará até quinta-feira, 3; entenda o fenômeno",
+   "source": "O POVO",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRHplaURxSll4NGxUc2xNTkFMX3dZZ0pPaDFpdTNRTnRuckFYNC1peFNUVGs0WUthWWdaNm9zc3prZFJWam81Z1dabmE2M001eFd2TzZaMVJDWkhvallIZjhIU2dkMmNJYUVNT1RhdklGaHVUMXNiUUszWTlMMkJYczhySktHX2RRSFdOdGl1Vjl2RFlrd2x3Y2JkMU55SnpOWDUxd21SMUlnTThFNXF4d0NDNmRmWE53ZnRPYm9UdWJoZUs2UXFHRWJWM2U4ZHJq?oc=5",
+   "date": "2026-12-01T23:34:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "ceara",
+   "title": "Dezembro Laranja mobiliza público no Centro Dona Libânia",
+   "source": "O POVO",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQemN6MFM2QXV1blJQVkdPZEhaUE1XQ2NHNFc2NWI4UjVDako0dVpMUTRfLXNiOGRPaFlBaVlFTENmVV9KMVp0MHdoekxpVkZVTDBROXpzUmVYend2STh1dWw4QktWcEM2MkROVzhLV3JPVGlEdG9TVlg1dVNLNFoyTTNaQkJJTjJnNkI0aERsem9aSVBTQ1dlWlZ0UVZpRTVGM29lQW5RRUJzbkFfSUJIVlRrM1ZVMFk?oc=5",
+   "date": "2026-12-05T18:11:35.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "ceara",
+   "title": "Página Inicial - Fundação Cearense de Meteorologia e Recursos Hídricos",
+   "source": "Governo do Estado do Ceará",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1hSzk1VVBsVWRfalFWVzhaM0YtclN2WDVHcEZMa0dBSndNU04wZjFYTTN0eDlEMXFaaWlqWS04a0s0TXpu?oc=5",
+   "date": "2026-09-25T07:33:51.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "ceara",
+   "title": "Quatro bairros de Fortaleza registram sensação térmica próxima de 40 °C",
+   "source": "O POVO",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNmFvekN6VXVsX3VuMldPd3c1YU1WRXZVenh3bjFpSUdyeWFBTEZ5QWVDQXo4R2szQTZSeWhscmtlb0tCUjJwSXI1TWUyQktfWUZfLVJNZ1dnRWVZSWtXZWNHT1hHR3lGdzhScm9xLXkyVW85ODdYeUFXMVl2VVl1M25GcW5haWdvZHdyLWs3eFIxd3NveWMtTEJGektOekVUV0I5aTlpOW1rTnltOWJnRk5fMkQzRWttam9jMHdBNA?oc=5",
+   "date": "2026-11-29T18:05:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "ceara",
+   "title": "Chuva e ventos fortes derrubam telhado de igreja, placas de comércios e árvores em Milagres",
+   "source": "Diário do Nordeste",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOY05yaFdXSTdjekx3LXhKTEZpN2dfalpDN3B5eEQ2MDJMbEtaMDVJUEs0QVNnbkRxc2JrZUVTUEtFOVFJYmVFeENxejdHQU1jRlRxdkYzdUZaT2JibDBjbkg3NUU0ejI4aVFhcFRxYXlHZ2lpS2MwRnhSdDUwMUhTZWNRVjlGMWx3VkdCSmdnT2NIOEtiVGRRRkhidFlYS2FJNC15VFE1dV9DXzFSVmxsandEaE5JNlVwa0d1T2UxSzYtWmdQSXlPWVFNelVLQVZHRmQyOVVZVXhJVjJMRTY1cHlpLXg?oc=5",
+   "date": "2026-12-01T22:19:41.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "ceara",
+   "title": "Fortaleza começa nesta semana a encerrar aulas mais cedo devido ao calor: 'a gente tem que cuidar'",
+   "source": "Diário do Nordeste",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZkJIUWVKb3J6Qy1WX3NuZzJtMkNPSWotamhYcUFqcGVlSWZqZHg5cDNPYjVtcFpZdWQzUFJmX0UzUE1CeV9HZ1BrbGxGT2FtakFOYXB5YVRKRzEtb0ZsVzNXamhzemU3dXFYbGlDdnpJOEFrNk5lN09mdjhlQUl5M1pRZ3VaQ05QSjQwdjRYaENSZWlwWE43RGpSeElDb3JMc3NHUHRwdEd6bGFsQ21obzdoaWhFVUh1Z1A1MHV6VENvYnJFZEJFQk5tU2wwVDBudzdiZW1obG5MYUEzSWF2Zk5VeXFlOWRtRXpN?oc=5",
+   "date": "2026-12-01T09:00:22.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  },
+  {
+   "channel": "ceara",
+   "title": "Cheias deixam ao menos três mortos e vários desaparecidos na costa do Equador",
+   "source": "O POVO",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOajJjZWkzR0lJSVJvMWE5NGkwT2JfM0lCNmNIR3RkclZtMzdINURoZ3BFMEVrMGJDU0JvZlR2NGROclBHVVZUZlZFUlFJMEtTcUJocUotVUhKUlExb1BjcjJIQXctN01nWVNVX1ozRnNxcmp6OTEzbFA0TDF1ajVCd3VyU0pxTWx5QXJxR0VKSXJHMFZfMnB4QmFyeXNzVEQxc2sxM0M3anYwNU5ZREhmNG82TXRzUzcwbjhLOXdKWGV1dTBGbktLNmk5WHAwQQ?oc=5",
+   "date": "2026-12-06T00:02:07.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-06T03:31:21.849Z"
+  }
+ ]
+}
