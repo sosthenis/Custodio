@@ -1,0 +1,46 @@
+{
+  "data": "2026-12-06",
+  "gerado": "2026-12-06T08:52:59Z",
+  "itens": [
+    {
+      "titulo": "Lula aprova nova PEC do ajuste fiscal, que mira até R$ 80 bilhões em 2027",
+      "resumo": "Lula deu aval no sábado (5) à segunda etapa do ajuste, que deve ser protocolada no Senado na segunda (7). Segundo o Valor, a meta é aliviar até R$ 80 bilhões em 2027; a votação deve ocorrer antes de 17/12.",
+      "custos": "Ajuste federal pode reduzir convênios e repasses para obras hídricas; vale montar cenários de orçamento de 2027 com e sem esses recursos.",
+      "fonte": "Hora Brasília",
+      "url": "https://horabrasilia.com.br/2026/12/nova-pec-do-ajuste-fiscal/",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "IPCA acima do teto sustenta aposta de Selic mantida em 13,75% na quarta (9)",
+      "resumo": "A mediana de 144 instituições no Focus aponta Selic estável em 13,75%, a segunda manutenção seguida. O IPCA de 12 meses chegou a 4,63% em outubro, acima do teto de 4,5%.",
+      "custos": "Juros altos por mais tempo elevam o custo de financiar obras e de carregar estoques; reveja a taxa de desconto usada em análises de investimento.",
+      "fonte": "Rankia Brasil",
+      "url": "https://rankia.com.br/copom-9-dezembro-2026-selic-13-75-cenarios-renda-fixa/",
+      "data": "2026-12-04"
+    },
+    {
+      "titulo": "Taxas do Tesouro Direto sobem e prefixado 2032 vai a 14,52% ao ano",
+      "resumo": "Na manhã de sexta (4), o Prefixado 2032 subiu de 14,30% para 14,52%, maior nível desde 26 de novembro, e o IPCA+ 2032 passou a pagar IPCA + 7,55%.",
+      "custos": "Títulos públicos são a referência do custo de capital: taxas reais acima de 7% encarecem financiamentos e elevam a taxa mínima de atratividade de projetos.",
+      "fonte": "IstoÉ Dinheiro",
+      "url": "https://istoedinheiro.com.br/tesouro-direto-hoje-taxas-04-12-2026",
+      "data": "2026-12-04"
+    },
+    {
+      "titulo": "Aneel adia para terça (8) votação da Tarifa Hora Certa, com preço por horário",
+      "resumo": "A proposta saiu da pauta de 1º de dezembro e volta na terça (8). Alcança unidades de baixa tensão com consumo médio a partir de 500 kWh/mês e pode atingir 5,7 milhões de unidades, com enquadramento automático entre 2028 e 2031.",
+      "custos": "Preço por horário favorece bombear fora da ponta; estações em baixa tensão de uma empresa hídrica devem simular o custo de energia por faixa horária.",
+      "fonte": "Engenharia é",
+      "url": "https://engenhariae.com.br/energia/tarifa-hora-certa-aneel-adia-votacao",
+      "data": "2026-12-04"
+    },
+    {
+      "titulo": "Split payment pode ter efeito de R$ 180 bilhões por ano no capital de giro, diz estudo",
+      "resumo": "Estudo da Reach Capital calcula efeito de até R$ 180 bilhões anuais no capital de giro e custo extra de R$ 27 bilhões por ano em juros, a 15% ao ano. A Receita diz que o mecanismo não estará pleno em janeiro de 2027.",
+      "custos": "Com imposto retido no pagamento, some o prazo entre venda e recolhimento; o fluxo de caixa de 2027 deve prever mais capital de giro.",
+      "fonte": "Mix Vale",
+      "url": "https://www.mixvale.com.br/2026/12/05/split-payment-pode-atingir-r-180-bilhoes-por-ano-no-capital-de-giro/",
+      "data": "2026-12-05"
+    }
+  ]
+}
