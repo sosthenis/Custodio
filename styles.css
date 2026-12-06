@@ -830,3 +830,33 @@ html, body { background: #F2F5FC; }
 @media (prefers-reduced-motion: reduce) { .cx-tutor-fundo, .cx-tutor-cur, .cx-tutor-dig i, .cx-brilho { animation: none; } }
 @media print { .cx-tutor, .cu-modos { display: none !important; } }
 @media print { .cu-sol[hidden] { display: block !important; } .cu-det, .cu-outra { display: none !important; } }
+
+/* ===== atalhos para os aplicativos da pessoa (redes.js) ===== */
+.cx-redes { display: flex; gap: 6px; align-items: center; }
+.cx-rede { display: flex; flex-direction: column; align-items: center; gap: 1px; text-decoration: none; color: #5B6A86; font-size: 10px; font-weight: 700; padding: 2px 4px; border-radius: 10px; }
+.cu-app a.cx-rede { color: #5B6A86; text-decoration: none; }
+.cx-rede:hover { background: #F2F5FC; }
+.cx-rede:focus-visible { outline: 2px solid #5B80F0; outline-offset: 2px; }
+.cx-rede .ic { width: 26px; height: 26px; border-radius: 8px; display: grid; place-items: center; color: #fff; font: 800 15px/1 system-ui, sans-serif; }
+.cx-rede .ic.wa { background: #25A55F; }
+.cx-rede .ic.ig { background: linear-gradient(135deg, #F5A524, #E1306C 55%, #8A3AB9); }
+.cx-rede .ic.xx { background: #111; }
+.cx-rede .ic.inv { background: #E8710A; }
+.cx-redes-dock { display: none; }
+.cx-redes-topo .tx { display: none; }
+/* computador: pílula discreta no canto inferior esquerdo, para não empurrar o topo */
+@media (min-width: 761px) {
+  .cx-redes-topo { position: fixed; left: 18px; bottom: 18px; z-index: 28; background: rgba(255, 255, 255, .94); border: 1px solid #E2E8F4; border-radius: 999px; padding: 5px 8px; box-shadow: 0 6px 20px rgba(16, 27, 51, .12); }
+  .cx-redes-topo .cx-rede { padding: 2px; }
+  .cu-footer { padding-bottom: 72px; }
+}
+@media (max-width: 760px) {
+  .cx-redes-topo { display: none; }
+  .cx-dock { flex-wrap: wrap; row-gap: 2px; }
+  .cx-redes-dock { display: flex; flex-basis: 100%; justify-content: space-around; border-top: 1px solid #EEF2F8; padding-top: 4px; }
+  .cu-main { padding-bottom: calc(140px + env(safe-area-inset-bottom, 0px)); }
+  .cu-footer { padding-bottom: calc(134px + env(safe-area-inset-bottom, 0px)); }
+  .cx-ia-fab { bottom: calc(124px + env(safe-area-inset-bottom, 0px)); }
+  .cx-tutor-caixa { bottom: calc(196px + env(safe-area-inset-bottom, 0px)); }
+}
+@media print { .cx-redes { display: none !important; } }
