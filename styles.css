@@ -867,3 +867,7 @@ html, body { background: #F2F5FC; }
 .cu-app a.cx-wa-op + a.cx-wa-op { background: #fff; color: #1D7F52; border: 1.5px solid #25A55F; }
 .cx-wa-x { all: unset; cursor: pointer; text-align: center; padding: 6px; color: #5B6A86; font-size: 13.5px; }
 .cx-wa-op:focus-visible, .cx-wa-x:focus-visible { outline: 2px solid #5B80F0; outline-offset: 2px; }
+.cx-wa-aviso { font-size: 13.5px; color: #3B4A66; background: #FFF8EA; border-radius: 10px; padding: 8px 10px; display: flex; flex-direction: column; gap: 6px; max-width: 240px; }
+.cx-wa-aviso[hidden] { display: none; }
+.cx-wa-aviso p { margin: 0; }
+.cu-app a.cx-wa-op2, .cx-wa-op2 { display: block; text-align: center; padding: 8px; border-radius: 8px; border: 1px solid #1E63C6; color: #1E63C6; font-weight: 700; text-decoration: none; background: #fff; }
