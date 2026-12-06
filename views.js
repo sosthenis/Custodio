@@ -91,7 +91,7 @@
     const { x, r, serie } = CU.exItem(code); if (!x || !r) { el.innerHTML = '<p class="cu-foot">Carregando…</p>'; return; } const comp = serie === 'comp';
     el.innerHTML = `<div class="cu-card cu-pad" id="solucao"><div class="cu-crumb">${comp ? 'Exercícios complementares (não oficiais) · Bloco ' + esc(x.bloco) + ' · ' + esc(x.blocoNome) + ' · ' + esc(x.nivel) : 'Lista oficial resolvida · Bloco ' + esc(x.bloco) + ' · ' + esc(x.blocoNome)}</div><h2 class="cu-h2">${esc(CU.codeLabel(code))} · ${esc(x.titulo)}</h2>
       <div class="cu-sec-h cu-mt">Enunciado</div><div data-source="${CU.SERIES[serie].L}" data-where="code=${encodeURIComponent(code)}" data-field="enunciado">${CU.enunHTML(x)}</div>
-      <div class="cu-sec-h cu-mt">Resolução</div><div class="cu-sol" data-source="${CU.SERIES[serie].R}" data-where="code=${encodeURIComponent(code)}" data-field="blocos">${CU.state.study ? '<p class="cu-foot">Oculta no modo estudo. Abra a questão em Exercícios para ver passo a passo.</p>' : r.blocos.map(CU.blockHTML).join('')}</div>
+      <div class="cu-sec-h cu-mt">Resolução</div><div class="cu-sol" data-source="${CU.SERIES[serie].R}" data-where="code=${encodeURIComponent(code)}" data-field="blocos">${r.blocos.map(CU.blockHTML).join('')}</div>
       <div class="cu-row cu-mt"><button type="button" class="cu-btn" data-go>${comp ? 'Abrir em Exercícios' : 'Abrir com simulador e teste'}</button><button type="button" class="cu-btn cu-ghost" data-pdf>Exportar em PDF</button><button type="button" class="cu-btn cu-ghost" data-llm>Levar a uma LLM para conferir</button></div></div>`;
     el.querySelectorAll('[data-chart]').forEach((b) => CU.bindTip(b, CU.SIM[b.dataset.chart].calc(CU.simDefaults(b.dataset.chart)).chart));
     el.querySelector('[data-go]').onclick = () => CU.goEx(code); el.querySelector('[data-pdf]').onclick = () => CU.exportQuestoes([code], `Custodio_${code}.pdf`); el.querySelector('[data-llm]').onclick = () => CU.levarLLM('lista:' + code, 'conferir');
@@ -103,12 +103,12 @@
       if (st !== 'ok' || ls !== 'ok') { const k = 'w' + st + ls; if (m.key !== k) { m.key = k; el.innerHTML = `<p class="cu-foot">${CU.statusMsg(st !== 'ok' ? st : ls, 'as soluções')}</p>`; } return; }
       if (cur.kind === 'nova') { const k = 'nova' + cur.n; if (m.key === k) return; m.key = k; el.innerHTML = '<div class="cu-card cu-pad"><h2 class="cu-h2">Nova solução com calculadora</h2><p class="cu-foot">Escolha a calculadora do tema, preencha os dados (vêm com o exemplo da lista) e clique em Calcular. Para um enunciado inteiro, use Importar.</p><div data-box class="cu-mt"></div></div>'; CU.solverUI(el.querySelector('[data-box]'), { titulo: '', origem: 'calculadora', onSaved: (id) => { CU.state.sol = { kind: 'salva', id }; } }); return; }
       if (cur.kind === 'salva') { if (sl !== 'ok') { el.innerHTML = `<p class="cu-foot">${CU.statusMsg(sl, 'as soluções salvas')}</p>`; m.key = null; return; } const r = rowsOf('solucoes').find((x) => x.id === cur.id); const k = 'salva' + cur.id + (r ? r.criadoEm : 'x'); if (m.key === k) return; m.key = k; if (!r) { el.innerHTML = '<p class="cu-foot">Solução não encontrada (talvez excluída).</p>'; return; } viewSalva(el, r); return; }
-      const k = 'lista' + cur.id + CU.state.study + (CU.exItem(cur.id).x ? '1' : '0'); if (m.key === k) return; m.key = k; viewLista(el, cur.id);
+      const k = 'lista' + cur.id + (CU.exItem(cur.id).x ? '1' : '0'); if (m.key === k) return; m.key = k; viewLista(el, cur.id);
     },
   });
   dash.draw('quadro', (tb) => {
     const p = CU.parse('resolucoes'); if (p.status !== 'ok') { tb.replaceChildren(); return; }
-    tb.innerHTML = p.rows.map((r) => `<tr data-key="${encodeURIComponent(r.code)}"><td>${esc(r.code)}</td><td>${CU.state.study ? '<span class="cu-foot">Oculta no modo estudo.</span>' : esc(r.resposta)}</td></tr>`).join('');
+    tb.innerHTML = p.rows.map((r) => `<tr data-key="${encodeURIComponent(r.code)}"><td>${esc(r.code)}</td><td>${esc(r.resposta)}</td></tr>`).join('');
   });
 
   // =============== TEORIA

@@ -1,4 +1,4 @@
-/* Custodio · ex.js — questões da lista: enunciado original, resolução, simulador (da lista resolvida anterior), teste rápido e modo estudo. */
+/* Custodio · ex.js — questões da lista: enunciado original, resolução, simulador (da lista resolvida anterior), teste rápido; a resolução abre em "Detalhes da Solução" (assunto e explicação de professor) ou "Resposta direta". */
 (function () {
   const CU = window.CU;
   const BRL = CU.BRL;
@@ -322,7 +322,12 @@ const SIM = {
       : `<label><span class="lr"><span>${esc(inp.label)}</span><span class="val" data-val="${inp.id}"></span></span><input type="range" data-in="${inp.id}" min="${inp.min}" max="${inp.max}" step="${inp.step}" value="${inp.v}" aria-label="${esc(inp.label)}"></label>`).join('');
     const pres = !sim ? '' : `<div class="cu-presets">${(sim.presets || []).map((p, k) => `<button type="button" class="cu-btn cu-ghost cu-sm" data-preset="${k}">${esc(p.label)}</button>`).join('')}<button type="button" class="cu-btn cu-ghost cu-sm" data-preset="reset">Valores da lista</button></div>`;
     const qf = q.opts ? `<div class="cu-qrow">${q.opts.map((o, k) => `<label class="cu-opt"><input type="radio" name="qopt" value="${k}"> ${esc(o)}</label>`).join('')}</div>` : `<div class="cu-qrow"><input type="text" data-q="in" inputmode="decimal" autocomplete="off" placeholder="sua resposta${q.u ? ' (' + esc(q.u) + ')' : ''}" aria-label="Sua resposta"></div>`;
-    const solSec = `<section class="cu-card cu-pad" id="resolucao" data-source="${CU.SERIES[serie].R}" data-where="code=${encodeURIComponent(code)}" data-field="blocos"><div class="cu-sec-h">Resolução${comp ? ' <span class="cu-foot">(gabarito comentado, não oficial)</span>' : ''}</div><div class="cu-steps-ctl cu-hid" data-steps><span data-stepinfo></span><button type="button" class="cu-btn cu-sm" data-stepnext>Próximo passo</button><button type="button" class="cu-btn cu-ghost cu-sm" data-stepall>Mostrar tudo</button></div><div class="cu-sol" data-sol>${r.blocos.map(CU.blockHTML).join('')}</div>${r.confirmar ? `<div class="cu-box note" style="margin-top:12px"><b class="lb">Confirmar</b>${esc(r.confirmar)}</div>` : ''}</section>`;
+    const ex = CU.byCode('explicacoes')[code], comp2 = r.confirmar ? `<div class="cu-box note" style="margin-top:12px"><b class="lb">Confirmar</b>${esc(r.confirmar)}</div>` : '';
+    const direta = `<div class="cu-sol" data-sol${ex ? ' hidden' : ''}>${r.blocos.map(CU.blockHTML).join('')}${comp2}</div>`;
+    const det = !ex ? '' : `<div class="cu-det" data-det hidden><div class="cu-assunto"><span class="cu-assunto-k">Assunto</span><b>${esc(ex.assunto)}</b><p>${esc(ex.resumo)}</p></div><div class="cu-prof"><div class="cu-prof-h">Explicação do professor</div>${(ex.professor || []).map(CU.blockHTML).join('')}</div>${comp2}<p class="cu-foot">Explicação para estudo, feita no Custodio a partir da resolução e das Notas de Aula. Não é gabarito oficial.</p></div>`;
+    const modos = !ex ? '' : `<div class="cu-modos" role="group" aria-label="Como ver a resolução"><button type="button" class="cu-modo" data-resmodo="det" aria-pressed="false"><span class="ic" aria-hidden="true">🎓</span><span><b>Detalhes da Solução</b><small>o assunto e a explicação de professor</small></span></button><button type="button" class="cu-modo" data-resmodo="sol" aria-pressed="false"><span class="ic" aria-hidden="true">✓</span><span><b>Resposta direta</b><small>a resolução passo a passo</small></span></button></div>`;
+    const outra = !ex ? '' : `<section class="cu-card cu-pad cu-outra" data-outra hidden tabindex="-1"><div class="cu-sec-h">Explicando de outro jeito</div>${(ex.outra || []).map(CU.blockHTML).join('')}<p class="cu-foot">Explicação simplificada, para estudo. Não é gabarito oficial.</p></section>`;
+    const solSec = `<section class="cu-card cu-pad" id="resolucao" data-source="${CU.SERIES[serie].R}" data-where="code=${encodeURIComponent(code)}" data-field="blocos"><div class="cu-sec-h">Resolução${comp ? ' <span class="cu-foot">(gabarito comentado, não oficial)</span>' : ''}</div>${modos}${det}${direta}</section>${outra}`;
     const aside = (sim ? `<section class="cu-card cu-pad cu-sim" id="simulador"><h3>Simulador</h3><p class="lead">Começa com os dados da lista. Mexa nos controles e acompanhe.</p><div class="cu-ctl">${ctl}</div>${pres}<div class="cu-outs" data-outs></div><p class="cu-simnote" data-simnote></p><div class="cu-chart" data-simchart></div></section>` : '')
       + (q.q ? `<section class="cu-card cu-pad cu-quiz" id="teste"><h3>Teste rápido</h3><form data-qform><p class="q">${esc(q.q)}</p>${qf}<div class="cu-qrow"><button class="cu-btn" type="submit">Conferir</button><button class="cu-btn cu-ghost" type="button" data-qshow>Ver resposta</button></div><div class="cu-fb" data-qfb aria-live="polite"></div></form></section>` : '');
     const crumb = comp ? `Complementares · Bloco ${esc(x.bloco)} · ${esc(blk ? blk[1] : '')} · ${esc(x.nivel)}${x.slides ? ' · slides ' + esc(x.slides) : ''}` : `Bloco ${esc(x.bloco)} · ${esc(blk ? blk[1] : '')}`;
@@ -369,30 +374,27 @@ const SIM = {
     done.addEventListener('change', async () => { try { await CU.saveMine('progresso', code, { estudada: done.checked, em: new Date().toISOString() }); CU.say(done.checked ? `${CU.codeLabel(code)} marcada como estudada.` : `${CU.codeLabel(code)} desmarcada.`, 'ok'); } catch (e) { done.checked = !done.checked; CU.saveErr(e); } });
     el.querySelector('[data-pdf]').addEventListener('click', () => CU.exportQuestoes([code], `Custodio_${code}.pdf`));
     el.querySelector('[data-llm]').addEventListener('click', () => CU.levarLLM && CU.levarLLM('lista:' + code));
-    m.done = done; applyStudy(el);
-  }
-  // modo estudo: respostas e notas atrás de botão; resolução passo a passo (subtítulo acompanha o passo seguinte)
-  function applyStudy(el) {
-    const sol = el.querySelector('[data-sol]'); if (!sol) return; sol.querySelectorAll('.cu-reveal').forEach((r) => r.remove());
-    const kids = [...sol.children], ctl = el.querySelector('[data-steps]'); kids.forEach((k) => k.classList.remove('cu-hid'));
-    if (!CU.state.study) { ctl.classList.add('cu-hid'); return; }
-    kids.filter((k) => k.dataset.kind).forEach((k) => { k.classList.add('cu-hid'); const r = document.createElement('div'); r.className = 'cu-reveal'; r.innerHTML = `<button type="button" class="cu-btn cu-ghost cu-sm">Mostrar ${k.dataset.kind === 'ans' ? 'resposta' : 'nota'}</button>`; r.firstChild.addEventListener('click', () => { k.classList.remove('cu-hid'); r.remove(); }); k.before(r); });
-    const isHead = (k) => k.classList.contains('cu-subh');
-    const steps = kids.filter((k) => !k.dataset.kind && !isHead(k)), heads = kids.filter(isHead); let shown = 1;
-    const upd = () => { steps.forEach((k, j) => k.classList.toggle('cu-hid', j >= shown)); heads.forEach((hd) => { let n = hd.nextElementSibling; while (n && (isHead(n) || n.classList.contains('cu-reveal'))) n = n.nextElementSibling; hd.classList.toggle('cu-hid', !!n && steps.includes(n) && steps.indexOf(n) >= shown); }); [...sol.querySelectorAll('.cu-reveal')].forEach((r) => { const tgt = r.nextElementSibling; const prev = steps.filter((s) => s.compareDocumentPosition(tgt) & Node.DOCUMENT_POSITION_FOLLOWING); r.classList.toggle('cu-hid', prev.length > shown); }); el.querySelector('[data-stepinfo]').textContent = 'Passo ' + Math.min(shown, steps.length) + ' de ' + steps.length; el.querySelector('[data-stepnext]').disabled = shown >= steps.length; };
-    ctl.classList.remove('cu-hid'); el.querySelector('[data-stepnext]').onclick = () => { shown++; upd(); }; el.querySelector('[data-stepall]').onclick = () => { shown = steps.length; upd(); }; upd();
+    m.done = done;
+    // Detalhes da Solução × Resposta direta; ao chegar ao fim, o assistente pergunta se a pessoa entendeu
+    if (ex) {
+      const bts = [...el.querySelectorAll('[data-resmodo]')], box = { det: el.querySelector('[data-det]'), sol: el.querySelector('[data-sol]') };
+      bts.forEach((b) => b.addEventListener('click', () => {
+        const k = b.dataset.resmodo; bts.forEach((o) => o.setAttribute('aria-pressed', o === b ? 'true' : 'false'));
+        box.det.hidden = k !== 'det'; box.sol.hidden = k !== 'sol';
+        if (CU.tutor) CU.tutor.observar(el, code, { fim: el.querySelector('#resolucao'), outra: el.querySelector('[data-outra]'), teste: el.querySelector('#teste') });
+      }));
+    }
   }
   dash.draw('ex-main', {
     mount: () => ({ key: null }),
     update: (el, m) => {
       const serie = CU.serieOf(CU.state.ex), L = dash.data(CU.SERIES[serie].L), R = dash.data(CU.SERIES[serie].R);
       if (L.status !== 'ok' || R.status !== 'ok') { const st = L.status !== 'ok' ? L.status : R.status; if (m.key !== 'wait' + serie + st) { m.key = 'wait' + serie + st; el.innerHTML = `<p class="cu-foot">${CU.statusMsg(st, serie === 'comp' ? 'os exercícios complementares' : 'a lista e as resoluções')}</p>`; } return; }
-      const key = CU.state.ex + '|' + CU.state.study;
+      const key = CU.state.ex + '|' + dash.data('explicacoes').status;
       if (key !== m.key) { m.key = key; render(el, m); return; }
       if (m.done && document.activeElement !== m.done) m.done.checked = !!CU.progresso()[CU.state.ex];
     },
   });
-  document.querySelectorAll('#modo-estudo').forEach((cb) => cb.addEventListener('change', () => { CU.state.study = cb.checked; dash.draw('ex-main'); dash.draw('blocos-inicio'); dash.draw('quadro'); }));
 
   // ---------- exportar questões em PDF (lista ou complementares)
   CU.exportQuestoes = (codes, filename) => {

@@ -1,0 +1,1178 @@
+[
+{
+"code": "I.1",
+"assunto": "Comportamento dos gastos em relação ao volume: fixos, variáveis, semifixos e semivariáveis",
+"resumo": "Classificar um gasto é observar como o valor total reage quando o volume muda. O fixo não se mexe; o variável cresce na mesma proporção do volume; o semifixo anda em degraus; o semivariável tem uma parte fixa e uma parte variável. Essa classificação é a base do custeio variável, da margem de contribuição e do ponto de equilíbrio.",
+"professor": [
+{
+"t": "p",
+"text": "Para cada gasto, faço uma única pergunta: quando a produção sobe 300 unidades, o que acontece com ele? A tabela de variações entre os anos responde por nós."
+},
+{
+"t": "bul",
+"items": [
+"Gasto 2 não se mexe: 12.000 em todos os anos. Não depende do volume: é fixo.",
+"Gasto 3 sobe 1.800 a cada 300 unidades, sempre. 1.800 ÷ 300 = 6 por unidade. E 6 × 3.000 = 18.000, exatamente o valor do Ano 1, sem sobra: é variável puro.",
+"Gasto 4 também sobe sempre o mesmo valor (600 a cada 300 unidades, ou 2 por unidade). Mas 2 × 3.000 = 6.000, e o gasto do Ano 1 é 8.000: sobram 2.000 que não dependem do volume. Parte fixa mais parte variável: é semivariável.",
+"Gasto 1 fica parado, salta 4.000, fica parado e salta de novo. Isso é uma escada: semifixo. Pense em contratar mais um supervisor a cada nova faixa de produção."
+]
+},
+{
+"t": "p",
+"text": "Com o comportamento identificado, escrevo a regra de cada gasto e projetar vira substituir a quantidade q:"
+},
+{
+"t": "eq",
+"parts": [
+"Gasto 3 = 6 × 5.000 = 30.000;   Gasto 4 = 2.000 + 2 × 5.000 = 12.000;   Gasto 2 = 12.000"
+]
+},
+{
+"t": "p",
+"text": "Para o Gasto 1, continuo a escada: cada degrau tem 600 unidades de largura e 4.000 de altura. 5.000 unidades caem na faixa de 4.800 a 5.399, que vale 36.000. Descendo a escada até o volume zero, chego a 4.000. Os gastos 2, 3 e 4 no volume zero ficam em 12.000, 0 e 2.000."
+},
+{
+"t": "p",
+"text": "Um alerta que eu faria em sala: os dados vão de 3.000 a 4.200 unidades. Projetar para zero ou para 5.000 é extrapolar. Como exercício, vale; na empresa real, a estrutura de custos pode mudar fora da faixa observada."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Pense na sua conta de celular."
+},
+{
+"t": "bul",
+"items": [
+"Se você paga a mesma mensalidade, use pouco ou muito, é um gasto fixo. No exercício, é o Gasto 2: 12.000 sempre.",
+"Se você pagasse só por minuto falado, seria um gasto variável. É o Gasto 3: 6 por unidade produzida.",
+"Mensalidade mais um valor por minuto é o semivariável. É o Gasto 4: 2.000 fixos mais 2 por unidade.",
+"Quando você estoura a franquia e precisa pular para o plano maior, o gasto sobe de uma vez, em degrau. É o Gasto 1: a cada 600 unidades, 4.000 a mais."
+]
+},
+{
+"t": "p",
+"text": "Para 5.000 unidades, é só aplicar cada regra: 36.000, 12.000, 30.000 e 12.000. Para volume zero: 4.000, 12.000, 0 e 2.000."
+}
+]
+},
+{
+"code": "I.2",
+"assunto": "Separação de gastos mistos em parte fixa e parte variável por regressão linear simples",
+"resumo": "Muitos gastos misturam uma parte fixa e uma parte variável. A regressão linear (método dos mínimos quadrados) encontra a reta Y = a + b·X que passa mais perto de todos os pontos observados: a é a parte fixa e b é o gasto variável por unidade. Com a reta, estima-se o gasto para outro volume.",
+"professor": [
+{
+"t": "p",
+"text": "Queremos escrever cada gasto na forma Y = a + b·X. O b é a inclinação da reta: quanto o gasto sobe a cada unidade a mais. O a é onde a reta começa quando o volume é zero: a parte fixa."
+},
+{
+"t": "p",
+"text": "Energia elétrica: repare que a cada 2.000 unidades a mais o gasto sobe 10.000, sem exceção. Então b = 10.000 ÷ 2.000 = 5 por unidade. A parte fixa é o que sobra depois de tirar o variável: 120.000 − 5 × 20.000 = 20.000. Os pontos estão exatamente sobre uma reta (R² = 1), e a regressão só confirma o que a tabela já mostra."
+},
+{
+"t": "eq",
+"parts": [
+"Energia = 20.000 + 5 × 35.000 = 195.000"
+]
+},
+{
+"t": "p",
+"text": "Despesas de viagem: aqui os acréscimos não são iguais (4.000 nos dois primeiros intervalos, 5.600 no terceiro e 4.800 nos últimos). Não existe uma reta perfeita, e é para isso que serve a regressão: achar a melhor reta possível."
+},
+{
+"t": "p",
+"text": "O caminho é centrar os dados na média. A média das quantidades é 26.000 e a do gasto é 83.600. Para cada ano, calculo quanto X e Y se afastam das médias, multiplico os desvios e somo. Divido pela soma dos desvios de X ao quadrado:"
+},
+{
+"t": "eq",
+"parts": [
+"b = ",
+{
+"f": [
+"265.600.000",
+"112.000.000"
+]
+},
+" = 2,3714;   a = 83.600 − 2,3714 × 26.000 = 21.942,86"
+]
+},
+{
+"t": "eq",
+"parts": [
+"Viagem = 21.942,86 + 2,3714 × 35.000 = 104.942,86"
+]
+},
+{
+"t": "p",
+"text": "Por que não usar só o primeiro e o último ponto? Dá para fazer, é o método dos pontos máximo e mínimo, e ele daria 105.000. Mas a regressão usa todos os anos e sofre menos com um ano atípico. Mais um alerta: 35.000 unidades está fora da faixa observada (20.000 a 32.000), então a estimativa é uma extrapolação."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Imagine os pontos da tabela marcados num papel quadriculado e uma régua por cima. A regressão é a régua colocada na posição que fica, em média, mais perto de todos os pontos."
+},
+{
+"t": "bul",
+"items": [
+"Onde a régua cruza o eixo vertical, com volume zero, está o custo fixo.",
+"A inclinação da régua é quanto se gasta a mais por unidade."
+]
+},
+{
+"t": "p",
+"text": "Na energia, a régua passa certinho por todos os pontos: cada 2.000 unidades custam 10.000 a mais, ou seja, 5 por unidade. Tirando 5 × 20.000 de 120.000, sobram 20.000 fixos."
+},
+{
+"t": "p",
+"text": "Na viagem, os pontos não ficam perfeitamente alinhados, e a régua que melhor se ajusta dá 2,3714 por unidade e 21.942,86 de parte fixa."
+},
+{
+"t": "p",
+"text": "Depois é só andar pela régua até 35.000 unidades: 195.000 de energia e 104.942,86 de viagem."
+}
+]
+},
+{
+"code": "II.1",
+"assunto": "Custeio variável × custeio por absorção",
+"resumo": "No custeio por absorção, o produto recebe também o custo fixo de fabricação (é o método exigido pela contabilidade societária e fiscal). No custeio variável, o custo fixo é despesa do período e o destaque é a margem de contribuição. Quando a produção é diferente das vendas, os dois métodos dão lucros diferentes.",
+"professor": [
+{
+"t": "p",
+"text": "O segredo do exercício está numa frase: fabricou 15 mil unidades e vendeu 12 mil. Sobraram 3.000 no estoque. Guarde esse número."
+},
+{
+"t": "p",
+"text": "Custeio variável: o produto custa só o variável, 25 por unidade. A receita é 12.000 × 50 = 600.000. Tiro os gastos variáveis das unidades vendidas: 300.000 de fabricação e 60.000 de vendas e administração. Sobra a margem de contribuição de 240.000. Agora tiro todo o fixo do período, 150.000 de fabricação e 50.000 de despesas: o lucro é 40.000."
+},
+{
+"t": "p",
+"text": "Custeio por absorção: os 150.000 de custo fixo de fabricação são divididos pelas unidades produzidas."
+},
+{
+"t": "eq",
+"parts": [
+"Custo unitário = 25 + ",
+{
+"f": [
+"150.000",
+"15.000"
+]
+},
+" = 25 + 10 = 35"
+]
+},
+{
+"t": "p",
+"text": "O custo dos produtos vendidos é 12.000 × 35 = 420.000, e o lucro bruto, 180.000. Tiro as despesas (60.000 variáveis e 50.000 fixas) e chego a 70.000."
+},
+{
+"t": "p",
+"text": "Por que 30.000 a mais na absorção? Porque cada uma das 3.000 unidades que ficaram no estoque levou junto 10 de custo fixo. São 30.000 de custo fixo que não passaram pelo resultado deste período: vão passar quando essas unidades forem vendidas."
+},
+{
+"t": "eq",
+"parts": [
+"70.000 − 40.000 = 30.000 = 3.000 × 10"
+]
+},
+{
+"t": "p",
+"text": "A lição para o gestor: na absorção, produzir para estocar aumenta o lucro do período sem vender uma unidade a mais. Por isso o custeio variável é o preferido para decisões internas."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Pense numa confeitaria que paga 150 de aluguel do forno no mês, assou 15 bolos e vendeu 12. (Números pequenos só para ilustrar.)"
+},
+{
+"t": "bul",
+"items": [
+"No custeio variável, o aluguel inteiro é despesa do mês: pesa todo agora.",
+"Na absorção, cada bolo carrega 10 de aluguel. Os 3 bolos que sobraram na vitrine guardam 30 de aluguel para o mês seguinte. Por isso o lucro do mês parece maior."
+]
+},
+{
+"t": "p",
+"text": "No exercício é a mesma coisa, mil vezes maior: 3.000 unidades no estoque, 10 de custo fixo em cada uma. Diferença de 30.000: lucro de 40.000 no custeio variável e de 70.000 na absorção."
+}
+]
+},
+{
+"code": "II.2",
+"assunto": "Custeio por absorção com rateio tradicional × custeio baseado em atividades (ABC)",
+"resumo": "No ABC, os custos indiretos vão primeiro para as atividades (lotes, testes, setups etc.) e depois para os produtos, conforme o quanto cada um consome de cada direcionador. Isso substitui um rateio único, como a mão de obra direta, e corrige distorções quando os produtos consomem as atividades de forma diferente do volume.",
+"professor": [
+{
+"t": "p",
+"text": "(a) No método tradicional, os 440.000 de custos indiretos são divididos pela mão de obra direta:"
+},
+{
+"t": "eq",
+"parts": [
+"Taxa = ",
+{
+"f": [
+"440.000",
+"240.000"
+]
+},
+" = 1,8333 por real de MOD"
+]
+},
+{
+"t": "p",
+"text": "O Standard tem 174.000 de MOD e recebe 319.000 de indiretos; o Alta qualidade tem 66.000 e recebe 121.000. Somando MOD, materiais e indiretos e dividindo pelas quantidades: 2,06 para o Standard e 3,01 para o Alta qualidade. O Standard é vendido a 1,95: dá prejuízo de 0,11 por unidade, 33.000 no total. É o produto que a empresa achava ruim."
+},
+{
+"t": "p",
+"text": "(b) No ABC, cada atividade ganha o seu preço: custo da atividade dividido pela quantidade total do direcionador. Um lote custa 170.000 ÷ 50 = 3.400; um teste de qualidade, 153.000 ÷ 30 = 5.100; um pedido de embarque, 400; um setup, 1.200; um kit de peças, 128,57. Cada produto paga pelo que consome: 269.771,43 para o Standard e 170.228,57 para o Alta qualidade."
+},
+{
+"t": "p",
+"text": "(c) Somando MOD e materiais e dividindo pelas quantidades: 1,8959 para o Standard e 3,5023 para o Alta qualidade."
+},
+{
+"t": "p",
+"text": "(d) Agora o Standard dá lucro de 16.229 e o Alta qualidade, de 9.771. O total da empresa continua 26.000: só mudou a divisão da conta."
+},
+{
+"t": "p",
+"text": "Por que mudou? O Alta qualidade tem só 100.000 das 400.000 unidades, mas consome 18 dos 30 testes e 15 dos 25 setups. A mão de obra não enxerga isso. O rateio tradicional jogava cerca de 49.229 de custos do Alta qualidade nas costas do Standard. O \"produto com prejuízo\" era efeito do critério de rateio, não da operação."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Quatro amigos vão a um restaurante e decidem dividir a conta pelo número de pratos principais. Só que um deles pediu sozinho o vinho caro e as sobremesas. Quem só comeu o prato acaba pagando parte do vinho."
+},
+{
+"t": "p",
+"text": "O rateio pela mão de obra é essa divisão pelo prato. O ABC é pedir a conta item a item."
+},
+{
+"t": "p",
+"text": "No exercício, o Alta qualidade é quem pede mais testes de qualidade e setups (o vinho). Com a conta item a item, o Standard paga 269.771,43 de indiretos em vez de 319.000 e deixa de dar prejuízo: passa a lucrar 16.229. O Alta qualidade cai de 59.000 para 9.771 de lucro. O total da empresa continua 26.000."
+}
+]
+},
+{
+"code": "III.1",
+"assunto": "Formação do preço de venda com mark-up (multiplicador sobre o custo)",
+"resumo": "Mark-up é o índice aplicado ao custo para chegar ao preço, cobrindo despesas, custo financeiro e lucro definidos como percentuais do preço. Como esses percentuais incidem sobre o preço, o cálculo é feito por divisão: preço = custo ÷ (1 − soma dos percentuais), o que equivale a multiplicar o custo por 1 ÷ (1 − soma).",
+"professor": [
+{
+"t": "p",
+"text": "A armadilha está na expressão \"sobre suas vendas\". Os 12%, 11%, 6% e 1% são pedaços do preço, não do custo."
+},
+{
+"t": "p",
+"text": "Somando, 30% do preço vai para despesas, custo financeiro e lucro. O custo do produto é o que resta: 70% do preço. Se o custo é 70% do preço, o preço é o custo dividido por 0,70, que é o mesmo que multiplicar por 1,4286. Esse é o multiplicador."
+},
+{
+"t": "eq",
+"parts": [
+"Mark-up multiplicador = ",
+{
+"f": [
+"1",
+"1 − 0,30"
+]
+},
+" = 1,4286"
+]
+},
+{
+"t": "eq",
+"parts": [
+"Preço = 200.000 × 1,4286 = 285.714,29"
+]
+},
+{
+"t": "p",
+"text": "Faço sempre a prova: 30% de 285.714,29 são 85.714,29; o que sobra é exatamente 200.000, o custo."
+},
+{
+"t": "p",
+"text": "O erro clássico é fazer 200.000 × 1,30 = 260.000. Calculando os 30% sobre esse preço, dá 78.000, e sobram só 182.000, que não pagam o custo de 200.000."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Pense no preço como uma pizza inteira."
+},
+{
+"t": "bul",
+"items": [
+"12% da pizza fica com as despesas comerciais.",
+"11% com as administrativas.",
+"6% com o banco (custo financeiro).",
+"1% é o seu lucro."
+]
+},
+{
+"t": "p",
+"text": "Sobram 70% da pizza para pagar o custo do produto. Se esses 70% valem 200.000, a pizza inteira vale 200.000 ÷ 0,70 = 285.714,29."
+},
+{
+"t": "p",
+"text": "Dividir por 0,70 é o mesmo que multiplicar por 1,4286: esse é o multiplicador."
+}
+]
+},
+{
+"code": "III.2",
+"assunto": "Preço de venda a partir do retorno desejado sobre o patrimônio líquido (custo-volume-lucro com meta de lucro e imposto de renda)",
+"resumo": "Começa-se pelo lucro que os donos querem, volta-se ao lucro antes do imposto de renda e exige-se que a margem de contribuição total cubra os custos fixos mais esse lucro. Resolvendo a equação para o preço, encontra-se o menor preço que entrega o retorno.",
+"professor": [
+{
+"t": "p",
+"text": "Passo 1, quanto de lucro líquido? O retorno de 25% é sobre o patrimônio do final do período, que já inclui o próprio lucro:"
+},
+{
+"t": "eq",
+"parts": [
+"LL = 0,25 × (1.500.000 + LL)  →  0,75 LL = 375.000  →  LL = 500.000"
+]
+},
+{
+"t": "p",
+"text": "Cuidado com o erro comum de fazer 25% de 1.500.000 = 375.000. Isso seria retorno sobre o patrimônio inicial."
+},
+{
+"t": "p",
+"text": "Passo 2, antes do imposto: com IR de 15%, o lucro antes do IR tem de ser 500.000 ÷ 0,85 = 588.235,29."
+},
+{
+"t": "p",
+"text": "Passo 3, quanto sobra de cada real de preço? O custo variável é 1/4 do preço (0,25) e a comissão, 10% (0,10). Sobram 0,65 do preço: essa é a margem de contribuição unitária."
+},
+{
+"t": "p",
+"text": "Passo 4, a margem total precisa pagar os fixos (105.000 + 50.000 = 155.000) e ainda deixar o lucro antes do IR:"
+},
+{
+"t": "eq",
+"parts": [
+"0,65 × P × 30.000 = 155.000 + 588.235,29  →  P = ",
+{
+"f": [
+"743.235,29",
+"19.500"
+]
+},
+" = 38,1146"
+]
+},
+{
+"t": "p",
+"text": "(b) O mercado paga 37. A margem total cai para 0,65 × 37 × 30.000 = 721.500. Para manter o lucro antes do IR de 588.235,29, os fixos podem ser no máximo 133.264,71, um corte de 21.735,29. Se a fábrica mantiver os 105.000, a meta das despesas administrativas e de vendas passa de 50.000 para 28.264,71."
+},
+{
+"t": "p",
+"text": "Uma premissa a registrar: lemos \"mantidas as demais condições\" como custo variável continuando em 1/4 do preço."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Monte de trás para frente, como quem planeja uma viagem a partir do dinheiro que quer ter na volta:"
+},
+{
+"t": "bul",
+"items": [
+"Os donos querem fechar o ano com 25% de retorno. O patrimônio final fica em 2.000.000, e 25% disso são 500.000 de lucro líquido.",
+"O governo fica com 15%: são necessários 588.235,29 antes do imposto.",
+"Ainda há 155.000 de custos fixos para pagar. As vendas precisam deixar, no total, 743.235,29.",
+"De cada real de preço sobram 65 centavos depois do custo variável e da comissão, e são vendidas 30.000 unidades. Cada real de preço rende, no total, 0,65 × 30.000 = 19.500."
+]
+},
+{
+"t": "p",
+"text": "743.235,29 ÷ 19.500 = 38,11 por unidade. Esse é o menor preço que dá o retorno."
+}
+]
+},
+{
+"code": "IV.1",
+"assunto": "Análise custo-volume-lucro com dois produtos: margem de contribuição, marcação, ponto de equilíbrio, margem de segurança e alavancagem operacional",
+"resumo": "Margem de contribuição é o preço menos os custos e despesas variáveis: o que cada unidade deixa para pagar os fixos e gerar lucro. O ponto de equilíbrio é o volume em que a margem total iguala os fixos. A margem de segurança mostra quanto as vendas podem cair antes do prejuízo, e a alavancagem operacional, quanto o lucro reage a uma variação das vendas. Com mais de um produto, usa-se a margem média ponderada pelo mix.",
+"professor": [
+{
+"t": "p",
+"text": "Começo pelo que cada unidade deixa: A deixa 90 − 70 = 20 e B deixa 140 − 95 = 45. A marcação, como no slide 49, é calculada sobre o custo variável: 20 ÷ 70 = 28,57% e 45 ÷ 95 = 47,37%."
+},
+{
+"t": "p",
+"text": "Com 10.000 unidades no mix 80/20, são 8.000 de A e 2.000 de B. Margem total: 160.000 + 90.000 = 250.000. Tirando os 200.000 de fixos, o lucro é 50.000."
+},
+{
+"t": "p",
+"text": "Para o ponto de equilíbrio, não posso dividir os fixos pela margem de A nem pela de B sozinha, porque a empresa vende um pacote 80/20. A margem média por unidade desse pacote é:"
+},
+{
+"t": "eq",
+"parts": [
+"MCu média = 0,8 × 20 + 0,2 × 45 = 25;   PE = ",
+{
+"f": [
+"200.000",
+"25"
+]
+},
+" = 8.000 unidades"
+]
+},
+{
+"t": "p",
+"text": "Mantido o mix: 6.400 de A e 1.600 de B, o que dá receita de 800.000."
+},
+{
+"t": "p",
+"text": "Margem de segurança: a receita atual é 1.000.000 (8.000 × 90 + 2.000 × 140). Ela pode cair até 800.000 sem prejuízo, ou seja, 200.000, que são 20%."
+},
+{
+"t": "p",
+"text": "Alavancagem operacional: 250.000 ÷ 50.000 = 5. Se as vendas subirem 10%, o lucro sobe 50%. Vale também para baixo. Repare que 5 = 1 ÷ 0,20: alavancagem e margem de segurança são duas faces da mesma conta."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Pense em cada produto como alguém que põe dinheiro num cofrinho a cada venda: cada A põe 20, cada B põe 45. O cofre precisa juntar 200.000 para pagar as contas fixas. O que passar disso é lucro."
+},
+{
+"t": "p",
+"text": "De cada 10 unidades vendidas, 8 são A e 2 são B. Esse combo de 10 põe 8 × 20 + 2 × 45 = 250 no cofre, ou 25 por unidade."
+},
+{
+"t": "p",
+"text": "Para juntar 200.000: 200.000 ÷ 25 = 8.000 unidades. Hoje se vendem 10.000, ou seja, 2.000 unidades (20%) acima do ponto de empate. Essa folga é a margem de segurança."
+},
+{
+"t": "p",
+"text": "Como o lucro (50.000) é pequeno perto do que entra no cofre (250.000), qualquer variação nas vendas mexe muito no lucro: 5 vezes mais, em percentual."
+}
+]
+},
+{
+"code": "IV.2",
+"assunto": "Ponto de equilíbrio contábil com vários produtos e mix constante",
+"resumo": "O ponto de equilíbrio contábil é o volume em que a margem de contribuição total cobre exatamente os custos e despesas fixos (lucro zero). Com vários produtos e o mix mantido, divide-se o total de fixos pela margem média ponderada e reparte-se o resultado conforme o mix.",
+"professor": [
+{
+"t": "p",
+"text": "Passo 1, margem de cada produto: A deixa 5 − 3 = 2, B deixa 6 − 2 = 4 e C deixa 7 − 4 = 3."
+},
+{
+"t": "p",
+"text": "Passo 2, o mix vem das vendas esperadas: 100.000 + 150.000 + 250.000 = 500.000. A é 20%, B é 30% e C é 50%."
+},
+{
+"t": "p",
+"text": "Passo 3, margem média ponderada e ponto de equilíbrio:"
+},
+{
+"t": "eq",
+"parts": [
+"MCu média = 0,2 × 2 + 0,3 × 4 + 0,5 × 3 = 3,10;   PE = ",
+{
+"f": [
+"1.240.000",
+"3,10"
+]
+},
+" = 400.000 unidades"
+]
+},
+{
+"t": "p",
+"text": "Passo 4, repartir pelo mix: A 80.000, B 120.000 e C 200.000. Em valor, multiplico pelos preços: 400.000, 720.000 e 1.400.000, total de 2.520.000."
+},
+{
+"t": "p",
+"text": "Passo 5, a prova: 80.000 × 2 + 120.000 × 4 + 200.000 × 3 = 1.240.000, exatamente os fixos."
+},
+{
+"t": "p",
+"text": "Por que não calcular um ponto de equilíbrio por produto e somar? Porque os fixos são comuns: não pertencem a um produto. O que amarra tudo é a proporção em que os produtos são vendidos."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Imagine que a empresa vende cestas sempre com a mesma composição: em cada 10 produtos, 2 são A, 3 são B e 5 são C."
+},
+{
+"t": "p",
+"text": "Uma cesta de 10 deixa 2 × 2 + 3 × 4 + 5 × 3 = 31 de margem, ou seja, 3,10 por produto."
+},
+{
+"t": "p",
+"text": "Para pagar 1.240.000 de fixos, são 1.240.000 ÷ 3,10 = 400.000 produtos, ou 40.000 cestas."
+},
+{
+"t": "p",
+"text": "Desmontando as cestas: 80.000 de A, 120.000 de B e 200.000 de C. Em reais: 400.000, 720.000 e 1.400.000."
+}
+]
+},
+{
+"code": "V.1",
+"assunto": "Decisões com margem de contribuição: ordem de prioridade sem restrição de produção ou de mercado",
+"resumo": "Sem limite de produção ou de mercado, cada unidade vendida acrescenta ao lucro a sua margem de contribuição. Os custos fixos rateados não mudam a decisão, porque existem com ou sem o produto. Todo produto com margem positiva deve ser mantido, e a prioridade vai para a maior margem unitária.",
+"professor": [
+{
+"t": "p",
+"text": "Primeiro, tiro da frente o que não interessa para a decisão: os custos indiretos fixos (2.208.000 + 552.000 + 414.000 + 276.000 = 3.450.000) e o rateio pela mão de obra. Eles serão pagos de qualquer forma, produza-se o que for."
+},
+{
+"t": "p",
+"text": "Depois, a pergunta certa: cada unidade vendida acrescenta quanto ao resultado? É a margem de contribuição, preço menos custo variável total:"
+},
+{
+"t": "bul",
+"items": [
+"A: 2.760 − 2.070 = 690",
+"B: 2.484 − 1.725 = 759",
+"C: 4.830 − 4.002 = 828",
+"D: 1.656 − 1.380 = 276"
+]
+},
+{
+"t": "p",
+"text": "Todas são positivas, então nenhum produto deve ser cortado. A ordem de prioridade é C, B, A e D."
+},
+{
+"t": "p",
+"text": "Um ponto para conferir com os professores: se o critério fosse a margem percentual, a ordem viraria B, A, C e D. Sem restrição nenhuma, o que soma reais ao lucro é a margem em reais por unidade, e o slide 52 fala em \"maior margem de contribuição\". O \"$2.208.00\" do enunciado é erro de digitação de 2.208.000, e não muda nada, porque fixo não entra na margem."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Pense que cada produto é um vendedor que entrega um envelope de dinheiro a cada venda. O aluguel e os salários indiretos (3.450.000) são pagos de qualquer jeito. A pergunta é só: quanto dinheiro novo cada envelope traz?"
+},
+{
+"t": "p",
+"text": "C traz 828, B traz 759, A traz 690 e D traz 276. Todos trazem dinheiro, então vale vender todos. Se for preciso escolher por onde começar, vai-se pelo envelope mais gordo: C, depois B, A e D."
+}
+]
+},
+{
+"code": "V.2",
+"assunto": "Decisão com fator limitante (teoria das restrições): margem de contribuição por unidade do recurso escasso",
+"resumo": "Quando falta um recurso, o critério deixa de ser a margem por unidade de produto e passa a ser a margem de contribuição por unidade do recurso escasso. Prioriza-se o produto que gera mais margem por unidade do recurso, respeitando a demanda de cada um.",
+"professor": [
+{
+"t": "p",
+"text": "Primeiro, a margem unitária correta. A despesa de venda de 10% é variável e precisa entrar. O \"custo fixo unitário\" da tabela é rateio e fica de fora."
+},
+{
+"t": "bul",
+"items": [
+"X: 1.200 − 600 − 120 = 480",
+"Y: 1.500 − 745 − 150 = 605",
+"Z: 1.050 − 450 − 105 = 495"
+]
+},
+{
+"t": "p",
+"text": "Agora, quem manda é o componente A: só há 640 unidades. Divido cada margem pelo consumo de A: X 480 ÷ 8 = 60; Y 605 ÷ 10 = 60,50; Z 495 ÷ 8 = 61,875. A ordem é Z, Y, X, e note que ela seria diferente se eu olhasse só a margem por produto (aí Y viria primeiro)."
+},
+{
+"t": "p",
+"text": "Aplicando a ordem até a demanda de 30 de cada: Z usa 240 de A (sobram 400), Y usa 300 (sobram 100) e X fica com o resto, 12 unidades, que usam 96. Margem de 38.760, mas sobram 4 unidades de A paradas, porque cada X precisa de 8."
+},
+{
+"t": "p",
+"text": "Refinamento: X e Y estão quase empatados por unidade de A. Trocando 2 Y por 3 X, libero 20 unidades de A; com as 4 paradas, completo as 24 que os 3 X pedem. Ganho: −2 × 605 + 3 × 480 = +230."
+},
+{
+"t": "eq",
+"parts": [
+"Z 30, Y 28 e X 15:   MC = 38.990;   lucro = 38.990 − 15.000 = 23.990"
+]
+},
+{
+"t": "p",
+"text": "Se a prova esperar só a aplicação do critério dos slides, a resposta é Z 30, Y 30 e X 12. O ajuste fino mostra que dá para ganhar um pouco mais com quantidades inteiras."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Pense num ônibus com 640 lugares e três tipos de passageiro: cada X ocupa 8 lugares e paga 480; cada Y ocupa 10 e paga 605; cada Z ocupa 8 e paga 495."
+},
+{
+"t": "p",
+"text": "O que importa é quanto cada um paga por lugar ocupado: Z paga 61,875, Y paga 60,50 e X paga 60. Embarcam primeiro os Z (até 30), depois os Y (até 30) e completa-se com X."
+},
+{
+"t": "p",
+"text": "Sobram 4 lugares vazios, onde nenhum X cabe. Trocando 2 Y por 3 X, o ônibus lota e arrecada 230 a mais: 38.990 de margem e 23.990 de lucro."
+}
+]
+},
+{
+"code": "V.3",
+"assunto": "Pedido especial com capacidade ociosa (análise incremental)",
+"resumo": "Para aceitar ou recusar um pedido especial, compara-se só o que muda: a receita a mais contra os custos a mais. Custos fixos que continuam iguais não entram. Havendo capacidade ociosa, qualquer preço acima do custo variável aumenta o lucro, desde que o pedido não prejudique as vendas normais.",
+"professor": [
+{
+"t": "p",
+"text": "O cliente oferece 1,00 e o custo da bola \"é\" 1,20. Parece prejuízo, mas o 1,20 é um custo médio: mistura 0,40 de custo variável com custo fixo dividido pelas 400.000 bolas. Esse fixo já é pago hoje, com ou sem o pedido."
+},
+{
+"t": "p",
+"text": "Então pergunto: o que muda se eu aceitar?"
+},
+{
+"t": "bul",
+"items": [
+"Entram 300.000 de receita (300.000 bolas × 1,00).",
+"Saem 120.000 de custo variável (300.000 × 0,40).",
+"O custo fixo não muda: há 600.000 bolas de capacidade ociosa, sobra espaço para as 300.000."
+]
+},
+{
+"t": "eq",
+"parts": [
+"Resultado incremental = 300.000 − 120.000 = 180.000 por mês"
+]
+},
+{
+"t": "p",
+"text": "A tabela do enunciado não fecha (160.000 + 120.000 não dá 480.000), mas isso não muda a decisão: o fixo é o mesmo com ou sem o pedido. Nas duas leituras, o lucro sobe 180.000."
+},
+{
+"t": "p",
+"text": "Condições para a conclusão valer: o fixo não aumenta com a produção extra, a venda sem marca no exterior não tira vendas internas a 2,50 e não há custos de exportação que o enunciado não deu."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Você já paga seguro e IPVA do carro, que são fixos. Um vizinho que trabalha no seu caminho oferece pagar a gasolina e mais um extra para ir com você."
+},
+{
+"t": "p",
+"text": "Não faz sentido comparar o que ele paga com o custo total por quilômetro do carro, que inclui seguro e IPVA, porque esses você paga de qualquer jeito. Compare com o que muda: a gasolina."
+},
+{
+"t": "p",
+"text": "No exercício, cada bola extra custa só 0,40 a mais e o cliente paga 1,00. Sobram 0,60 por bola, e 300.000 bolas rendem 180.000 por mês. E a fábrica tem espaço sobrando para isso."
+}
+]
+},
+{
+"code": "V.4",
+"assunto": "Descontinuar uma linha de produtos: custos evitáveis × custos comuns",
+"resumo": "Uma linha só deve ser eliminada se o que se economiza com ela (custos evitáveis) for maior que a margem de contribuição que se perde. Custos comuns rateados não desaparecem: passam a pesar sobre as outras linhas.",
+"professor": [
+{
+"t": "p",
+"text": "A linha C mostra prejuízo de 8.000. Mas olho por dentro dos 28.000 de despesas fixas de C:"
+},
+{
+"t": "bul",
+"items": [
+"Evitáveis, somem se C fechar: salários 8.000, propaganda 6.500 e seguros 500, total de 15.000.",
+"Comuns, continuam de qualquer jeito: depreciação 8.000 e aluguéis 5.000, total de 13.000."
+]
+},
+{
+"t": "p",
+"text": "Se fechar C, perco a margem de contribuição de 20.000 e economizo só os 15.000 evitáveis. Fico 5.000 pior:"
+},
+{
+"t": "eq",
+"parts": [
+"Lucro sem C = 20.000 − (20.000 − 15.000) = 15.000"
+]
+},
+{
+"t": "p",
+"text": "A margem direta de C, depois dos seus fixos próprios, é de 5.000: é com isso que ela ajuda a pagar o prédio e os equipamentos comuns. Os 13.000 de depreciação e aluguel atribuídos a ela não somem; passariam para A e B."
+},
+{
+"t": "p",
+"text": "Antes de bater o martelo, o slide 55 manda olhar duas coisas que o enunciado não dá: se o espaço liberado por C teria um uso mais rentável e se C ajuda a vender A e B."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Pense num shopping com três lojas da mesma dona. A loja C fatura pouco e, depois de pagar a parte dela do aluguel do shopping, fica no vermelho em 8.000."
+},
+{
+"t": "p",
+"text": "Se a loja C fechar, o aluguel do shopping (os 13.000 que eram dela) não some: vai para as lojas A e B. O que some é só o que é dela: funcionários, propaganda e seguro, 15.000. Mas some também o dinheiro que ela trazia, 20.000 de margem."
+},
+{
+"t": "p",
+"text": "Perde-se 20.000 para economizar 15.000: a dona fica 5.000 mais pobre. O lucro total cairia de 20.000 para 15.000. Por isso, não fechar."
+}
+]
+},
+{
+"code": "V.5",
+"assunto": "Custo perdido (sunk cost) e análise diferencial: sucatear ou recondicionar",
+"resumo": "Gastos que já aconteceram e não podem ser recuperados não mudam com a decisão e não devem entrar nela. Comparam-se só as receitas e os gastos futuros de cada alternativa.",
+"professor": [
+{
+"t": "p",
+"text": "Os 80.000 gastos para fabricar as TVs doem, mas já foram embora e não voltam, seja qual for a escolha. São custo perdido."
+},
+{
+"t": "p",
+"text": "Então olho só para frente:"
+},
+{
+"t": "bul",
+"items": [
+"Sucatear: entram 30.000.",
+"Recondicionar: entram 100.000 e saem 60.000 de conserto, sobram 40.000."
+]
+},
+{
+"t": "p",
+"text": "Recondicionar rende 10.000 a mais."
+},
+{
+"t": "p",
+"text": "Se alguém insistir em pôr os 80.000 na conta, as duas alternativas ficam negativas (−50.000 sucateando e −40.000 recondicionando), mas a diferença continua 10.000. É a prova de que o custo perdido não interfere na escolha."
+},
+{
+"t": "p",
+"text": "Pressupostos: o conserto não ocupa capacidade da produção normal e as TVs recondicionadas não tiram vendas das novas."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Você comprou um ingresso de cinema e, no dia, chove e você prefere ficar em casa. Vá ou não vá, o dinheiro do ingresso não volta. A decisão tem de olhar só para o que vem pela frente."
+},
+{
+"t": "p",
+"text": "Com as TVs é igual: os 80.000 são o ingresso já pago. Daqui para frente, vender como sucata põe 30.000 no caixa. Consertar custa 60.000 e permite vender por 100.000, sobrando 40.000. Consertar rende 10.000 a mais."
+}
+]
+},
+{
+"code": "V.6",
+"assunto": "Fazer ou comprar: custos evitáveis",
+"resumo": "Na decisão entre fabricar e comprar de terceiros, compara-se o preço de compra com os custos que deixariam de existir se a empresa parasse de fabricar. Custos que continuam, como a mão de obra que não pode ser realocada, não são economizados e não entram na comparação.",
+"professor": [
+{
+"t": "p",
+"text": "A conta apressada é: fabricar custa 21, comprar custa 19, então compro. Mas a pergunta certa é outra: se eu comprar, deixo de pagar os 21 por unidade?"
+},
+{
+"t": "bul",
+"items": [
+"Material, 12: sim, deixo de comprar.",
+"Custos indiretos variáveis, 2: sim, somem.",
+"Mão de obra direta, 7: só pela metade. Apenas 50% dela pode ir para outras peças; a outra metade continua sendo paga."
+]
+},
+{
+"t": "eq",
+"parts": [
+"Custo evitável = 12 + 2 + 50% × 7 = 17,50  <  19,00"
+]
+},
+{
+"t": "p",
+"text": "Fabricar sai mais barato. No ano, com 10.000 peças: fabricar custa 210.000; comprar custa 190.000 da compra mais 35.000 da mão de obra que fica parada, 225.000. Fabricar economiza 15.000."
+},
+{
+"t": "p",
+"text": "Na vida real, entram também qualidade, prazo e dependência do fornecedor, que o enunciado não deu."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Cozinhar em casa custa 21 por refeição: 12 de ingredientes, 2 de gás e 7 de parte do salário da cozinheira. A marmita pronta custa 19. Parece melhor comprar."
+},
+{
+"t": "p",
+"text": "Só que, se você parar de cozinhar, a cozinheira continua recebendo metade do salário, porque só em metade do tempo ela tem outras tarefas. Na prática, você só deixa de gastar 12 + 2 + 3,50 = 17,50."
+},
+{
+"t": "p",
+"text": "Comprar por 19 sai mais caro. Em 10.000 refeições por ano, cozinhar economiza 15.000."
+}
+]
+},
+{
+"code": "V.7",
+"assunto": "Substituição de equipamento: custo perdido e fluxos futuros",
+"resumo": "O valor contábil do equipamento atual é custo perdido: já foi gasto. O que importa são os fluxos futuros, ou seja, o investimento líquido (preço do novo menos a venda do usado) comparado à economia de operação. O ideal é considerar também o valor do dinheiro no tempo.",
+"professor": [
+{
+"t": "p",
+"text": "Primeiro, ignoro o valor contábil do equipamento atual, 40.000 − 10.000 = 30.000. Esse dinheiro já saiu. Vender por 8.000 algo que \"vale\" 30.000 nos livros dá um prejuízo contábil, mas isso não é motivo para manter: o que conta é o caixa daqui para frente."
+},
+{
+"t": "p",
+"text": "O que muda se eu trocar:"
+},
+{
+"t": "eq",
+"parts": [
+"Investimento líquido = 60.000 − 8.000 = 52.000;   economia = 36.000 − 21.000 = 15.000 por ano"
+]
+},
+{
+"t": "p",
+"text": "Em 5 anos, a economia soma 75.000 contra 52.000 de investimento: sobram 23.000. Pela comparação total, manter custa 180.000 e trocar custa 157.000."
+},
+{
+"t": "p",
+"text": "Com o valor do dinheiro no tempo, a troca rende cerca de 13,6% ao ano (taxa interna de retorno). Ela só compensa se o custo do capital da empresa for menor que isso. Imposto de renda e valor residual do novo não foram dados."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Seu carro velho gasta muito combustível. Ele custou caro no passado, mas isso não volta."
+},
+{
+"t": "p",
+"text": "Hoje: vender o velho rende 8.000 e um carro novo custa 60.000, então você desembolsa 52.000. Em troca, o novo gasta 15.000 a menos por ano. Em 5 anos, são 75.000 de economia contra 52.000 investidos: sobram 23.000."
+},
+{
+"t": "p",
+"text": "Só não compensa se esse dinheiro renderia mais de 13,6% ao ano em outro lugar."
+}
+]
+},
+{
+"code": "VI.1",
+"assunto": "Contabilidade divisional: preço de transferência e retorno sobre o ativo",
+"resumo": "Preço de transferência é o valor pelo qual uma divisão \"vende\" a outra dentro da mesma empresa. Ele não muda o lucro consolidado, mas muda como o lucro aparece em cada divisão e, portanto, como os gestores são avaliados. Retorno sobre o ativo = resultado da divisão ÷ ativos da divisão.",
+"professor": [
+{
+"t": "p",
+"text": "(a) Transferência a custo. O custo da Divisão A é 4.000 + 4.500 = 8.500 para 8.000 unidades (1,0625 cada). A \"vende\" a B por exatamente 8.500: resultado zero e retorno de 0%. B fatura 1.600 × 22 = 35.200, paga 8.500 a A, 16.000 de variáveis e 10.000 de fixos: sobram 700, retorno de 700 ÷ 4.000 = 17,5%."
+},
+{
+"t": "p",
+"text": "(b) No consolidado, a transferência se cancela (é a empresa vendendo para ela mesma): 35.200 − 20.000 − 14.500 = 700, com ativos de 6.000, retorno de 11,67%."
+},
+{
+"t": "p",
+"text": "(c) Transferência a mercado, 1,03. A recebe 8.240: prejuízo de 260, retorno de −13%. B paga menos: lucro de 960, retorno de 24%. O consolidado continua 700."
+},
+{
+"t": "p",
+"text": "O que isso ensina: a custo, A nunca ganha nada e não tem incentivo a ser eficiente. A mercado, fica visível que A produz mais caro (1,0625) do que o mercado vende (1,03), em parte porque opera a 80% da capacidade e dilui menos o custo fixo."
+},
+{
+"t": "p",
+"text": "(d) B compra fora 8.000 × 1,03 = 8.240. A vende 95% da produção, 7.600 unidades, a 1,07 = 8.132, com custo variável de 0,50 por unidade (3.800) e os mesmos 4.500 de fixos: A fica com −168. B continua com 960. Consolidado: 792, retorno de 13,20%."
+},
+{
+"t": "eq",
+"parts": [
+"Ganho = 8.132 − 8.240 + 200 de custo variável evitado = +92"
+]
+},
+{
+"t": "p",
+"text": "Sim, a empresa deveria optar pela alternativa, mas o ganho é pequeno: 92 por ano."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Pense em dois irmãos na mesma casa: o mais velho faz massa de pizza e o mais novo monta e vende as pizzas."
+},
+{
+"t": "p",
+"text": "Quanto o mais novo \"paga\" pela massa é só um acerto entre os dois: o dinheiro da família (o consolidado, 700) não muda. O que muda é quem parece bom gestor."
+},
+{
+"t": "bul",
+"items": [
+"Se o preço for o custo, o irmão da massa nunca ganha nada: 0%.",
+"Se for o preço da padaria da esquina, 1,03, ele aparece com prejuízo de 260, porque a massa dele sai mais cara (1,0625) que a da padaria."
+]
+},
+{
+"t": "p",
+"text": "Na letra (d), o mais novo compra a massa na padaria e o mais velho vende 95% da produção para outros a 1,07. A família ganha 92 a mais: 792 contra 700."
+}
+]
+},
+{
+"code": "VII.1",
+"assunto": "Custo-padrão: padrão físico de matéria-prima com perdas e refugo",
+"resumo": "O custo-padrão define quanto se deveria consumir de cada insumo por unidade de produto. No padrão de quantidade entram as perdas normais do processo e o refugo, calculados de trás para frente a partir do produto bom, porque cada perda incide sobre uma base diferente.",
+"professor": [
+{
+"t": "p",
+"text": "O cuidado aqui é que as duas perdas incidem sobre bases diferentes. Por isso começo pelo fim: quero 1 kg bom, pronto para venda."
+},
+{
+"t": "p",
+"text": "O refugo é de 2% do produto acabado, então o produto bom é 98% do acabado:"
+},
+{
+"t": "eq",
+"parts": [
+"Produto acabado = ",
+{
+"f": [
+"1",
+"0,98"
+]
+},
+" = 1,020408 kg"
+]
+},
+{
+"t": "p",
+"text": "A perda no processo é de 6% do que entra, então a saída é 94% da entrada:"
+},
+{
+"t": "eq",
+"parts": [
+"Entrada = ",
+{
+"f": [
+"1,020408",
+"0,94"
+]
+},
+" = 1,085541 kg   →   MP1 = MP2 = 0,542770 kg"
+]
+},
+{
+"t": "p",
+"text": "O erro comum é somar 6% + 2% = 8% e dizer 1,08 kg. Isso dá menos material do que o necessário, porque as perdas se aplicam a bases diferentes e uma acontece depois da outra."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Pense em fazer suco: de cada litro de fruta espremida, 6% vai embora no bagaço. Depois, 2% do suco pronto derrama no envase."
+},
+{
+"t": "p",
+"text": "Para encher uma garrafa de 1 litro, você precisa ter 1 ÷ 0,98 = 1,0204 litro de suco pronto. E, para ter esse suco, precisa espremer 1,0204 ÷ 0,94 = 1,0855 litro de fruta."
+},
+{
+"t": "p",
+"text": "Como a receita usa partes iguais de duas frutas, metade de cada: 0,5428."
+}
+]
+},
+{
+"code": "VII.2",
+"assunto": "Custo-padrão de matéria-prima: o que entra no custo de aquisição",
+"resumo": "O custo do material é o preço à vista, sem os impostos recuperáveis (o ICMS, para empresa contribuinte), mais os gastos para trazê-lo até a fábrica (frete e seguro). Os juros embutidos numa compra a prazo são despesa financeira, não custo do material.",
+"professor": [
+{
+"t": "p",
+"text": "Parto do preço da nota e limpo o que não é custo do material:"
+},
+{
+"t": "bul",
+"items": [
+"Tiro o ICMS de 15%: a empresa recupera esse imposto como crédito. MP1: 0,20 × 0,85 = 0,17.",
+"Tiro os juros de 2% embutidos no prazo de 30 dias: é custo do dinheiro, não do material. MP1: 0,17 ÷ 1,02 = 0,1667.",
+"Somo frete e seguro, que fazem parte de trazer o material: 20 por tonelada são 0,02 por kg. MP1: 0,186667."
+]
+},
+{
+"t": "p",
+"text": "Mesma conta para MP2: 0,26 × 0,85 = 0,221; ÷ 1,02 = 0,2167; + 0,02 = 0,236667."
+},
+{
+"t": "p",
+"text": "Agora uso o padrão de quantidade do VII.1, 0,542770 kg de cada matéria-prima por kg de produto:"
+},
+{
+"t": "eq",
+"parts": [
+"0,542770 × 0,186667 + 0,542770 × 0,236667 = 0,101317 + 0,128456 = 0,229773"
+]
+},
+{
+"t": "p",
+"text": "Custo-padrão de material: cerca de 0,2298 por kg de produto final. A ordem entre tirar o ICMS e tirar os juros não muda o resultado."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Pense que você compra arroz para revender. O governo devolve, em crédito, o ICMS que veio na nota: esse imposto não é custo seu. E se você pagou mais caro só porque comprou a prazo, esse extra é juro, não arroz. Mas o frete para trazer o arroz é custo do arroz."
+},
+{
+"t": "p",
+"text": "A regra é: preço da nota, menos ICMS, menos juros, mais frete. Dá 0,1867 por kg de MP1 e 0,2367 por kg de MP2."
+},
+{
+"t": "p",
+"text": "Como 1 kg de produto pede 0,5428 kg de cada matéria-prima, o material custa 0,2298 por kg de produto."
+}
+]
+},
+{
+"code": "VII.3",
+"assunto": "Custo-padrão de mão de obra: padrão de horas",
+"resumo": "O padrão de horas define quanto tempo de mão de obra se deve gastar por unidade de produto. No padrão corrente entram as ineficiências normais, como paradas e retrabalho; no padrão ideal, só o tempo produtivo.",
+"professor": [
+{
+"t": "p",
+"text": "Uma tonelada exige um dia de trabalho de 10 pessoas, 8,5 horas cada: 85 horas pagas."
+},
+{
+"t": "eq",
+"parts": [
+"Horas por kg = ",
+{
+"f": [
+"10 × 8,5",
+"1.000"
+]
+},
+" = 0,085 h/kg"
+]
+},
+{
+"t": "p",
+"text": "E as paradas de 14% e o retrabalho de 4%? O enunciado diz que acontecem ao longo do dia, então já estão dentro dessas 85 horas. Das 85, 82% são produção de verdade: 69,70 horas por tonelada, ou 0,0697 hora por kg."
+},
+{
+"t": "p",
+"text": "No custo-padrão corrente (slide 59), as ineficiências normais entram no padrão: 0,085 h/kg. No padrão ideal, só as horas produtivas: 0,0697 h/kg."
+},
+{
+"t": "p",
+"text": "Se a leitura fosse outra, com o dia inteiro produtivo e os 18% vindo por cima, o padrão seria 0,1037 h/kg. A leitura adotada segue o texto, que fala em percentuais \"ao dia\"."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Uma equipe de 10 pessoas trabalha um dia inteiro, 8,5 horas cada, para fazer 1 tonelada. São 85 horas de trabalho pagas para 1.000 kg: 0,085 hora por kg, cerca de 5 minutos."
+},
+{
+"t": "p",
+"text": "Dentro desse dia já estão o cafezinho, a manutenção e o retrabalho. Das 85 horas, 69,70 são produção de verdade."
+}
+]
+},
+{
+"code": "VII.4",
+"assunto": "Custo-padrão de mão de obra: valor da hora com encargos e benefícios",
+"resumo": "O custo de uma hora de trabalho inclui o salário, os encargos sociais e os benefícios. Multiplicado pelo padrão de horas por unidade, dá o custo-padrão de mão de obra direta por unidade.",
+"professor": [
+{
+"t": "p",
+"text": "Primeiro, quanto custa uma hora de trabalho para a empresa: 4,00 de salário, mais 70% de encargos (2,80), mais 20% de benefícios (0,80)."
+},
+{
+"t": "eq",
+"parts": [
+"Custo por hora = 4,00 × (1 + 0,70 + 0,20) = 7,60"
+]
+},
+{
+"t": "p",
+"text": "Atenção: os 20% de benefícios incidem sobre o salário, não sobre salário mais encargos. Por isso somo 0,70 + 0,20. Se eu multiplicasse 1,70 × 1,20, chegaria a 8,16 por hora, o que estaria errado."
+},
+{
+"t": "p",
+"text": "Depois, multiplico pelo padrão de horas do VII.3:"
+},
+{
+"t": "eq",
+"parts": [
+"Custo-padrão de MOD = 0,085 h/kg × 7,60 = 0,646 por kg"
+]
+},
+{
+"t": "p",
+"text": "Somando com o material do VII.2, o custo-padrão de material e mão de obra direta fica em 0,8758 por kg, ainda sem os custos indiretos, que não foram dados."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Cada hora de um funcionário custa à empresa mais que o salário: 4,00 de salário, 2,80 de encargos e 0,80 de benefícios, total de 7,60."
+},
+{
+"t": "p",
+"text": "Funciona como uma corrida de táxi: o preço por hora (7,60) vezes o tempo da corrida. Cada kg leva 0,085 hora, então custa 0,085 × 7,60 = 0,646 de mão de obra."
+}
+]
+},
+{
+"code": "VII.5",
+"assunto": "Análise das variações: custo-padrão × custo real",
+"resumo": "Compara-se o custo-padrão com o real e separa-se a diferença em variação de preço (pagou-se mais ou menos por unidade de insumo) e variação de quantidade (usou-se mais ou menos insumo). Pela convenção dos slides, a variação é favorável (F) quando o real fica abaixo do padrão. A análise aponta onde agir e quem responde por cada desvio, como compras ou produção.",
+"professor": [
+{
+"t": "p",
+"text": "Uso as duas fórmulas do slide 61 em cada item. Resultado positivo é favorável (F); negativo, desfavorável (D)."
+},
+{
+"t": "eq",
+"parts": [
+"Variação de preço = (CP − CR) × QR;   Variação de quantidade = (QP − QR) × CP"
+]
+},
+{
+"t": "bul",
+"items": [
+"Material A: preço (96,65 − 101,65) × 4.260 = 21.300 D; quantidade (4.280 − 4.260) × 96,65 = 1.933 F; total 19.367 D. Compras pagou caro, produção economizou um pouco.",
+"Material B: preço igual ao padrão; quantidade (1.961.300 − 2.000.000) × 0,18 = 6.966 D. Usou-se mais material que o previsto.",
+"Mão de obra: taxa (3,80 − 3,81) × 208.800 = 2.088 D; eficiência (213.960 − 208.800) × 3,80 = 19.608 F; total 17.520 F.",
+"Custos indiretos variáveis: taxa (0,60 − 0,70) × 208.800 = 20.880 D; eficiência 5.160 horas × 0,60 = 3.096 F; total 17.784 D.",
+"Custos indiretos fixos: preço (225,00 − 223,60) × 3.600 = 5.040 F; volume (3.566 − 3.600) × 225 = 7.650 D; total 2.610 D."
+]
+},
+{
+"t": "p",
+"text": "Somando tudo: padrão de 2.510.470 contra real de 2.539.677, variação total de 29.207 D."
+},
+{
+"t": "p",
+"text": "A leitura gerencial é o que vale na prova e na empresa: os grandes problemas foram o preço do Material A (21.300), a taxa dos custos indiretos variáveis (20.880) e o volume dos fixos (7.650). O destaque positivo foi a mão de obra, que trabalhou 5.160 horas a menos que o padrão (19.608 de economia)."
+},
+{
+"t": "p",
+"text": "Sobre os fixos, há mais de uma convenção nos livros. Seguimos os slides 61 e 62; vale confirmar com os professores a leitura que esperam."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Pense no orçamento de um churrasco. Você planejou comprar 4 kg de carne a 50 o quilo, total de 200. Comprou 3,8 kg a 55, total de 209. Gastou 9 a mais. Por quê? (Números só para ilustrar.)"
+},
+{
+"t": "bul",
+"items": [
+"Pagou 5 a mais por quilo nos 3,8 kg comprados: 19 a mais. É a variação de preço, culpa do preço.",
+"Comprou 0,2 kg a menos que o planejado: 10 a menos. É a variação de quantidade, mérito do consumo."
+]
+},
+{
+"t": "p",
+"text": "19 − 10 = 9. A análise de variações faz isso com cada item de custo."
+},
+{
+"t": "p",
+"text": "No exercício, os vilões foram o preço do Material A (21.300 a mais), a taxa dos custos indiretos variáveis (20.880) e o volume dos fixos (7.650). O herói foi a mão de obra, com 5.160 horas a menos (19.608 de economia). No saldo, gastou-se 29.207 acima do padrão."
+}
+]
+}
+]

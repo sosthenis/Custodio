@@ -5,7 +5,7 @@
     compPdf: 'assets/Exercicios_Complementares_CGC_2026-2.pdf', compDocx: 'assets/Exercicios_Complementares_CGC_2026-2.docx',
     gabPdf: 'assets/Gabarito_Exercicios_Complementares_CGC_2026-2.pdf', gabDocx: 'assets/Gabarito_Exercicios_Complementares_CGC_2026-2.docx',
     sprites: ['assets/slides0.jpg', 'assets/slides1.jpg', 'assets/slides2.jpg', 'assets/slides3.jpg', 'assets/slides4.jpg', 'assets/slides5.jpg', 'assets/slides6.jpg', 'assets/slides7.jpg', 'assets/slides8.jpg'] };
-  CU.state = { tab: 'inicio', ex: 'I.1', exLast: { lista: 'I.1', comp: 'C-I.1' }, study: false, msg: null, slide: 1, teoDoc: null, sol: null, seen: {}, imp: null, art: 'antes', solNova: null };
+  CU.state = { tab: 'inicio', ex: 'I.1', exLast: { lista: 'I.1', comp: 'C-I.1' }, msg: null, slide: 1, teoDoc: null, sol: null, seen: {}, imp: null, art: 'antes', solNova: null };
   try { const s = JSON.parse(localStorage.getItem('custodio-seen') || '{}'); if (s && typeof s === 'object') CU.state.seen = s; } catch (e) { /* sem armazenamento local */ }
 
   // ---------- utilidades
@@ -186,7 +186,7 @@
   dash.draw('blocos-inicio', (el) => {
     const L = CU.parse('lista'), R = CU.byCode('resolucoes'), P = CU.progresso();
     if (L.status !== 'ok') { el.innerHTML = `<p class="cu-foot">${CU.statusMsg(L.status, 'a lista')}</p>`; return; }
-    el.innerHTML = CU.BLOCOS.map(([b, nome]) => { const xs = L.rows.filter((r) => r.bloco === b); return `<section class="cu-blk"><h3>${b} · ${CU.esc(nome)} <small>${xs.length} ${xs.length > 1 ? 'questões' : 'questão'}</small></h3><div class="cu-xgrid">${xs.map((r) => { const rr = R[r.code] || {}; return `<button type="button" class="cu-xc" data-go="${CU.esc(r.code)}"><span class="r1"><span class="cu-cd">${CU.esc(r.code)}</span>${rr.confirmar ? '<span class="cu-chip warn">confirmar</span>' : ''}<span class="cu-dot ${P[r.code] ? 'done' : CU.state.seen[r.code] ? 'seen' : ''}"></span></span><span class="tt">${CU.esc(r.titulo)}</span><span class="ka">${CU.state.study ? 'resposta oculta no modo estudo' : CU.esc(rr.curta || '')}</span></button>`; }).join('')}</div></section>`; }).join('');
+    el.innerHTML = CU.BLOCOS.map(([b, nome]) => { const xs = L.rows.filter((r) => r.bloco === b); return `<section class="cu-blk"><h3>${b} · ${CU.esc(nome)} <small>${xs.length} ${xs.length > 1 ? 'questões' : 'questão'}</small></h3><div class="cu-xgrid">${xs.map((r) => { const rr = R[r.code] || {}; return `<button type="button" class="cu-xc" data-go="${CU.esc(r.code)}"><span class="r1"><span class="cu-cd">${CU.esc(r.code)}</span>${rr.confirmar ? '<span class="cu-chip warn">confirmar</span>' : ''}<span class="cu-dot ${P[r.code] ? 'done' : CU.state.seen[r.code] ? 'seen' : ''}"></span></span><span class="tt">${CU.esc(r.titulo)}</span><span class="ka">${CU.esc(rr.curta || '')}</span></button>`; }).join('')}</div></section>`; }).join('');
     el.querySelectorAll('[data-go]').forEach((b) => (b.onclick = () => CU.goEx(b.dataset.go)));
   });
   CU.progresso = () => { const d = dash.data('progresso'); const m = {}; if (d.status === 'ok' && Array.isArray(d.data)) d.data.forEach((r) => { if (r.estudada) m[r.id] = true; }); return m; };

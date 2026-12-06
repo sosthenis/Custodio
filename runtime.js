@@ -2,7 +2,7 @@
    (dash.draw/data/calc/onData e claude.use db/user/downloads/assets). Dados no IndexedDB deste aparelho. */
 (function () {
   'use strict';
-  const STATIC = { lista: 'data/lista.json', resolucoes: 'data/resolucoes.json', notas: 'data/notas.json', complementares: 'data/complementares.json', complementares_res: 'data/complementares-resolucoes.json' };
+  const STATIC = { lista: 'data/lista.json', resolucoes: 'data/resolucoes.json', notas: 'data/notas.json', complementares: 'data/complementares.json', complementares_res: 'data/complementares-resolucoes.json', explicacoes: 'data/explicacoes.json' };
   const SAVED = ['progresso', 'artigo', 'prefs', 'solucoes', 'importados'];
   const PATH = { solucoes: 'data/custodio/solucoes/', importados: 'data/custodio/importados/', artigo: 'data/users/local/custodio/artigo/', progresso: 'data/users/local/custodio/progresso/', prefs: 'data/users/local/custodio/prefs/' };
   const D = {};

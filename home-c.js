@@ -16,7 +16,7 @@
   function bind(el) {
     el.querySelectorAll('[data-go]').forEach((b) => (b.onclick = () => CU.goEx(b.dataset.go)));
     el.querySelectorAll('[data-abrir]').forEach((b) => (b.onclick = () => CU.openTab(b.dataset.abrir)));
-    el.querySelectorAll('[data-estudo]').forEach((b) => (b.onclick = () => { const cb = document.getElementById('modo-estudo'); if (cb && !cb.checked) { cb.checked = true; cb.dispatchEvent(new Event('change')); } const s = estado(); CU.goEx(s.prox ? s.prox.code : CU.ORDER[0]); }));
+    el.querySelectorAll('[data-estudo]').forEach((b) => (b.onclick = () => { const s = estado(); CU.goEx(s.prox ? s.prox.code : CU.ORDER[0]); }));
     el.querySelectorAll('[data-teo]').forEach((b) => (b.onclick = () => { CU.state.slide = +b.dataset.teo; CU.state.teoDoc = null; const sel = document.getElementById('teo-secao'); if (sel) sel.value = b.dataset.sec || ''; CU.openTab('teoria'); dash.draw('teo-list'); dash.draw('teo-view'); }));
     el.querySelectorAll('[data-art]').forEach((b) => (b.onclick = () => { CU.openTab('artigo'); const st = document.querySelector(`.cu-step[data-art="${b.dataset.art}"]`); if (st) st.click(); }));
   }
@@ -53,7 +53,7 @@
       it.push(`<button type="button" class="cx-item" data-go="${esc(s.prox.code)}"><span class="cx-ico">${ICON.ex}</span><span><b>Continuar o ${esc(s.prox.code)}</b><small>${esc(curto(s.prox.titulo, 44))}</small></span></button>`);
       const sec = SEC[s.prox.bloco]; const N = dash.data('notas');
       if (sec && N.status === 'ok') { const xs = N.data.filter((r) => String(r.secao) === String(sec[0])); if (xs.length) it.push(`<button type="button" class="cx-item" data-teo="${xs[0].slide}" data-sec="${sec[0]}"><span class="cx-ico">${ICON.teo}</span><span><b>Rever a teoria</b><small>${esc(xs[0].secaoNome)} · slides ${xs[0].slide} a ${xs[xs.length - 1].slide}</small></span></button>`); }
-    } else it.push(`<button type="button" class="cx-item" data-abrir="exercicios"><span class="cx-ico">${ICON.ok}</span><span><b>Lista concluída</b><small>Refaça os testes rápidos no modo estudo</small></span></button>`);
+    } else it.push(`<button type="button" class="cx-item" data-abrir="exercicios"><span class="cx-ico">${ICON.ok}</span><span><b>Lista concluída</b><small>Refaça os testes rápidos das questões</small></span></button>`);
     const partes = CU.ART_PARTES || []; const vazio = (k) => !String(CU.artTexto ? CU.artTexto(k) : '').replace(/(Título|Questão-problema|Objetivo geral):\s*/g, '').trim();
     const k = partes.findIndex((p) => vazio(p[0]));
     if (k >= 0) it.push(`<button type="button" class="cx-item" data-art="${esc(partes[k][0])}"><span class="cx-ico">${ICON.art}</span><span><b>Artigo: ${esc(partes[k][1].replace(/^\d+\.\s*/, ''))}</b><small>Roteiro da ementa · ${k < 7 ? 'parte ' + (k + 1) + ' de 7' : 'resumo'}</small></span></button>`);

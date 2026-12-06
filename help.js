@@ -45,14 +45,15 @@
       itens: ['No alto da lista lateral, escolha a lista: 1. LISTA 1 – Exercícios Professores (21 questões), 2. LISTA COMPLEMENTAR (20 questões) ou uma das listas da turma (3, 4…).',
         'Cada questão tem o enunciado, com link para a página do PDF, e a resolução comentada.',
         'Nas questões da lista dos professores há também o simulador, para mexer nos dados e ver o resultado mudar, e o teste rápido, para conferir a sua resposta.',
-        'Modo estudo: esconde respostas e notas e mostra a resolução um passo por vez ("Próximo passo").',
+        'Na resolução, escolha "Detalhes da Solução" (o assunto da questão e a explicação de professor) ou "Resposta direta" (a resolução passo a passo).',
+        'Ao chegar ao fim da resolução, o assistente pergunta se você entendeu: se não, explica de outro jeito, mais simples; se sim, convida para o teste rápido.',
         'Marque "Questão estudada" para registrar o progresso; a bolinha da questão fica verde.',
         '"Exportar em PDF" gera o PDF da questão; "Levar a uma LLM" monta o pedido com o enunciado e as convenções da disciplina.',
         'A etiqueta "confirmar com os professores" indica um ponto em aberto na questão.'] },
     { id: 'complementares', aba: 'exercicios', titulo: 'Exercícios complementares', novo: true, resumo: '20 questões novas sobre os assuntos que a lista dos professores não trabalha.',
       itens: ['6 fáceis, 8 médias e 6 difíceis: conceitos básicos, UEP e variantes de custeio, preço pelo valor percebido, pontos de equilíbrio financeiro e econômico, centros de responsabilidade e preço de transferência negociado, e gestão estratégica de custos.',
         'Cada questão mostra o nível (F, M ou D) e os slides de referência das Notas de Aula.',
-        'O gabarito comentado aparece na própria questão (escondido no modo estudo) e também está em PDF e Word no Início.',
+        'O gabarito comentado aparece na própria questão e também está em PDF e Word no Início.',
         'Foram feitos no Custodio a partir das Notas de Aula. Não fazem parte da lista dos professores, e o gabarito não é oficial.'],
       acoes: [['Abrir os complementares', () => { fechar(); CU.goEx(CU.state.exLast.comp || 'C-I.1'); }]] },
     { id: 'listas-turma', aba: 'exercicios', titulo: 'Listas da turma', novo: true, resumo: 'Exercícios que um colega importou e compartilhou com todos, com o nome dele e a data.',
@@ -154,7 +155,7 @@
     back = document.createElement('div'); back.className = 'cx-help-back'; back.hidden = true;
     back.innerHTML = `<div class="cx-help" role="dialog" aria-modal="true" aria-labelledby="cx-help-h">
       <div class="cx-help-top"><span class="cx-help-badge">${icone()}</span><div class="cx-help-tt"><h2 id="cx-help-h">Ajuda do Custodio</h2><p>Guia geral: o que cada parte do sistema faz e o que há de novo.</p></div><button type="button" class="cx-x" data-fechar aria-label="Fechar a ajuda">×</button></div>
-      <div class="cx-help-busca"><input type="search" data-busca placeholder="Buscar na ajuda (ex.: modo estudo, pasta, LLM, tira-dúvidas)" aria-label="Buscar na ajuda" autocomplete="off"><span class="cx-foot" data-conta aria-live="polite"></span></div>
+      <div class="cx-help-busca"><input type="search" data-busca placeholder="Buscar na ajuda (ex.: resolução, pasta, LLM, tira-dúvidas)" aria-label="Buscar na ajuda" autocomplete="off"><span class="cx-foot" data-conta aria-live="polite"></span></div>
       <div class="cx-help-aqui" data-aqui hidden></div>
       <nav class="cx-help-chips" aria-label="Tópicos da ajuda" data-chips></nav>
       <div class="cx-help-body" data-body tabindex="-1"></div>
