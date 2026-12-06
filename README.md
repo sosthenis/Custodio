@@ -7,7 +7,7 @@ Aplicativo de estudo da disciplina **Controle e Gestão de Custos** (EHP714-A) d
 ## O que tem
 
 - **Início → Sua trilha em custos:** escolha *Exercícios* (aparecem as listas numeradas: 1. LISTA 1 – Exercícios Professores, 2. LISTA COMPLEMENTAR e as listas da turma) ou *Teoria*.
-- **Exercícios:** as 21 questões da lista com enunciado original, resolução comentada, simulador, teste rápido e modo estudo.
+- **Exercícios:** as 21 questões da lista com enunciado original, resolução comentada, simulador e teste rápido. Na resolução (das 21 e das 20 complementares), *Detalhes da Solução* mostra o assunto e a explicação de professor e *Resposta direta* mostra o passo a passo; ao chegar ao fim, o assistente pergunta se a pessoa entendeu e, se não, explica de outro jeito, mais simples. As explicações ficam em `data/explicacoes.json` (código em `tutor.js`).
 - **Exercícios complementares:** 20 questões a mais (6 fáceis, 8 médias e 6 difíceis) sobre os assuntos que a lista não trabalha, com gabarito comentado, na mesma aba (botão *Complementares*). Feitas no Custodio a partir das Notas de Aula; não fazem parte da lista dos professores. PDF e Word em *Início → Material da disciplina*.
 - **Soluções:** as resoluções da lista e tudo o que você resolver com as calculadoras ou trouxer de uma LLM.
 - **Teoria:** os 87 slides das Notas de Aula, com busca, e os documentos de teoria que você importar, que ficam no topo da lista ("Seus documentos importados", do mais novo para o mais antigo), em qualquer seção escolhida.

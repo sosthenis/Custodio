@@ -1174,5 +1174,1000 @@
 "text": "No exercício, os vilões foram o preço do Material A (21.300 a mais), a taxa dos custos indiretos variáveis (20.880) e o volume dos fixos (7.650). O herói foi a mão de obra, com 5.160 horas a menos (19.608 de economia). No saldo, gastou-se 29.207 acima do padrão."
 }
 ]
+},
+{
+"code": "C-I.1",
+"assunto": "Classificação dos gastos: custo, despesa, investimento e perda; direto e indireto; fixo, variável e semivariável",
+"resumo": "Gasto é todo sacrifício para obter um bem ou serviço. Custo é o gasto ligado à produção; despesa, o gasto para vender, administrar e financiar; investimento, o gasto que vai para o ativo e traz benefício futuro; perda, o gasto anormal e involuntário. Custos e despesas ainda podem ser diretos ou indiretos (em relação ao produto) e fixos, variáveis ou semivariáveis (em relação ao volume).",
+"professor": [
+{
+"t": "p",
+"text": "Para não se perder, faça três perguntas, nesta ordem, para cada item."
+},
+{
+"t": "bul",
+"items": [
+"1) Onde o gasto acontece? Dentro da fábrica, para produzir, é custo. Fora dela, para vender, administrar ou financiar, é despesa. Se compra algo que vai durar e servir no futuro, é investimento. Se foi um acidente, anormal e imprevisto, é perda.",
+"2) Dá para medir quanto foi para cada tubo, sem rateio? Se sim, é direto (a resina). Se precisa de rateio, é indireto (o aluguel do galpão, a energia medida para todas as linhas juntas).",
+"3) O valor muda com o volume produzido? Muda na mesma proporção: variável. Não muda: fixo. Tem uma parte de cada: semivariável (a energia, com demanda contratada fixa e consumo medido)."
+]
+},
+{
+"t": "p",
+"text": "Com isso: resina, operadores pagos por hora, aluguel do galpão, depreciação das extrusoras, energia da fábrica, embalagem e refugo normal são custos. Comissão, contabilidade, juros e frete de entrega são despesas. A extrusora nova e a licença do software são investimentos: viram custo aos poucos, pela depreciação e pela amortização. O lote destruído no alagamento é perda."
+},
+{
+"t": "p",
+"text": "As duas pegadinhas: o refugo normal de 2% está previsto na ficha técnica, então faz parte do custo; só o refugo anormal seria perda. E o salário dos operadores é variável porque é pago por hora trabalhada na linha; se fosse salário mensal fixo, seria custo fixo."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Pense no orçamento de uma família que tem uma pequena confeitaria em casa."
+},
+{
+"t": "bul",
+"items": [
+"Farinha e ovos dos bolos: custo (vai para o produto).",
+"Gasolina para entregar os bolos e a taxa do aplicativo de vendas: despesa (é para vender, não para fazer o bolo).",
+"Comprar uma batedeira nova: investimento (vai durar anos).",
+"A farinha que estragou porque a geladeira quebrou: perda (foi um acidente)."
+]
+},
+{
+"t": "p",
+"text": "No exercício da fábrica de tubos é igual: custos 1, 2, 3, 6, 7, 11 e 12; despesas 4, 8, 10 e 13; investimentos 5 e 14; perda 9. O refugo normal (12) é como a casca do ovo: faz parte de fazer o bolo, não é acidente."
+}
+]
+},
+{
+"code": "C-I.2",
+"assunto": "Custo para a contabilidade oficial × custo para decisões gerenciais",
+"resumo": "A contabilidade oficial segue regras legais e fiscais (custeio por absorção, só gastos efetivos). A gestão usa o custo que serve para cada decisão: o custo relevante de um pedido extra é só o que muda com ele, e o custo gerencial pode incluir custos imputados, como o aluguel de um prédio próprio, que não entram nos livros.",
+"professor": [
+{
+"t": "p",
+"text": "A mensagem do exercício é que não existe um único \"custo do produto\": existe um custo para cada pergunta."
+},
+{
+"t": "p",
+"text": "a) Para o balanço, a lei pede absorção: o produto recebe também o custo fixo de fabricação."
+},
+{
+"t": "eq",
+"parts": [
+"18,00 + 7,00 + ",
+{
+"f": [
+"48.000,00",
+"4.000"
+]
+},
+" = 37,00;   CPV = 4.000 × 37,00 = 148.000,00"
+]
+},
+{
+"t": "p",
+"text": "b) Para decidir um pedido extra de 500 unidades, com capacidade ociosa e sem mudar os fixos, só conta o que o pedido acrescenta: material, mão de obra direta e a despesa variável de venda, 18,00 + 7,00 + 2,00 = 27,00. O custo fixo de 12,00 por unidade já é pago de qualquer jeito."
+},
+{
+"t": "p",
+"text": "c) Para avaliar a fábrica por dentro, faz sentido cobrar dela o aluguel que o prédio renderia: 9.000,00 ÷ 4.000 = 2,25 a mais, total de 39,25. Esse valor não entra na contabilidade oficial, porque não é desembolso nem obrigação: é um custo de oportunidade."
+},
+{
+"t": "p",
+"text": "d) Valorar o estoque e apurar o lucro para o imposto de renda são usos contábeis, com regra de lei. Terceirizar a embalagem, fixar o preço de uma proposta e avaliar o gerente são decisões gerenciais, e ali vale o custo que ajuda a decidir."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Pense no seu carro. Para a declaração do imposto de renda, ele entra pelo valor que você pagou: é a regra, igual para todo mundo. Esse é o custo contábil."
+},
+{
+"t": "p",
+"text": "Mas, para decidir se vale a pena dar uma carona longa, você pensa só na gasolina e no pedágio a mais: é o custo relevante. O seguro você já paga de qualquer jeito."
+},
+{
+"t": "p",
+"text": "E, para saber se compensa ter carro em vez de alugar um, você incluiria até o rendimento que o dinheiro do carro teria na poupança, mesmo que isso não apareça em nenhum recibo: é o custo imputado."
+},
+{
+"t": "p",
+"text": "No exercício: 37,00 para o balanço, 27,00 para o pedido extra e 39,25 para avaliar a fábrica."
+}
+]
+},
+{
+"code": "C-II.1",
+"assunto": "Variantes do custeio: variável TOC, variável tradicional, variável ampliado, absorção tradicional, integral e RKW",
+"resumo": "Os métodos de custeio diferem pelo que colocam dentro do custo do produto. Vão do mais enxuto (TOC, só materiais e comissões no exemplo do slide 26) ao mais completo (RKW, que absorve todos os custos e despesas, inclusive as financeiras). Os mais enxutos servem para decisões de curto prazo; os completos, para preço pelo custo pleno.",
+"professor": [
+{
+"t": "p",
+"text": "O jeito mais fácil de resolver é montar a tabela do slide 26: cada gasto vira um valor por unidade (dividido por 4.000) e marca-se com um \"x\" em quais métodos ele entra."
+},
+{
+"t": "bul",
+"items": [
+"Por unidade: materiais 130, comissões 15, MOD 45, MOI 35, energia e gerais 15, depreciação 25, administrativas 40, comerciais fixas 30, financeiras 20."
+]
+},
+{
+"t": "p",
+"text": "Agora vou somando camadas, como uma cebola:"
+},
+{
+"t": "bul",
+"items": [
+"TOC: materiais e comissões, 130 + 15 = 145.",
+"Variável tradicional: materiais e MOD, 130 + 45 = 175.",
+"Variável ampliado: materiais, comissões e MOD, 190.",
+"Absorção tradicional: todos os custos de fabricação, 130 + 45 + 35 + 15 + 25 = 250.",
+"Integral: absorção mais comissões e despesas operacionais, 335.",
+"RKW: tudo, inclusive as despesas financeiras, 355."
+]
+},
+{
+"t": "p",
+"text": "b) O lucro é a receita menos todos os gastos: 500.000,00. A prova: a receita líquida unitária é (2.400.000 − 480.000) ÷ 4.000 = 480,00. Como o RKW já carrega todos os gastos, 4.000 × (480,00 − 355,00) = 500.000,00. Bate."
+},
+{
+"t": "p",
+"text": "c) Para preço pelo custo pleno, o RKW (ou o integral, se as financeiras forem tratadas à parte). Para decisões de curto prazo, como pedido especial e mix, o custeio variável, porque os fixos não mudam com a decisão."
+},
+{
+"t": "p",
+"text": "Uma ressalva honesta: o slide 21 define o integral sem as comissões, mas o exemplo do slide 26 as inclui. Seguimos o exemplo; sem as comissões, seriam 320,00 e 340,00."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Pense numa pizza montada em camadas. Cada método de custeio é uma pizza com mais ingredientes por cima."
+},
+{
+"t": "bul",
+"items": [
+"TOC: só a massa (materiais e comissões): 145.",
+"Variável tradicional: massa e molho (materiais e MOD): 175.",
+"Ampliado: massa, molho e comissões: 190.",
+"Absorção: todo o custo da cozinha, incluindo o forno (depreciação) e a luz: 250.",
+"Integral: mais o aluguel do escritório e o marketing: 335.",
+"RKW: a pizza completa, até os juros do banco: 355."
+]
+},
+{
+"t": "p",
+"text": "Para saber o preço mínimo de uma promoção de hoje, você olha a pizza com poucas camadas. Para saber o preço que paga tudo a longo prazo, olha a pizza completa."
+}
+]
+},
+{
+"code": "C-II.2",
+"assunto": "Rateio de custos indiretos por direcionador único × direcionadores por departamento",
+"resumo": "Ratear todos os custos indiretos por uma única base (como horas de mão de obra) distorce o custo quando os produtos usam os departamentos de forma diferente. Usar um direcionador por departamento, ligado à causa do custo de cada um, aproxima o custo da realidade. O resultado total da empresa não muda: muda só a divisão entre os produtos.",
+"professor": [
+{
+"t": "p",
+"text": "a) Direcionador único. Somo todos os indiretos, 360.000 + 240.000 = 600.000, e divido pelas horas de MOD da fábrica: P usa 2.000 × 2 = 4.000 horas e Q usa 1.000 × 12 = 12.000, total de 16.000. Taxa de 37,50 por hora."
+},
+{
+"t": "p",
+"text": "P recebe 2 × 37,50 = 75,00 de indiretos e Q recebe 12 × 37,50 = 450,00. Somando os custos diretos (material mais MOD a 20,00 por hora): P custa 90,00 + 75,00 = 165,00 e Q custa 320,00 + 450,00 = 770,00."
+},
+{
+"t": "p",
+"text": "b) Um direcionador por departamento. Usinagem: 360.000 ÷ 12.000 horas-máquina = 30,00 por hora-máquina. Montagem: 240.000 ÷ 16.000 horas de MOD = 15,00 por hora. P: 4 × 30 + 2 × 15 = 150,00. Q: 4 × 30 + 12 × 15 = 300,00. Custo: P 240,00 e Q 620,00."
+},
+{
+"t": "p",
+"text": "c) Com o critério único, P lucra 55,00 por unidade (110.000 no total) e Q perde 70,00 (−70.000). Com múltiplos, é o contrário: P perde 20,00 (−40.000) e Q lucra 80,00 (80.000). Nos dois casos, a empresa ganha 40.000."
+},
+{
+"t": "p",
+"text": "d) Por que inverte? P usa muita máquina e pouca mão de obra; Q é o oposto. Ratear tudo pela MOD joga o custo da usinagem em quem tem mais MOD, que é Q. É exatamente a desvantagem do slide 30: o rateio arbitrário distorce o custo dos produtos."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Imagine dois vizinhos dividindo duas contas: a de luz e a de água. Um deles tem uma piscina (gasta muita água); o outro tem um ar-condicionado ligado o dia todo (gasta muita luz)."
+},
+{
+"t": "p",
+"text": "Se as duas contas forem somadas e divididas pelo consumo de água, o dono da piscina paga quase toda a conta de luz do vizinho. É o direcionador único. O justo é dividir a luz pelo consumo de luz e a água pelo consumo de água: um direcionador para cada conta."
+},
+{
+"t": "p",
+"text": "No exercício, a usinagem é a luz (vai por horas-máquina) e a montagem é a água (vai por horas de MOD). Fazendo certo, P custa 240,00 e Q custa 620,00, e quem dava \"lucro\" passa a dar prejuízo. O total da empresa continua 40.000."
+}
+]
+},
+{
+"code": "C-II.3",
+"assunto": "Método da Unidade de Esforço de Produção (UEP)",
+"resumo": "A UEP transforma uma produção variada numa única unidade de medida: o esforço de produção. Cada produto vale um certo número de UEPs, de acordo com o esforço que consome nos postos operativos em relação a um produto-base. Dividindo o custo de transformação do mês pelo total de UEPs, acha-se o valor da UEP, e cada produto recebe custo conforme as UEPs que contém.",
+"professor": [
+{
+"t": "p",
+"text": "O problema que a UEP resolve: X, Y e Z são diferentes, então não dá para somar \"unidades\". A ideia é medir tudo em \"esforço\", usando X como régua."
+},
+{
+"t": "p",
+"text": "Passo 1, foto-custo: quanto custa, em esforço, fazer cada produto. Multiplico o tempo em cada posto pelo foto-índice do posto e somo."
+},
+{
+"t": "eq",
+"parts": [
+"X = 0,10 × 80 + 0,20 × 120 + 0,05 × 200 = 42;   Y = 64;   Z = 60"
+]
+},
+{
+"t": "p",
+"text": "Passo 2, equivalência: divido pelo foto-custo do produto-base (X = 42). X vale 1 UEP, Y vale 64 ÷ 42 = 1,5238 e Z vale 60 ÷ 42 = 1,4286. Ou seja, um Y dá cerca de 52% mais trabalho que um X."
+},
+{
+"t": "p",
+"text": "Passo 3, potencial produtivo de cada posto, em UEP por hora: foto-índice ÷ foto-custo do base. Corte 80 ÷ 42 = 1,9048; dobra 2,8571; solda 4,7619."
+},
+{
+"t": "p",
+"text": "Passo 4, total produzido em UEP: 4.200 × 1 + 2.100 × 1,5238 + 2.100 × 1,4286 = 10.400 UEPs. O valor da UEP é 520.000 ÷ 10.400 = 50,00."
+},
+{
+"t": "p",
+"text": "Passo 5, custo dos produtos: transformação = UEPs × 50 (X 50,00; Y 76,19; Z 71,43), mais os materiais. Custo total: X 80,00, Y 121,19 e Z 111,43. A prova é que produção × custo de transformação soma os 520.000."
+},
+{
+"t": "p",
+"text": "Uma observação: o passo a passo dos foto-índices vem da literatura do método (Bornia, Kliemann); o slide 25 traz só a ideia do produto equivalente."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Pense numa academia que cobra por esforço, não por aula. Uma aula leve vale 1 ponto; uma aula média vale 1,5; uma intensa vale 2. No fim do mês, soma-se os pontos de todos os alunos e divide-se o custo da academia pelos pontos."
+},
+{
+"t": "p",
+"text": "A UEP faz isso com os produtos. X é a aula leve (1 UEP). Y dá mais trabalho e vale 1,5238. Z vale 1,4286. No mês, a fábrica fez 10.400 \"pontos\". Como o custo de transformação foi 520.000, cada ponto vale 50,00."
+},
+{
+"t": "p",
+"text": "Aí é só multiplicar: X custa 50,00 de transformação, Y custa 76,19 e Z custa 71,43, sempre mais os materiais de cada um."
+}
+]
+},
+{
+"code": "C-II.4",
+"assunto": "UEP com cálculo dos foto-índices e efeito da ociosidade",
+"resumo": "Aqui o próprio exercício pede para calcular o foto-índice de cada posto (custo do posto ÷ horas disponíveis). Depois segue-se o método UEP: foto-custo dos produtos, equivalência com o produto-base, valor da UEP e custo por lote. O exercício mostra também a distorção de um rateio único e o efeito da capacidade ociosa no valor da UEP.",
+"professor": [
+{
+"t": "p",
+"text": "a) Foto-índice é o custo por hora de cada posto, pela capacidade disponível: extrusão 78.000 ÷ 520 = 150,00; corte 18.000 ÷ 360 = 50,00; embalagem 10.800 ÷ 360 = 30,00."
+},
+{
+"t": "p",
+"text": "b) Foto-custo de cada lote: tempo × foto-índice em cada posto, somados. T20: 0,40 × 150 + 0,20 × 50 + 0,30 × 30 = 79,00. T50: 144,50. T110: 278,00. Dividindo pelo T20 (base): T20 vale 1, T50 vale 1,8291 e T110 vale 3,5190."
+},
+{
+"t": "p",
+"text": "c) UEPs do mês: 300 × 1 + 200 × 1,8291 + 100 × 3,5190 = 1.017,72. Custo de transformação total: 78.000 + 18.000 + 10.800 = 106.800. Valor da UEP: 104,94. Por lote: T20 104,94; T50 191,95; T110 369,28."
+},
+{
+"t": "p",
+"text": "d) No rateio único pelas horas de extrusão (106.800 ÷ 440 h = 242,7273 por hora), o T20 sai por 97,09, abaixo dos 104,94 da UEP: fica subcusteado. O motivo: corte e embalagem pesam mais, em proporção, no lote pequeno, e o rateio pela extrusão ignora isso. O T110 fica sobrecusteado."
+},
+{
+"t": "p",
+"text": "e) Ocupação: extrusão 84,6%, corte 41,7% e embalagem 63,9%. Como o valor da UEP divide o custo real pelas UEPs efetivamente produzidas, o custo da capacidade parada vai parar no custo dos produtos. Uma alternativa gerencial é calcular a UEP pela capacidade e mostrar a ociosidade à parte."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Pense em três salas de uma escola, cada uma com um custo por hora diferente: o laboratório (caro, 150 por hora), a sala de aula comum (50) e a biblioteca (30)."
+},
+{
+"t": "p",
+"text": "Cada turma usa as salas por tempos diferentes. A turma pequena (T20) usa pouco o laboratório e, proporcionalmente, bastante a sala comum e a biblioteca. Se a escola dividisse todo o custo só pelas horas de laboratório, a turma pequena pagaria menos do que realmente usa: é o subcusteio do T20."
+},
+{
+"t": "p",
+"text": "A UEP mede quanto cada turma usa de cada sala. Com ela, o lote T20 custa 104,94, o T50 custa 191,95 e o T110 custa 369,28. E, como as salas comuns ficam vazias boa parte do tempo, o custo desse tempo vazio acaba embutido no preço de todas as turmas."
+}
+]
+},
+{
+"code": "C-III.1",
+"assunto": "Preço pelo valor percebido, mapa de valor e custo-meta",
+"resumo": "No preço pelo valor percebido, o mercado define quanto o cliente aceita pagar pelo benefício que recebe (linha de equivalência de valor). Do preço-alvo tiram-se tributos, despesas e lucro desejado e chega-se ao custo-meta: o máximo que o produto pode custar. Se o custo estimado for maior, a engenharia procura cortes que não derrubem o valor percebido.",
+"professor": [
+{
+"t": "p",
+"text": "a) O mapa de valor compara o preço de cada produto com o preço \"justo\" da linha (70 × pontos). Se o preço estiver abaixo da linha, o cliente leva mais benefício do que paga: vantagem de valor."
+},
+{
+"t": "bul",
+"items": [
+"A: linha 4.900, preço 4.800, vantagem de 100.",
+"B: linha 5.950, preço 6.000, desvantagem de 50.",
+"C: linha 7.000, preço 7.500, desvantagem de 500.",
+"Novo medidor: linha 6.300, preço 6.000, vantagem de 300."
+]
+},
+{
+"t": "p",
+"text": "b) Custo-meta: do preço de 6.000 saem 18% de tributos, 5% de comissões, 10% de despesas fixas e 12% de lucro, total de 45%. Sobram 55% para o custo."
+},
+{
+"t": "eq",
+"parts": [
+"Custo-meta = 6.000,00 × (1 − 0,45) = 3.300,00"
+]
+},
+{
+"t": "p",
+"text": "c) A engenharia estima 3.750,00. É preciso cortar 450,00."
+},
+{
+"t": "p",
+"text": "d) Aqui está o raciocínio estratégico: cada corte pode tirar pontos de benefício, e o medidor não pode cair para a área de desvantagem (preço justo abaixo de 6.000). Testando as 15 combinações, só uma atinge o corte de 450 e mantém a vantagem: i + ii + iii, que corta 550,00 e perde só 3 pontos. O custo cai para 3.200,00, o benefício fica em 87 pontos e o preço justo em 6.090,00, ainda acima dos 6.000. A alternativa iv derruba 6 pontos e joga o medidor na desvantagem em qualquer combinação."
+},
+{
+"t": "p",
+"text": "e) O mark-up multiplicador sobre o custo-meta é 6.000 ÷ 3.300 = 1,8182."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Pense em quem vai vender bolos numa feira onde o público já está acostumado a pagar 60 por um bolo daquele tamanho. O preço não sai do seu custo: sai do que o cliente aceita pagar."
+},
+{
+"t": "p",
+"text": "Desse preço, você sabe que vão embora os impostos, a comissão da feira, as despesas fixas e o lucro que você quer. O que sobra é quanto o bolo pode custar no máximo: o custo-meta."
+},
+{
+"t": "p",
+"text": "No exercício, o medidor pode custar no máximo 3.300,00, mas hoje custa 3.750,00. É preciso cortar ingredientes sem o cliente perceber que o bolo piorou. Trocar o sensor, redesenhar a carcaça e comprar em lote corta 550,00 e o cliente quase não sente (perde 3 pontos). Tirar a calibração em campo seria como tirar a cobertura do bolo: o cliente sente e deixa de achar que vale o preço."
+}
+]
+},
+{
+"code": "C-IV.1",
+"assunto": "Faixa relevante e custo fixo em degrau na análise custo-volume-lucro",
+"resumo": "A análise custo-volume-lucro supõe custos fixos constantes, mas isso só vale dentro da faixa relevante de produção. Quando o volume passa de um limite (abrir um segundo turno, por exemplo), o fixo dá um salto e o lucro cai logo depois do degrau, antes de voltar a crescer.",
+"professor": [
+{
+"t": "p",
+"text": "a) Na primeira faixa: margem de contribuição de 50,00 − 30,00 = 20,00 por unidade, fixos de 60.000. Ponto de equilíbrio: 60.000 ÷ 20,00 = 3.000 unidades."
+},
+{
+"t": "p",
+"text": "b) Com 5.000 unidades, ainda num turno: 5.000 × 20,00 − 60.000 = 40.000. Com 6.000, já com o segundo turno: 6.000 × 20,00 − 90.000 = 30.000. Repare: vendeu 1.000 unidades a mais e lucrou 10.000 a menos. É o degrau."
+},
+{
+"t": "p",
+"text": "c) Para voltar aos 40.000 na segunda faixa, a margem precisa pagar 90.000 de fixos e ainda sobrar 40.000:"
+},
+{
+"t": "eq",
+"parts": [
+"Unidades = ",
+{
+"f": [
+"40.000,00 + 90.000,00",
+"20,00"
+]
+},
+" = 6.500"
+]
+},
+{
+"t": "p",
+"text": "d) O pressuposto que cai é o de custos fixos constantes: ele só vale dentro da faixa relevante. Curiosidade: na segunda faixa não existe novo ponto de equilíbrio, porque 90.000 ÷ 20,00 = 4.500 unidades, abaixo do início da faixa."
+},
+{
+"t": "p",
+"text": "e) No gráfico, a reta de custos totais dá um salto de 30.000 nas 5.000 unidades. O lucro cai logo depois do salto e só volta ao nível anterior em 6.500 unidades."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Pense num restaurante pequeno que atende até 50 clientes com um cozinheiro. Para atender o 51º cliente, precisa contratar um segundo cozinheiro inteiro."
+},
+{
+"t": "p",
+"text": "No dia em que atende 51 pessoas, o restaurante lucra menos do que com 50, porque pagou um salário inteiro a mais por um cliente só. Para compensar o novo cozinheiro, precisa de bem mais clientes."
+},
+{
+"t": "p",
+"text": "No exercício, o segundo turno é o segundo cozinheiro: os fixos sobem de 60.000 para 90.000 a partir de 5.000 unidades. Com 6.000 unidades, o lucro é 30.000, menor que os 40.000 com 5.000. Só com 6.500 unidades o lucro volta a 40.000."
+}
+]
+},
+{
+"code": "C-IV.2",
+"assunto": "Pontos de equilíbrio contábil, financeiro e econômico",
+"resumo": "O ponto de equilíbrio contábil é onde a margem cobre todos os custos e despesas fixos (lucro zero). O financeiro tira dos fixos os gastos que não saem do caixa, como a depreciação. O econômico soma aos fixos a remuneração mínima esperada pelos sócios (custo de oportunidade). Cada um responde a uma pergunta diferente.",
+"professor": [
+{
+"t": "p",
+"text": "A margem de contribuição é 120,00 − 70,00 = 50,00 por unidade. O que muda entre os três pontos é o que entra no numerador."
+},
+{
+"t": "bul",
+"items": [
+"Contábil: todos os fixos, 150.000 ÷ 50 = 3.000 unidades (360.000 de receita). Pergunta: quando deixo de ter prejuízo?",
+"Financeiro: tiro a depreciação, que não sai do caixa: 120.000 ÷ 50 = 2.400 unidades (288.000). Pergunta: quando o caixa fecha no zero?",
+"Econômico: somo o custo de oportunidade dos sócios, 2.400.000 × 1% = 24.000. Total de 174.000 ÷ 50 = 3.480 unidades (417.600). Pergunta: quando o capital é remunerado como os sócios esperam?"
+]
+},
+{
+"t": "p",
+"text": "b) Margem de segurança com vendas de 4.000: em relação ao contábil, (4.000 − 3.000) ÷ 4.000 = 25,0%; em relação ao econômico, (4.000 − 3.480) ÷ 4.000 = 13,0%."
+},
+{
+"t": "p",
+"text": "c) Lucro contábil: 4.000 × 50,00 − 150.000 = 50.000. Lucro econômico: 50.000 − 24.000 = 26.000."
+},
+{
+"t": "p",
+"text": "d) Sim, a empresa dá lucro e remunera o capital acima do mínimo, porque vende acima do ponto econômico. Mas a folga real é menor do que parece: cai de 25% para 13% quando se considera o custo de oportunidade."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Pense num taxista que é dono do próprio carro."
+},
+{
+"t": "bul",
+"items": [
+"Ponto contábil: quantas corridas ele precisa fazer para pagar todos os custos do mês, incluindo o desgaste do carro (depreciação)? Aqui, 3.000 unidades.",
+"Ponto financeiro: quantas corridas para o dinheiro do mês fechar, sem contar o desgaste, que não sai do bolso agora? Aqui, 2.400.",
+"Ponto econômico: quantas corridas para valer mais a pena que deixar o dinheiro do carro aplicado no banco? Aqui, 3.480."
+]
+},
+{
+"t": "p",
+"text": "Com 4.000 corridas, ele paga tudo e ainda ganha mais do que ganharia no banco: lucro contábil de 50.000 e econômico de 26.000. Mas a folga real é de 13%, não de 25%."
+}
+]
+},
+{
+"code": "C-VI.1",
+"assunto": "Centros de responsabilidade (custo, lucro e investimento) e custos controláveis",
+"resumo": "Uma organização é dividida em centros de responsabilidade conforme o que cada gestor controla: só custos (centro de custo), receitas e custos (centro de lucro) ou também o capital investido (centro de investimento). Cada tipo tem sua métrica, e o gestor deve ser avaliado apenas pelo que está sob seu controle.",
+"professor": [
+{
+"t": "p",
+"text": "A pergunta que separa os tipos é: o que esse gestor decide?"
+},
+{
+"t": "bul",
+"items": [
+"Só gasta, não fatura: centro de custo. É o caso da Manutenção Eletromecânica (1) e do Laboratório (4). Métrica: controlar os gastos mantendo a qualidade e a quantidade do serviço.",
+"Fatura e gasta: centro de lucro. Regional do Vale (2) e Escritório de Projetos (5). Métrica: lucratividade, receitas menos despesas.",
+"Fatura, gasta e decide investimentos: centro de investimento. Unidade Solar (3). Métrica: retorno sobre o investimento."
+]
+},
+{
+"t": "p",
+"text": "c) No relatório do gerente da Regional do Vale, controlável é o que ele consegue mudar com as próprias decisões: horas extras da equipe e material de manutenção requisitado. O consumo de energia é controlável só em parte: ele decide horários de bombeamento e cuida da eficiência dos conjuntos, mas não controla o volume que os usuários demandam."
+},
+{
+"t": "p",
+"text": "Não controláveis: a tarifa (definida pela agência reguladora), o rateio da sede e a depreciação de uma barragem construída pelo Estado."
+},
+{
+"t": "p",
+"text": "d) Avaliar alguém pelo que ele não controla mistura o desempenho dele com decisões de terceiros, desanima o esforço e faz o gerente gastar energia brigando por critério de rateio em vez de melhorar a operação."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Pense numa casa com três pessoas e três responsabilidades diferentes."
+},
+{
+"t": "bul",
+"items": [
+"Quem faz as compras do mês só gasta: deve ser cobrado por gastar bem (centro de custo).",
+"Quem tem um pequeno negócio de doces em casa vende e gasta: deve ser cobrado pelo lucro (centro de lucro).",
+"Quem decide se a família compra uma casa de praia para alugar mexe com investimento: deve ser cobrado pelo retorno do dinheiro aplicado (centro de investimento)."
+]
+},
+{
+"t": "p",
+"text": "E ninguém deve levar bronca pelo aumento da conta de luz que veio da tarifa do governo: isso não depende de quem cuida da casa. Mas pode, sim, ser cobrado por deixar o ar-condicionado ligado sem ninguém no quarto."
+}
+]
+},
+{
+"code": "C-VI.2",
+"assunto": "Preço de transferência negociado: faixa entre o mínimo do vendedor e o máximo do comprador",
+"resumo": "Numa transferência interna negociada, o preço mínimo da divisão vendedora é o custo variável mais o que ela deixa de ganhar vendendo fora (custo de oportunidade). O preço máximo da compradora é o que ela pagaria no mercado. Se o mínimo ficar abaixo do máximo, há faixa de negociação e comprar dentro é bom para a empresa.",
+"professor": [
+{
+"t": "p",
+"text": "O mínimo de A depende de uma pergunta: vender para B tira alguma venda de fora?"
+},
+{
+"t": "p",
+"text": "Cenário 1, com ociosidade: A só vende 10.000 fora e tem capacidade para 20.000. Atender B não tira venda nenhuma, então o mínimo de A é só o custo variável, 40,00. O máximo de B é a oferta externa, 66,00. Há faixa de 40,00 a 66,00. Para a empresa, comprar dentro economiza 8.000 × (66,00 − 40,00) = 208.000 por ano."
+},
+{
+"t": "p",
+"text": "Cenário 2, sem ociosidade: cada unidade vendida para B é uma venda a menos fora. Fora, A receberia 70,00 e gastaria 3,00 de despesa de venda, que não existe na venda interna. O mínimo de A passa a ser 70,00 − 3,00 = 67,00. O máximo de B continua 66,00. Não há faixa: o mínimo é maior que o máximo. Para a empresa, é melhor B comprar fora e A vender fora: ganho de 8.000 × (67,00 − 66,00) = 8.000 por ano."
+},
+{
+"t": "p",
+"text": "c) Se a diretoria impuser o custo pleno, 40,00 + 300.000 ÷ 20.000 = 55,00, no cenário 2 B vai preferir comprar de A (55,00 é menos que 66,00). A será obrigada a vender por 55,00 o que renderia 67,00 líquidos fora. A empresa perde 8.000 por ano e o gerente de A é punido por uma decisão que não foi dele."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Pense em dois irmãos: um faz pão e o outro tem uma lanchonete que usa pão."
+},
+{
+"t": "p",
+"text": "Se o padeiro tem forno sobrando e ninguém mais para vender, qualquer preço acima do custo da farinha (40,00) é lucro para ele. O irmão da lanchonete compraria fora por 66,00. Qualquer preço entre 40,00 e 66,00 deixa os dois felizes, e a família economiza 208.000 por ano comprando de dentro."
+},
+{
+"t": "p",
+"text": "Mas se o padeiro já vende toda a produção na rua, por 70,00 menos 3,00 de entrega, cada pão vendido ao irmão é um pão a menos para a rua. Abaixo de 67,00 ele perde dinheiro, e o irmão só aceita pagar 66,00. Melhor cada um seguir com o seu: a família ganha 8.000 a mais."
+},
+{
+"t": "p",
+"text": "Se o pai obrigar o padeiro a vender ao irmão por 55,00, a família perde esses 8.000 e o padeiro leva a culpa."
+}
+]
+},
+{
+"code": "C-VI.3",
+"assunto": "Retorno sobre o investimento das divisões e decisão incongruente com o interesse da empresa",
+"resumo": "O preço de transferência muda o lucro e o retorno de cada divisão, mas não o total da empresa. Uma regra de preço mal escolhida pode levar um gerente a uma decisão boa para a divisão dele e ruim para a empresa (incongruência de objetivos). A regra que evita isso é o custo variável mais o custo de oportunidade, negociado até o preço externo.",
+"professor": [
+{
+"t": "p",
+"text": "a) Custo pleno de A: 180,00 + 400.000 ÷ 5.000 = 260,00. A vende 2.000 a 300,00 e transfere 3.000 a 260,00: receita de 1.380.000, custos de 900.000 variáveis e 400.000 fixos. Resultado de 80.000, retorno de 4,00% sobre 2.000.000. B vende 3.000 bombas a 1.800,00 e paga 260,00 por carcaça, 900,00 de variável e 1.200.000 de fixos: resultado de 720.000, retorno de 18,00%. Empresa: 800.000, retorno de 13,33%."
+},
+{
+"t": "p",
+"text": "b) A preço de mercado, 300,00: A passa a 200.000 (10,00%) e B cai para 600.000 (15,00%). A empresa continua com 800.000, porque a transferência só muda quem fica com o lucro."
+},
+{
+"t": "p",
+"text": "c) B propõe comprar fora a 290,00. Para B, parece ótimo: economiza 10,00 por carcaça e o resultado sobe para 630.000. Mas A só consegue vender mais 1.000 no mercado e reduz a produção para 3.000, mantendo os 400.000 de fixos: A cai para −40.000. A empresa cai de 800.000 para 590.000. Perde 210.000. Rejeitar."
+},
+{
+"t": "p",
+"text": "d) O conflito: B olha o preço de mercado (300,00) e vê economia, mas A tem capacidade ociosa para 2.000 das 3.000 carcaças. Para a empresa, abastecer B por dentro custa (1.000 × 300,00 + 2.000 × 180,00) ÷ 3.000 = 220,00 por carcaça, bem abaixo dos 290,00 de fora. A regra sugerida é preço mínimo = custo variável + custo de oportunidade (o que A deixa de ganhar fora), negociado até o preço externo."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Pense numa família em que um irmão tem uma oficina de peças com máquina sobrando e o outro monta bicicletas."
+},
+{
+"t": "p",
+"text": "O montador acha uma peça na rua por 290,00, mais barata que os 300,00 que o irmão cobra. Para ele, trocar parece vantagem. Mas a oficina do irmão tem máquina parada: a maior parte dessas peças custaria só 180,00 de material para fazer. Se o montador compra fora, a família paga 290,00 por algo que poderia sair por cerca de 220,00 em casa."
+},
+{
+"t": "p",
+"text": "Resultado: o montador ganha 30.000 a mais e a família perde 210.000. O jeito de evitar é o preço entre irmãos considerar o que custa de verdade fazer em casa, incluindo o que a oficina deixaria de ganhar."
+}
+]
+},
+{
+"code": "C-VIII.1",
+"assunto": "Cadeia de valor: atividades principais e atividades de apoio",
+"resumo": "A cadeia de valor organiza a empresa em atividades principais (pesquisa e desenvolvimento, compras, produção, marketing, vendas e distribuição) e de apoio (administração geral, recursos humanos, jurídico, financeiro). Analisar cada elo mostra onde estão os custos e onde se cria valor, inclusive fora dos muros da empresa, com fornecedores e usuários.",
+"professor": [
+{
+"t": "p",
+"text": "A pergunta para classificar é: essa atividade está no caminho da água, do projeto até a entrega e a cobrança? Se está, é principal. Se dá suporte a todas, é apoio."
+},
+{
+"t": "bul",
+"items": [
+"Principais: estudos e projetos de adutoras (pesquisa e desenvolvimento); contratação de energia e compra de peças para as bombas (compras); operação das elevatórias (produção); campanhas de uso racional (marketing); contratos, medição e faturamento (vendas e distribuição).",
+"Apoio: folha e treinamento (recursos humanos), assessoria jurídica (jurídico), planejamento financeiro (financeiro) e diretoria (administração geral)."
+]
+},
+{
+"t": "p",
+"text": "b) Exemplos do que olhar em cada elo principal: na compra de energia, a tarifa e o horário de ponta; na operação das elevatórias, a eficiência dos conjuntos motor-bomba e as perdas de água; nas vendas, a efetividade da cobrança e o custo de medir."
+},
+{
+"t": "p",
+"text": "c) O valor também se cria fora da empresa: com fornecedores, por exemplo, um contrato de energia no mercado livre ou uma parceria para bombear fora da ponta; com usuários, medição remota e apoio à irrigação eficiente, que reduzem perdas e o volume bombeado."
+},
+{
+"t": "p",
+"text": "As respostas de b) e c) são exemplos; outras valem se estiverem ligadas aos aspectos do slide 72."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Pense num restaurante. O caminho do prato até o cliente é a cadeia principal: criar o cardápio, comprar os ingredientes, cozinhar, divulgar e servir e cobrar. Tudo o que sustenta isso, mas não está no caminho do prato, é apoio: o contador, o advogado, o RH."
+},
+{
+"t": "p",
+"text": "Na companhia de água é igual. O caminho da água é: projetar, comprar energia e peças, bombear, incentivar o uso racional, medir e cobrar. Folha de pagamento, jurídico, financeiro e diretoria são o apoio. E, como no restaurante, dá para ganhar valor com o fornecedor (negociar energia mais barata) e com o cliente (ajudar o irrigante a gastar menos água)."
+}
+]
+},
+{
+"code": "C-VIII.2",
+"assunto": "Posicionamento estratégico (liderança em custos, diferenciação e foco) e sensibilidade a aumentos de custo",
+"resumo": "Quem compete por liderança em custos trabalha com margens menores e é mais sensível a qualquer aumento de custo; por isso precisa de custeio detalhado e de comparação contínua com os concorrentes. Quem se diferencia cobra mais pelo valor percebido e tem mais folga. O foco atende um nicho específico.",
+"professor": [
+{
+"t": "p",
+"text": "a) A resina sobe 10%, mas pesa diferente em cada fábrica. O aumento do custo total é a participação da resina vezes 10%:"
+},
+{
+"t": "bul",
+"items": [
+"L: 50% × 10% = 5% a mais. Novo custo: 85,00 × 1,05 = 89,25. Margem: 100,00 − 89,25 = 10,75 (10,75% do preço).",
+"D: 40% × 10% = 4% a mais. Novo custo: 112,00 × 1,04 = 116,48. Margem: 140,00 − 116,48 = 23,52 (16,80% do preço)."
+]
+},
+{
+"t": "p",
+"text": "b) Variação da margem: L cai de 15,00 para 10,75, ou −28,33%. D cai de 28,00 para 23,52, ou −16,00%."
+},
+{
+"t": "p",
+"text": "c) Para recuperar a margem percentual original, divido o novo custo por (1 − margem original): L 89,25 ÷ 0,85 = 105,00; D 116,48 ÷ 0,80 = 145,60."
+},
+{
+"t": "p",
+"text": "d) A L é mais vulnerável: margem menor e resina pesando mais. O mesmo aumento come uma fatia muito maior do lucro dela. É por isso que o slide 73 recomenda a quem lidera em custos ter custeio detalhado e acompanhar de perto os concorrentes."
+},
+{
+"t": "p",
+"text": "e) Tubo mais barato do Nordeste para grandes construtoras: liderança em custos. Garantia de 50 anos e assistência na obra: diferenciação. Só fruticultura irrigada de uma região, sob medida: foco."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Pense em duas lanchonetes. Uma vende o hambúrguer mais barato da cidade e lucra pouco em cada um. A outra vende um hambúrguer artesanal, mais caro, e lucra bem mais por unidade."
+},
+{
+"t": "p",
+"text": "Se o preço da carne sobe, a lanchonete barata sente muito mais: a carne pesa mais no custo dela e a margem já era apertada. A artesanal sente, mas tem folga."
+},
+{
+"t": "p",
+"text": "No exercício, com a resina 10% mais cara, a margem da fábrica L (preço baixo) cai 28,33%, e a da D (diferenciada) cai 16,00%. Para voltar à margem de antes, L teria de cobrar 105,00 e D, 145,60."
+}
+]
+},
+{
+"code": "C-VIII.3",
+"assunto": "Direcionadores de custo estruturais e de execução",
+"resumo": "Direcionadores estruturais são as escolhas de longo prazo que definem a estrutura de custos (escala, escopo, integração vertical, tecnologia, complexidade). Direcionadores de execução são a capacidade de operar bem essa estrutura (utilização da capacidade, qualidade, layout, capacitação). A gestão estratégica mostra que escala só reduz o custo se vier acompanhada de boa utilização.",
+"professor": [
+{
+"t": "p",
+"text": "a) A pergunta para classificar é: a decisão muda a estrutura da empresa ou melhora a forma de operar a estrutura que já existe?"
+},
+{
+"t": "bul",
+"items": [
+"Estruturais: planta com o dobro da capacidade (escala), fabricar a própria resina (integração vertical), extrusoras automáticas (tecnologia) e ampliar de 12 para 40 diâmetros (escopo e complexidade).",
+"Execução: qualidade total (gestão da qualidade), novo layout, treinamento para troca rápida (capacitação) e um segundo cliente para ocupar a fábrica (utilização da capacidade)."
+]
+},
+{
+"t": "p",
+"text": "b) Custo fixo unitário = fixos ÷ produção; custo total unitário = fixo unitário + 40,00 de variável."
+},
+{
+"t": "bul",
+"items": [
+"Planta atual com 6.000: 600.000 ÷ 6.000 = 100,00; total 140,00.",
+"Planta atual com 9.000: 66,67; total 106,67.",
+"Planta nova com 12.000: 1.000.000 ÷ 12.000 = 83,33; total 123,33.",
+"Planta nova com 20.000: 50,00; total 90,00."
+]
+},
+{
+"t": "p",
+"text": "c) A planta nova iguala o custo fixo unitário da atual com 9.000 unidades quando 1.000.000 ÷ q = 66,67, ou seja, q = 15.000 unidades."
+},
+{
+"t": "p",
+"text": "d) A visão tradicional vê o custo só como função do volume. A visão estratégica vê que a escala (estrutural) só compensa com utilização (execução): a planta nova com 12.000 unidades, 60% ocupada, custa mais por unidade que a atual com 9.000, 90% ocupada."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Pense em comprar um ônibus maior para uma linha de transporte. Comprar o ônibus é uma decisão estrutural: muda o tamanho do negócio. Encher o ônibus de passageiros é execução: é operar bem o que você tem."
+},
+{
+"t": "p",
+"text": "Um ônibus grande e meio vazio custa mais por passageiro que um pequeno e cheio. No exercício: a planta nova com 12.000 unidades custa 123,33 por unidade, mais que a atual com 9.000 (106,67). Só a partir de 15.000 unidades a planta nova empata, e cheia, com 20.000, chega a 90,00."
+}
+]
+},
+{
+"code": "C-VIII.4",
+"assunto": "Just in Time e custo de manter estoques",
+"resumo": "Manter estoque custa: o capital parado (custo de oportunidade), a obsolescência e as perdas, e a armazenagem. O Just in Time reduz o estoque ao mínimo, mas pode trazer custos novos, como fornecedores integrados mais caros e programas de qualidade. A decisão compara os dois lados. Com estoques quase nulos, absorção e custeio variável dão o mesmo lucro.",
+"professor": [
+{
+"t": "p",
+"text": "a) Antes do Just in Time, com estoque médio de 2.000.000:"
+},
+{
+"t": "bul",
+"items": [
+"Custo de oportunidade: 1,2% × 2.000.000 = 24.000.",
+"Obsolescência e perdas: 0,5% × 2.000.000 = 10.000.",
+"Armazenagem: 15.000.",
+"Total: 49.000 por mês."
+]
+},
+{
+"t": "p",
+"text": "Depois, com estoque 80% menor, 400.000:"
+},
+{
+"t": "bul",
+"items": [
+"Custo de oportunidade: 4.800.",
+"Obsolescência e perdas: 2.000.",
+"Armazenagem: 4.000.",
+"Novos custos: 1% a mais sobre compras de 1.500.000 = 15.000, e o programa de qualidade, 8.000.",
+"Total: 33.800 por mês."
+]
+},
+{
+"t": "p",
+"text": "b) Ganho líquido: 49.000 − 33.800 = 15.200 por mês. Repare que os custos novos (23.000) comem boa parte da economia; sem colocá-los na conta, o ganho pareceria muito maior."
+},
+{
+"t": "p",
+"text": "c) A diferença de lucro entre absorção e custeio variável vem só do custo fixo que fica guardado no estoque. Sem estoque (produção = vendas), todo o custo fixo do período vai para o resultado nos dois métodos, e os lucros ficam iguais. Por isso, com Just in Time, o custeio variável é suficiente."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Pense numa despensa lotada. Dinheiro parado em comida no armário não rende nada no banco, uma parte vence e vai para o lixo, e você ainda precisa de espaço para guardar."
+},
+{
+"t": "p",
+"text": "Comprar só o que vai usar na semana libera dinheiro, reduz o desperdício e o espaço. Mas o mercadinho perto de casa, que entrega na hora, cobra um pouco mais caro, e você precisa se organizar melhor."
+},
+{
+"t": "p",
+"text": "No exercício: manter a despensa cheia custava 49.000 por mês. Com Just in Time, cai para 33.800, já contando o fornecedor mais caro e o programa de qualidade. Sobram 15.200 por mês de ganho."
+}
+]
+},
+{
+"code": "C-VIII.5",
+"assunto": "Gestão baseada em atividades (ABM): atividades que agregam e que não agregam valor",
+"resumo": "O ABM usa as informações do ABC para melhorar a gestão: identificar as atividades que não agregam valor para o cliente (inspecionar, movimentar, preparar máquinas, retrabalhar), reduzi-las e recalcular o custo dos produtos. A economia só é real se os recursos liberados forem cortados ou usados em outra coisa.",
+"professor": [
+{
+"t": "p",
+"text": "a) Primeiro, o ABC. Taxa de cada atividade = custo ÷ total do direcionador: inspeção 80.000 ÷ 200 = 400; movimentação 60.000 ÷ 600 = 100; setup 90.000 ÷ 300 = 300; usinagem 400.000 ÷ 8.000 = 50; retrabalho 50.000 ÷ 500 = 100; embalagem 70.000 ÷ 700 = 100. Cada produto paga pelo que consome: M soma 348.000 (34,80 por unidade) e N soma 402.000 (201,00 por unidade). N é pequeno em volume, mas consome muita inspeção, setup e retrabalho."
+},
+{
+"t": "p",
+"text": "b) Do ponto de vista do cliente, usinar e embalar agregam valor. Inspecionar, movimentar, preparar máquinas e retrabalhar não agregam. Juntas, essas quatro custam 280.000 de 750.000: 37,33%."
+},
+{
+"t": "p",
+"text": "c) As ações:"
+},
+{
+"t": "bul",
+"items": [
+"Inspeção: corta 75%, sobra 20.000, mais 10.000 do programa de certificação, total de 30.000.",
+"Setup: cada um fica 40% mais barato, 90.000 vira 54.000.",
+"Movimentação: cai à metade, 30.000.",
+"Retrabalho: cai 60%, 20.000."
+]
+},
+{
+"t": "p",
+"text": "Novo total: 604.000. Economia de 146.000."
+},
+{
+"t": "p",
+"text": "d) Recalculando por produto: M fica com 312.300 (31,23 por unidade) e N com 291.700 (145,85 por unidade). Quem mais ganha é N, justamente o que mais consumia as atividades sem valor."
+},
+{
+"t": "p",
+"text": "e) Atenção: o ABC mostra onde os recursos são consumidos, mas o dinheiro só aparece no resultado se as pessoas, o espaço e as máquinas liberados forem cortados ou usados em outra coisa. Senão, o custo continua lá, só que ocioso."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Pense em arrumar uma cozinha bagunçada. Cozinhar e servir é o que o cliente quer: agrega valor. Procurar ingrediente, carregar panela de um lado para o outro, conferir de novo a compra e refazer o prato que queimou não agregam: o cliente não paga por isso."
+},
+{
+"t": "p",
+"text": "No exercício, essas tarefas sem valor custavam 280.000 de 750.000 (37,33%). Com fornecedor certificado, troca rápida, layout celular e qualidade, o custo total cai para 604.000: economia de 146.000."
+},
+{
+"t": "p",
+"text": "Mas a economia só aparece se você realmente dispensar o ajudante que vivia carregando panelas, ou colocá-lo para fazer outra coisa útil. Se ele continuar lá parado, o custo continua."
+}
+]
+},
+{
+"code": "C-VIII.6",
+"assunto": "ABC direcionado pelo tempo (TDABC), custo de servir e capacidade não usada",
+"resumo": "No TDABC, calcula-se o custo por minuto da capacidade prática e multiplica-se pelo tempo-padrão de cada atividade. O custo de servir cada cliente sai da soma das atividades que ele consome. O que sobra é o custo da capacidade não usada, que fica à parte, em vez de ser espalhado pelos clientes como no ABC convencional.",
+"professor": [
+{
+"t": "p",
+"text": "a) Capacidade prática: 10 analistas × 160 horas × 80% × 60 minutos = 76.800 minutos. Custo por minuto: 240.000 ÷ 76.800 = 3,1250."
+},
+{
+"t": "p",
+"text": "b) Minutos de cada atividade × 3,1250:"
+},
+{
+"t": "bul",
+"items": [
+"Pedidos de contrato: 300 × 45 = 13.500 min, 42.187,50.",
+"Chamados: 1.600 × 12 = 19.200 min, 60.000,00.",
+"Faturas: 6.000 × 4 + 2.000 × 3 + 150 × 10 = 31.500 min, 98.437,50.",
+"Visitas: 60 × 90 = 5.400 min, 16.875,00.",
+"Sobram 7.200 minutos não usados: 22.500,00."
+]
+},
+{
+"t": "p",
+"text": "c) Custo de servir. Indústria: 1 fatura remota sem contestação (4 min) + 2 chamados (24 min) = 28 min, 87,50; receita de 3.000, margem de 2.912,50. Irrigante: 1 fatura manual contestada (4 + 3 + 10 = 17 min) + 5 chamados (60 min) + 1 visita (90 min) = 167 min, 521,88; receita de 400, margem de −121,88."
+},
+{
+"t": "p",
+"text": "d) O ABC convencional dividiria os 240.000 inteiros só pelos minutos usados (69.600): 3,4483 por minuto, 10,3% mais. É como cobrar dos clientes o custo dos analistas parados. O TDABC mostra a ociosidade separada: ela é um problema de gestão da capacidade, não dos usuários."
+},
+{
+"t": "p",
+"text": "Uma ressalva: a margem negativa do irrigante não quer dizer, sozinha, que ele deva pagar mais. Em água bruta há tarifa regulada e política pública. O número serve para enxergar o custo de servir e agir sobre ele, por exemplo com medição remota e menos contestações."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Pense num salão de beleza que paga os profissionais por mês. Dividindo o custo do mês pelos minutos que eles podem trabalhar, sai um preço por minuto: aqui, 3,1250."
+},
+{
+"t": "p",
+"text": "Cada serviço consome um tempo. Um cliente que só faz uma coisa rápida (a indústria, 28 minutos) custa 87,50. Um cliente que pede muita coisa e ainda reclama da conta (o irrigante, 167 minutos) custa 521,88, mais do que paga."
+},
+{
+"t": "p",
+"text": "E os minutos em que os profissionais ficaram esperando cliente (7.200 minutos, 22.500,00) não são culpa de quem foi atendido. O TDABC deixa esse tempo parado à parte, em vez de embuti-lo no preço de todo mundo."
+}
+]
+},
+{
+"code": "C-VIII.7",
+"assunto": "Teoria das restrições: ganho (contabilidade de ganhos) × margem de contribuição tradicional",
+"resumo": "Na teoria das restrições, o ganho é o preço menos só os materiais (custos realmente variáveis); a mão de obra costuma ser tratada como despesa operacional fixa. Com uma máquina gargalo, prioriza-se o produto de maior ganho por minuto do gargalo. A resposta certa depende de como a mão de obra se comporta de verdade.",
+"professor": [
+{
+"t": "p",
+"text": "a) Por unidade e por minuto do gargalo:"
+},
+{
+"t": "bul",
+"items": [
+"Margem tradicional (preço − materiais − MOD): K 30,00 (2,0000 por minuto) e L 35,00 (1,7500 por minuto).",
+"Ganho da TOC (preço − materiais): K 50,00 (3,3333 por minuto) e L 70,00 (3,5000 por minuto)."
+]
+},
+{
+"t": "p",
+"text": "Repare que os dois critérios invertem a prioridade: pela margem tradicional vem K; pelo ganho vem L."
+},
+{
+"t": "p",
+"text": "b) Plano pela margem tradicional: K primeiro, 1.000 unidades (15.000 minutos), e L com o que sobra, 9.000 ÷ 20 = 450. Plano pelo ganho: L primeiro, 800 unidades (16.000 minutos), e K com o resto, 533 (sobram 5 minutos). Trocando 2 L por 3 K, os 24.000 minutos fecham: K 536 e L 798."
+},
+{
+"t": "p",
+"text": "c) Se a folha de MOD é fixa de verdade (40.000 por semana), o lucro é ganho menos despesas operacionais (70.000). Pela margem tradicional: 81.500 − 70.000 = 11.500. Pelo ganho, no ótimo inteiro: 82.660 − 70.000 = 12.660. O plano pelo ganho rende 1.160 a mais por semana."
+},
+{
+"t": "p",
+"text": "d) Se a MOD fosse realmente paga por peça, ela seria variável e a margem tradicional estaria certa: o plano pela margem dá 45.750 contra 44.010 do outro. A lição: a resposta depende do comportamento real da mão de obra."
+},
+{
+"t": "p",
+"text": "e) Um minuto extra no gargalo vale o ganho por minuto do produto que estava ficando de fora, K: até 3,3333. Comprar a 1,50 compensa: atender toda a demanda exige 7.000 minutos extras, que geram 23.340 de ganho e custam 10.500. Sobram 12.840 por semana."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Pense num forno de padaria que só funciona 24.000 minutos por semana e é disputado por dois produtos: pão K e bolo L."
+},
+{
+"t": "p",
+"text": "O que importa é quanto cada um rende por minuto de forno. Se o salário dos padeiros é fixo (pago de qualquer jeito), o rendimento é preço menos ingredientes: o bolo rende 3,50 por minuto e o pão rende 3,33. Bolo primeiro."
+},
+{
+"t": "p",
+"text": "Mas se os padeiros recebessem por unidade feita, o salário entraria na conta, e o pão passaria a render mais por minuto. A ordem muda conforme o jeito de pagar a equipe."
+},
+{
+"t": "p",
+"text": "E se der para alugar mais tempo de forno a 1,50 o minuto, vale a pena, porque cada minuto a mais rende 3,33: atendendo toda a demanda, sobram 12.840 por semana."
+}
+]
+},
+{
+"code": "C-VIII.8",
+"assunto": "Os cinco passos da teoria das restrições: identificar, explorar, subordinar, elevar e repetir",
+"resumo": "A produção de um sistema é limitada pela sua etapa mais lenta (a restrição). Os cinco passos são: identificar a restrição, explorá-la ao máximo (sem desperdiçar o tempo dela), subordinar o resto do sistema ao ritmo dela, elevar sua capacidade se valer a pena e, quando a restrição mudar, voltar ao primeiro passo.",
+"professor": [
+{
+"t": "p",
+"text": "a) Passo 1, identificar: a etapa mais lenta abaixo da demanda é a usinagem, com 40 peças por hora (a demanda é de 48). Ela é o gargalo."
+},
+{
+"t": "p",
+"text": "b) Hoje, a usinagem perde 15% do tempo esperando material e 5% das peças que ela processa já vinham com defeito do corte e são sucateadas no fim."
+},
+{
+"t": "eq",
+"parts": [
+"40 × (1 − 0,15) × (1 − 0,05) = 32,3 peças boas por hora;   32,3 × 8 × 120,00 = 31.008,00 por dia"
+]
+},
+{
+"t": "p",
+"text": "c) Passo 2, explorar: um pulmão de material antes da usinagem acaba a espera, e a inspeção antes dela garante que só entram peças boas. A usinagem passa a entregar 40 peças boas por hora: 40 × 8 × 120,00 = 38.400,00 por dia, 7.392,00 a mais. Sem comprar nenhuma máquina."
+},
+{
+"t": "p",
+"text": "d) Passo 3, subordinar: o corte deve trabalhar no ritmo da usinagem, que é o tambor. Como 5% saem com defeito, o corte precisa de cerca de 42,1 peças por hora para entregar 40 boas. O pulmão protege o gargalo contra paradas, e a corda é o sinal que libera material no corte só quando a usinagem consome. Produzir mais no corte só cria estoque."
+},
+{
+"t": "p",
+"text": "e) Passo 4, elevar: a segunda máquina leva a usinagem a 65 peças por hora, mas a linha passa a ser limitada pela montagem, com 45. Ganho adicional: (45 − 40) × 8 × 120,00 = 4.800,00 por dia, menos 2.800,00 de custo: 2.000,00 por dia. Vale a pena. Passo 5: a restrição agora é a montagem, e o ciclo recomeça."
+}
+],
+"outra": [
+{
+"t": "p",
+"text": "Pense numa fila de pessoas passando baldes de água de mão em mão. A fila anda na velocidade da pessoa mais lenta. Aqui, essa pessoa é a usinagem."
+},
+{
+"t": "bul",
+"items": [
+"Identificar: descobrir quem é o mais lento.",
+"Explorar: garantir que ele nunca fique de mãos vazias esperando balde e que não receba balde furado. Só isso já leva a produção de 32,3 para 40 por hora.",
+"Subordinar: os outros não devem correr mais que ele, senão só acumulam baldes no chão.",
+"Elevar: colocar uma segunda pessoa ajudando o mais lento, se compensar. Aqui compensa: 2.000 a mais por dia.",
+"Repetir: agora a mais lenta passou a ser a montagem, e recomeça-se."
+]
+}
+]
 }
 ]
