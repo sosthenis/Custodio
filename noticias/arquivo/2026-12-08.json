@@ -1,0 +1,54 @@
+{
+  "data": "2026-12-08",
+  "gerado": "2026-12-08T08:51:10Z",
+  "itens": [
+    {
+      "titulo": "Focus: mercado eleva IPCA de 2027 a 5,32% e mantém Selic em 13,75% antes do Copom",
+      "resumo": "No último Focus antes do Copom de quarta (9), a mediana do IPCA subiu para 5,18% em 2026 e 5,32% em 2027. A Selic projetada segue em 13,75% no fim de 2026 e 13% em 2027; o PIB de 2027 caiu para 0,71%.",
+      "custos": "Inflação esperada acima de 5% em 2027 deve entrar nas premissas do orçamento e dos reajustes de contratos da empresa.",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/economia/boletim-focus-projecoes-macroeconomicas-07122026/",
+      "data": "2026-12-07"
+    },
+    {
+      "titulo": "IGP-DI sobe 1,70% em novembro, acima do previsto, com pressão dos alimentos",
+      "resumo": "A FGV registrou alta de 1,70% no IGP-DI de novembro, ante 1,15% em outubro e previsão de 1,50%. Os preços ao produtor subiram 2,28%, o IPC 0,48% e o INCC 0,19%; em 12 meses, o índice acumula 6,80%.",
+      "custos": "Contratos corrigidos por IGP sobem bem mais que os atrelados ao IPCA; o INCC menor no mês alivia orçamentos de obras.",
+      "fonte": "IstoÉ Dinheiro (dados da FGV)",
+      "url": "https://istoedinheiro.com.br/igp-di-novembro-2026-inflacao-alimentos-fgv",
+      "data": "2026-12-07"
+    },
+    {
+      "titulo": "Pacote fiscal prevê teto de 1,8% para alta real de gastos e CSLL de 25% para bancos",
+      "resumo": "Anunciado na segunda (7), o pacote estima economia de R$ 78,4 bilhões em 2027. Limita a 1,8% ao ano o aumento real das despesas quando a dívida estiver em alta e corta 30% das emendas e do custeio administrativo, exceto saúde e educação.",
+      "custos": "Corte no custeio federal e nas emendas pode reduzir repasses para obras hídricas; convém rever as fontes de financiamento de 2027.",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-bancos",
+      "data": "2026-12-07"
+    },
+    {
+      "titulo": "Dólar cai 0,30% e fecha a R$ 5,69 no dia do pacote fiscal; Ibovespa recua 0,83%",
+      "resumo": "O dólar comercial fechou a segunda (7) em R$ 5,6914, após cair mais de 1% na mínima. Perdeu força à tarde porque parte do mercado esperava um limite de gastos de 1,5%. O Ibovespa caiu 0,83%, pressionado por bancos.",
+      "custos": "Câmbio perto de R$ 5,70 mantém caros equipamentos e insumos importados; as compras de 2027 devem prever margem cambial.",
+      "fonte": "Diário do Comércio (Agência Estadão)",
+      "url": "https://diariodocomercio.com.br/financas/dolar-perde-forca-bolsa-recua-ajuste-fiscal/",
+      "data": "2026-12-07"
+    },
+    {
+      "titulo": "Reforma tributária: Receita prevê cerca de 30 atos com o Comitê do IBS até o fim do ano",
+      "resumo": "Segundo a Receita Federal, cerca de 30 atos conjuntos com o Comitê Gestor do IBS devem sair a partir desta semana, com regras de crédito presumido do produtor rural e do setor imobiliário. O objetivo é publicá-los antes de janeiro.",
+      "custos": "Regras de crédito de CBS e IBS definidas nesses atos afetam o custo líquido de insumos e obras; acompanhe antes de fechar o orçamento.",
+      "fonte": "Portal Reforma Tributária",
+      "url": "https://www.reformatributaria.com/governo/receita-e-comite-gestor-devem-publicar-muitos-atos-conjuntos-sobre-a-reforma-a-partir-desta-semana",
+      "data": "2026-12-07"
+    },
+    {
+      "titulo": "Casal reajusta em 5,10% a tarifa de água em 10 cidades de Alagoas a partir de 8/12",
+      "resumo": "A Arsal homologou, pela Resolução nº 302/2026, reajuste de 5,10% nas faturas da Casal emitidas a partir de 8 de dezembro em 10 municípios, como Arapiraca. O m³ residencial até 10 m³ passa de R$ 7,28 para R$ 7,65.",
+      "custos": "Caso de reajuste regulado: compare o percentual concedido com a variação dos custos de operação, energia e insumos do serviço de água.",
+      "fonte": "Tribuna do Sertão",
+      "url": "https://www.tribunadosertao.com.br/cidades/2026/12/07/1038970-conta-de-agua-da-casal-sobe-510-a-partir-de-terca-em-arapiraca-e-outras-nove-cidades",
+      "data": "2026-12-07"
+    }
+  ]
+}
