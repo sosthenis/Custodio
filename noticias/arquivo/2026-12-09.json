@@ -1,0 +1,54 @@
+{
+  "data": "2026-12-09",
+  "gerado": "2026-12-09T08:52:25Z",
+  "itens": [
+    {
+      "titulo": "IPC-S acelera para 0,66% no início de dezembro, puxado por tomate e conta de luz",
+      "resumo": "Na 1ª quadrissemana de dezembro, o IPC-S da FGV subiu 0,66%, ante 0,48% no fechamento de novembro, e acumula 4,74% em 12 meses. A tarifa residencial de eletricidade passou de 1,82% para 3,23%; Alimentação foi de 1,70% para 2,25%.",
+      "custos": "Energia pesa no bombeamento e nas adutoras; a alta da tarifa elétrica no índice reforça a revisão das premissas de custeio para 2027.",
+      "fonte": "O Povo (Agência Estado, dados da FGV)",
+      "url": "https://www.opovo.com.br/noticias/economia/2026/12/08/fgv-ipc-s-sobe-066-na-1-quadrissemana-de-dezembro-apos-alta-de-048-em-novembro.html",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Copom decide a Selic nesta quarta; opções da B3 apontam 97% de chance de manter 13,75%",
+      "resumo": "O Copom encerra nesta quarta (9) a última reunião de 2026, e o mercado espera a Selic mantida em 13,75% pela segunda vez seguida. Nas opções de Copom da B3, a manutenção tinha 97% de probabilidade em 3/12.",
+      "custos": "Juro básico de 13,75% mantém caro o financiamento de obras hídricas e alto o custo de oportunidade dos recursos em caixa.",
+      "fonte": "Bora Investir (B3)",
+      "url": "https://borainvestir.b3.com.br/noticias/copom-deve-manter-a-selic-em-1375-mas-mercado-esta-atento-a-aprovacao-do-pacote-fiscal-e-ao-tom-do-comunicado/",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Dólar sobe e fecha a R$ 5,72 com mercado cético sobre o pacote fiscal",
+      "resumo": "O dólar fechou a terça (8) em R$ 5,72, alta de cerca de 0,56%, após tocar R$ 5,80 pela manhã. Parte do mercado vê o pacote fiscal como insuficiente para estabilizar a dívida; a expectativa de alta de juros nos EUA também pesou.",
+      "custos": "Dólar em alta encarece bombas e componentes eletromecânicos importados; vale atualizar a taxa de câmbio usada nos orçamentos de aquisição.",
+      "fonte": "Metrópoles",
+      "url": "https://www.metropoles.com/brasil/dolar-fecha-sessao-em-alta-a-r-572-apos-pacote-fiscal-do-governo",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Aneel aprova reajuste médio de 6,79% na conta de luz da Energisa Acre a partir de 13/12",
+      "resumo": "A Aneel aprovou na terça (8) o reajuste anual da Energisa Acre, que atende mais de 315 mil unidades em 22 municípios. O efeito médio é de 6,79%: 7,93% na baixa tensão, 8,22% no residencial e 2,13% na alta tensão.",
+      "custos": "Reajuste diferente por nível de tensão mostra por que a classificação tarifária das unidades de bombeamento muda o custo da energia.",
+      "fonte": "SBT News",
+      "url": "https://sbtnews.sbt.com.br/noticia/brasil/conta-de-luz-no-acre-tera-reajuste-medio-de-6-79-a-partir-de-13",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "CNI: 68,2% das indústrias pretendem subir preços de venda nos próximos três meses",
+      "resumo": "Levantamento da CNI com 203 indústrias, feito de 16 a 27 de novembro, mostra 68,2% planejando aumentar preços. Para 76,5%, a margem líquida deve cair, e 43,8% esperam mais dívidas bancárias.",
+      "custos": "Fornecedores industriais devem repassar custos; licitações e reajustes de contratos de materiais tendem a vir mais altos nos próximos meses.",
+      "fonte": "O Povo (Agência Estado)",
+      "url": "https://www.opovo.com.br/noticias/economia/2026/12/08/quase-70-das-industrias-preveem-aumento-de-precos-de-venda-nos-proximos-tres-meses-diz-cni.html",
+      "data": "2026-12-08"
+    },
+    {
+      "titulo": "Tarcísio defende tarifas da Sabesp e diz que dividendos do Estado contêm reajustes",
+      "resumo": "Em fórum da XP em São Paulo, na segunda (7), o governador Tarcísio de Freitas rebateu críticas à Sabesp e afirmou que dividendos recebidos pelo Estado ajudam a conter reajustes. As tarifas subiram 6,11% em janeiro de 2026.",
+      "custos": "Usar dividendos para segurar tarifa desloca custo do usuário para o acionista público; tema útil para discutir política tarifária na disciplina.",
+      "fonte": "Diário do Grande ABC",
+      "url": "https://www.dgabc.com.br/Noticia/4372833/tarcisio-rebate-criticas-de-turma-ideologica-a-sabesp-e-defende-tarifas",
+      "data": "2026-12-07"
+    }
+  ]
+}
