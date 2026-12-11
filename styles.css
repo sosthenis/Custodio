@@ -881,3 +881,13 @@ html, body { background: #F2F5FC; }
 .ag-resp { background: var(--cg-soft); border-radius: 10px; padding: 10px 12px; }
 .ag-det { margin-top: 8px; }
 .ag-nota { background: var(--cg-soft); border-radius: 10px; padding: 10px 12px; }
+
+/* Custodio fechado (trava.js) */
+.cx-trava { position: fixed; inset: 0; z-index: 2147483000; background: var(--cg-bg, #F6F9FD); display: flex; align-items: center; justify-content: center; padding: 20px; overflow: auto; }
+.cx-trava-box { max-width: 380px; width: 100%; background: #fff; border: 1px solid var(--cg-line); border-radius: 16px; padding: 24px; display: grid; gap: 12px; text-align: center; }
+.cx-trava-box h1 { font-size: 20px; margin: 0; }
+.cx-trava-box p { margin: 0; }
+.cx-trava-form { display: grid; gap: 8px; }
+.cx-trava-form input { font: inherit; padding: 10px 12px; border: 1px solid var(--cg-line); border-radius: 10px; }
+.cx-trava-msg { font-size: 14px; color: var(--cg-muted); min-height: 1em; }
+html.cx-trancado body > *:not(#cx-trava) { visibility: hidden !important; }

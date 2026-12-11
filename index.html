@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="cx-trancado">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -16,6 +16,15 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<div id="cx-trava" class="cu-app cx-trava" role="dialog" aria-modal="true" aria-labelledby="cx-trava-h">
+  <div class="cx-trava-box">
+    <h1 id="cx-trava-h">Custodio fechado temporariamente</h1>
+    <p>O app está liberado só para o administrador por enquanto.</p>
+    <button type="button" class="cu-btn" data-trava-google>Entrar com Google</button>
+    <form class="cx-trava-form" autocomplete="on"><input name="email" type="email" placeholder="E-mail" autocomplete="email" required><input name="senha" type="password" placeholder="Senha" autocomplete="current-password" required><button type="submit" class="cu-btn cu-ghost">Entrar com e-mail e senha</button></form>
+    <p class="cx-trava-msg" data-trava-msg aria-live="polite"></p>
+  </div>
+</div>
 <div id="dash-root">
 <div class="cu-app" id="cu-app">
   <header class="cx-bar">
@@ -704,6 +713,7 @@
 <script src="cloud-config.js"></script>
 <script src="novidades.js"></script>
 <script src="cloud.js"></script>
+<script src="trava.js"></script>
 <script src="avisos.js"></script>
 <script src="boasvindas.js"></script>
 <script src="mural.js"></script>
