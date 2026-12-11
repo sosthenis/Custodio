@@ -31,6 +31,7 @@
         <button type="button" class="cu-tab" data-tab="teoria" aria-selected="false">Teoria</button>
         <button type="button" class="cu-tab" data-tab="mural" aria-selected="false">Mural</button>
         <button type="button" class="cu-tab" data-tab="disciplina" aria-selected="false">Disciplina</button>
+        <button type="button" class="cu-tab" data-tab="aguas" aria-selected="false">Águas do Amanhã</button>
         <button type="button" class="cu-tab" data-tab="artigo" aria-selected="false">Artigo</button>
         <button type="button" class="cu-tab" data-tab="llms" aria-selected="false">LLMs</button>
         <button type="button" class="cu-tab" data-tab="links" aria-selected="false">Links</button>
@@ -68,6 +69,7 @@
   <div class="cx-mais-fundo" id="cx-mais-fundo" hidden></div>
   <nav class="cx-mais-menu" id="cx-mais-menu" aria-label="Mais seções" hidden>
     <div class="cx-mais-topo"><b>Mais seções</b><button type="button" class="cx-mais-fechar" aria-label="Fechar o menu">×</button></div>
+    <button type="button" class="cu-tab" data-tab="aguas">Projeto Águas do Amanhã</button>
     <button type="button" class="cu-tab" data-tab="mural">Mural e tira-dúvidas</button>
     <button type="button" class="cu-tab" data-tab="disciplina">Disciplina</button>
     <button type="button" class="cu-tab" data-tab="artigo">Artigo</button>
@@ -83,6 +85,10 @@
     <!-- ============ INÍCIO ============ -->
     <section class="cu-sec" id="inicio">
       <section class="cx-card cx-wide cx-cust" data-draw="custodio" aria-label="Saudação do Custódio" style="margin-bottom:20px"></section>
+      <section class="cx-card cx-wide ag-home" aria-labelledby="ag-home-h" style="margin-bottom:20px">
+        <div class="cx-sec-h"><h2 id="ag-home-h">Projeto Águas do Amanhã</h2><button type="button" class="cx-link" data-abrir="aguas">Abrir</button></div>
+        <p class="cu-foot">Aula de 11/12: apostila, caderno de casos com gabarito, boards do Decision Lab, suplemento e planilhas.</p>
+      </section>
       <div class="cx-row">
         <div class="cx-hero" data-draw="hero" data-source="progresso lista complementares"><p>Carregando…</p></div>
         <section class="cx-card cx-hoje" aria-labelledby="hoje-h">
@@ -327,6 +333,10 @@
     </section>
 
     <!-- ============ ARTIGO ============ -->
+    <section class="cu-sec" id="aguas" hidden>
+      <div id="ag-root"></div>
+    </section>
+
     <section class="cu-sec" id="artigo" hidden>
       <div class="cu-card cu-pad">
         <h2 class="cu-h2">Artigo da disciplina: roteiro teórico-empírico</h2>
@@ -699,6 +709,7 @@
 <script src="mural.js"></script>
 <script src="listas.js"></script>
 <script src="leituras.js"></script>
+<script src="aguas.js"></script>
 <script src="links.js"></script>
 <script src="custodio.js"></script>
 <script src="qr.js"></script>

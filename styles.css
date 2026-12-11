@@ -871,3 +871,13 @@ html, body { background: #F2F5FC; }
 .cx-wa-aviso[hidden] { display: none; }
 .cx-wa-aviso p { margin: 0; }
 .cu-app a.cx-wa-op2, .cx-wa-op2 { display: block; text-align: center; padding: 8px; border-radius: 8px; border: 1px solid #1E63C6; color: #1E63C6; font-weight: 700; text-decoration: none; background: #fff; }
+
+/* aba Projeto Águas do Amanhã (aguas.js) */
+.ag-seg { gap: 8px; flex-wrap: wrap; }
+.ag-arqs { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 8px; }
+.ag-arq .cu-li { width: 100%; }
+.ag-q { border-top: 1px solid var(--cg-line); padding-top: 12px; margin-top: 12px; }
+.ag-q p { margin: 0 0 8px; }
+.ag-resp { background: var(--cg-soft); border-radius: 10px; padding: 10px 12px; }
+.ag-det { margin-top: 8px; }
+.ag-nota { background: var(--cg-soft); border-radius: 10px; padding: 10px 12px; }

@@ -57,7 +57,7 @@
   };
 
   // ---------- navegação
-  const TABS = ['inicio', 'exercicios', 'solucoes', 'teoria', 'mural', 'disciplina', 'artigo', 'llms', 'links', 'importar'];
+  const TABS = ['inicio', 'exercicios', 'solucoes', 'teoria', 'mural', 'disciplina', 'aguas', 'artigo', 'llms', 'links', 'importar'];
   CU.openTab = (id) => {
     if (!TABS.includes(id)) id = 'inicio'; CU.state.tab = id;
     document.querySelectorAll('.cu-sec').forEach((s) => { s.hidden = s.id !== id; });
