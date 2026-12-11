@@ -1,0 +1,54 @@
+{
+  "data": "2026-12-11",
+  "gerado": "2026-12-11T08:51:50Z",
+  "itens": [
+    {
+      "titulo": "IPC-Fipe desacelera para 0,48% na 1ª quadrissemana de dezembro em São Paulo",
+      "resumo": "A Fipe divulgou na quarta (9) alta de 0,48% no custo de vida paulistano na primeira quadrissemana de dezembro, ante 0,50% em novembro. Alimentação subiu 1,07%, e habitação recuou 0,06%.",
+      "custos": "Alimentos acima de 1% pressionam contratos de fornecimento de refeições; convém conferir o índice de reajuste previsto antes das renovações.",
+      "fonte": "A Crítica (Agência Estado)",
+      "url": "https://acritica.net/economia/ipc-fipe-sobe-048-primeira-quadrissemana-dezembro/",
+      "data": "2026-12-09"
+    },
+    {
+      "titulo": "Dólar sobe 1,78% e fecha a R$ 5,7796 nesta quinta-feira (10)",
+      "resumo": "O dólar comercial encerrou a quinta (10) cotado a R$ 5,7796, alta de 1,78%, depois de fechar a R$ 5,6784 na véspera. Na sessão, oscilou entre R$ 5,6777 e R$ 5,7831, segundo a Reuters.",
+      "custos": "Câmbio mais alto encarece equipamentos, peças e insumos importados; orçamentos de compra feitos com cotação antiga podem subestimar o custo efetivo.",
+      "fonte": "Jovem Pan (dados da Reuters)",
+      "url": "https://jovempan.com.br/economia/dolar-fecha-10-12-2026/",
+      "data": "2026-12-10"
+    },
+    {
+      "titulo": "Aneel aprova reajuste médio de 14,40% na conta de luz da Energisa Rondônia",
+      "resumo": "A Aneel aprovou na terça (8) reajuste médio de 14,40% para cerca de 741 mil unidades em 52 municípios de Rondônia, a partir de 13/12. Residências terão alta de 17,14%, e a alta tensão, de 6,23%.",
+      "custos": "Energia é custo crítico do bombeamento; reajustes puxados por compra de energia e encargos mostram por que o orçamento deve prever a data-base da distribuidora.",
+      "fonte": "Canal Solar",
+      "url": "https://canalsolar.com.br/aneel-conta-de-luz-rondonia-rio-de-janeiro/",
+      "data": "2026-12-09"
+    },
+    {
+      "titulo": "Senado aprova projeto do ajuste fiscal com CSLL de 25% para bancos; texto volta à Câmara",
+      "resumo": "O Senado aprovou na quinta (10), por 47 a 25, o PL 6.155/2026, que cria a Cide-Digital de 5% sobre big techs e eleva a CSLL dos bancos de 20% para 25% a partir de abril de 2027. Alterado, o texto volta à Câmara.",
+      "custos": "CSLL maior para bancos pode ser repassada a juros e tarifas; vale acompanhar o custo de financiamentos e serviços bancários contratados para 2027.",
+      "fonte": "Agência Senado",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/ajuste-fiscal-projeto-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara",
+      "data": "2026-12-10"
+    },
+    {
+      "titulo": "Prazo da tarifa social de água e esgoto termina nesta sexta (11); 2.178 cidades já aplicam",
+      "resumo": "Levantamento de outubro da ANA aponta a tarifa social implantada em 2.178 municípios, ante 1.933 em setembro; 385 seguem em reequilíbrio econômico-financeiro. O desconto é de 50% nos primeiros 15 m³ mensais, e o prazo nacional de adequação termina em 11/12.",
+      "custos": "Desconto obrigatório reduz a receita por metro cúbico faturado; prestadores precisam estimar o efeito no equilíbrio econômico-financeiro e na tarifa dos demais usuários.",
+      "fonte": "FDR (dados da ANA)",
+      "url": "https://fdr.com.br/direitos-beneficios/tarifa-social-de-agua-ja-foi-implantada-em-2-178-municipios/",
+      "data": "2026-12-09"
+    },
+    {
+      "titulo": "Receita diz ao STF que adiar a CBS por um ano custaria R$ 65,46 bilhões à União",
+      "resumo": "Em notas técnicas enviadas ao STF na ADI 8.053, que pede o adiamento da CBS prevista para janeiro de 2027, a Receita estima perda de R$ 65,46 bilhões em 2027. Autoras da ação, CNA, CNC e CNT veem custo fiscal quase nulo.",
+      "custos": "Sem decisão do STF, empresas devem manter sistemas, cadastros e contratos prontos para a CBS em janeiro; o custo de adequação existe nos dois cenários.",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://reformatributaria.com/justica/receita-stf-adiamento-reforma-tributaria-65-bilhoes",
+      "data": "2026-12-10"
+    }
+  ]
+}

@@ -1,54 +1,54 @@
 {
-  "data": "2026-12-10",
-  "gerado": "2026-12-10T08:52:37Z",
+  "data": "2026-12-11",
+  "gerado": "2026-12-11T08:51:50Z",
   "itens": [
     {
-      "titulo": "Copom mantém Selic em 13,75% por unanimidade na última reunião de 2026",
-      "resumo": "Na quarta (9), o Copom manteve a Selic em 13,75% ao ano pela segunda reunião seguida, em decisão unânime. O comunicado vê cenário desafiador e chama a taxa de substancialmente contracionista; o IPCA-15 de novembro acumula 4,64% em 12 meses.",
-      "custos": "Selic parada em 13,75% mantém alto o custo de capital nas análises de investimento e o custo de oportunidade do dinheiro em caixa.",
-      "fonte": "O Tempo",
-      "url": "https://www.otempo.com.br/economia/2026/12/9/em-ultima-reuniao-do-ano-copom-mantem-taxa-selic-em-13-75",
+      "titulo": "IPC-Fipe desacelera para 0,48% na 1ª quadrissemana de dezembro em São Paulo",
+      "resumo": "A Fipe divulgou na quarta (9) alta de 0,48% no custo de vida paulistano na primeira quadrissemana de dezembro, ante 0,50% em novembro. Alimentação subiu 1,07%, e habitação recuou 0,06%.",
+      "custos": "Alimentos acima de 1% pressionam contratos de fornecimento de refeições; convém conferir o índice de reajuste previsto antes das renovações.",
+      "fonte": "A Crítica (Agência Estado)",
+      "url": "https://acritica.net/economia/ipc-fipe-sobe-048-primeira-quadrissemana-dezembro/",
       "data": "2026-12-09"
     },
     {
-      "titulo": "Dólar recua 0,54% e fecha a R$ 5,6784 nesta quarta-feira (9)",
-      "resumo": "O dólar comercial terminou a quarta-feira (9) cotado a R$ 5,6784, queda de 0,54% no dia. Ao longo da sessão, a moeda oscilou entre R$ 5,6728 e R$ 5,7175, segundo dados da Reuters.",
-      "custos": "Real mais forte barateia, na margem, equipamentos e peças importados; vale registrar a taxa usada em cada orçamento de compra para comparar com a efetiva.",
+      "titulo": "Dólar sobe 1,78% e fecha a R$ 5,7796 nesta quinta-feira (10)",
+      "resumo": "O dólar comercial encerrou a quinta (10) cotado a R$ 5,7796, alta de 1,78%, depois de fechar a R$ 5,6784 na véspera. Na sessão, oscilou entre R$ 5,6777 e R$ 5,7831, segundo a Reuters.",
+      "custos": "Câmbio mais alto encarece equipamentos, peças e insumos importados; orçamentos de compra feitos com cotação antiga podem subestimar o custo efetivo.",
       "fonte": "Jovem Pan (dados da Reuters)",
-      "url": "https://jovempan.com.br/economia/dolar-fecha-09-12-2026/",
-      "data": "2026-12-09"
-    },
-    {
-      "titulo": "Estudo da Aneel propõe tarifa de luz por horário; conta de quem tem solar pode subir",
-      "resumo": "Estudo técnico da Aneel, ainda sem aval da diretoria, propõe a Tarifa Hora Certa, com preço mais alto em três horas do início da noite nos dias úteis. A adoção começaria em abril de 2028 para consumo a partir de 1.800 kWh/mês.",
-      "custos": "Preço por horário reforça a lógica da modulação de carga: deslocar bombeamento para fora do pico reduz o custo da energia sem alterar o volume.",
-      "fonte": "O Tempo (Folhapress)",
-      "url": "https://www.otempo.com.br/economia/2026/12/9/governo-estuda-nova-tarifa-pode-baratear-luz-para-3-4-milhoes-e-encarecer-energia-solar-entenda",
-      "data": "2026-12-09"
-    },
-    {
-      "titulo": "Câmara aprova ajuste fiscal com CSLL maior para bancos e cobrança sobre big techs",
-      "resumo": "A Câmara aprovou na quarta (9) o projeto de receitas do ajuste fiscal (texto-base: 361 a 122), que segue ao Senado. Ele eleva a CSLL dos bancos de 20% para 25% e cria cobrança de 5% sobre receitas digitais de big techs.",
-      "custos": "Tributo maior sobre bancos pode ser repassado ao crédito; convém acompanhar o custo de financiamentos de obras e as tarifas bancárias contratadas.",
-      "fonte": "SBT News",
-      "url": "https://sbtnews.sbt.com.br/noticia/politica/camara-aprova-projeto-do-ajuste-fiscal-que-preve-arrecadar-r-18-bi",
+      "url": "https://jovempan.com.br/economia/dolar-fecha-10-12-2026/",
       "data": "2026-12-10"
     },
     {
-      "titulo": "Levantamento aponta Sabesp abaixo de referências de cobertura em 248 de 371 cidades",
-      "resumo": "Com documentos da Arsesp (ano-base 2025), o ICL Notícias aponta 248 municípios abaixo da referência em ao menos um indicador de água ou esgoto, o que, ressalva, não prova sozinho descumprimento. As perdas somaram cerca de 30,5% da água distribuída em 2025.",
-      "custos": "Água perdida carrega custo de captação, tratamento e energia sem gerar receita; medir perdas por trecho é base para custear e precificar a água.",
-      "fonte": "ICL Notícias",
-      "url": "https://iclnoticias.com.br/sabesp-privatizada-abaixo-metas-cidades/",
+      "titulo": "Aneel aprova reajuste médio de 14,40% na conta de luz da Energisa Rondônia",
+      "resumo": "A Aneel aprovou na terça (8) reajuste médio de 14,40% para cerca de 741 mil unidades em 52 municípios de Rondônia, a partir de 13/12. Residências terão alta de 17,14%, e a alta tensão, de 6,23%.",
+      "custos": "Energia é custo crítico do bombeamento; reajustes puxados por compra de energia e encargos mostram por que o orçamento deve prever a data-base da distribuidora.",
+      "fonte": "Canal Solar",
+      "url": "https://canalsolar.com.br/aneel-conta-de-luz-rondonia-rio-de-janeiro/",
       "data": "2026-12-09"
     },
     {
-      "titulo": "Senado fixa alíquota de referência da CBS em 10,5% para 2027, abaixo dos 11,3% do TCU",
-      "resumo": "A CAE e o Plenário do Senado aprovaram na quarta (9) a alíquota de referência de 10,5% para a CBS, que substitui PIS e Cofins em 2027. Com o desconto de 0,1 ponto ligado ao IBS, a alíquota padrão do ano será 10,4%.",
-      "custos": "A alíquota da CBS e as regras de crédito definirão o custo líquido de serviços e materiais a partir de 2027; vale simular contratos vigentes.",
+      "titulo": "Senado aprova projeto do ajuste fiscal com CSLL de 25% para bancos; texto volta à Câmara",
+      "resumo": "O Senado aprovou na quinta (10), por 47 a 25, o PL 6.155/2026, que cria a Cide-Digital de 5% sobre big techs e eleva a CSLL dos bancos de 20% para 25% a partir de abril de 2027. Alterado, o texto volta à Câmara.",
+      "custos": "CSLL maior para bancos pode ser repassada a juros e tarifas; vale acompanhar o custo de financiamentos e serviços bancários contratados para 2027.",
       "fonte": "Agência Senado",
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/ajuste-fiscal-projeto-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara",
+      "data": "2026-12-10"
+    },
+    {
+      "titulo": "Prazo da tarifa social de água e esgoto termina nesta sexta (11); 2.178 cidades já aplicam",
+      "resumo": "Levantamento de outubro da ANA aponta a tarifa social implantada em 2.178 municípios, ante 1.933 em setembro; 385 seguem em reequilíbrio econômico-financeiro. O desconto é de 50% nos primeiros 15 m³ mensais, e o prazo nacional de adequação termina em 11/12.",
+      "custos": "Desconto obrigatório reduz a receita por metro cúbico faturado; prestadores precisam estimar o efeito no equilíbrio econômico-financeiro e na tarifa dos demais usuários.",
+      "fonte": "FDR (dados da ANA)",
+      "url": "https://fdr.com.br/direitos-beneficios/tarifa-social-de-agua-ja-foi-implantada-em-2-178-municipios/",
       "data": "2026-12-09"
+    },
+    {
+      "titulo": "Receita diz ao STF que adiar a CBS por um ano custaria R$ 65,46 bilhões à União",
+      "resumo": "Em notas técnicas enviadas ao STF na ADI 8.053, que pede o adiamento da CBS prevista para janeiro de 2027, a Receita estima perda de R$ 65,46 bilhões em 2027. Autoras da ação, CNA, CNC e CNT veem custo fiscal quase nulo.",
+      "custos": "Sem decisão do STF, empresas devem manter sistemas, cadastros e contratos prontos para a CBS em janeiro; o custo de adequação existe nos dois cenários.",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://reformatributaria.com/justica/receita-stf-adiamento-reforma-tributaria-65-bilhoes",
+      "data": "2026-12-10"
     }
   ]
 }
