@@ -1,46 +1,46 @@
 {
-  "data": "2026-12-13",
-  "gerado": "2026-12-13T08:52:17Z",
+  "data": "2026-12-14",
+  "gerado": "2026-12-14T08:54:59Z",
   "itens": [
     {
-      "titulo": "Ata do Copom e relatório do BC devem guiar o dólar nesta semana, avalia StoneX",
-      "resumo": "A StoneX espera que o câmbio reaja à ata do Copom, na terça (15), e ao Relatório de Política Monetária, na quinta (17). A Selic segue em 13,75%, e o Fed elevou seus juros para 4,00%–4,25% ao ano.",
-      "custos": "Juros altos por mais tempo encarecem o financiamento de obras; a ata ajuda a revisar o custo de capital usado nos projetos.",
-      "fonte": "StoneX",
-      "url": "https://www.stonex.com/pt-br/insights/panorama-semanal-de-cambio-2026-12-11/",
-      "data": "2026-12-11"
+      "titulo": "Inflação acima do teto e PIB fraco elevam risco de estagflação, aponta análise",
+      "resumo": "O IPCA subiu 0,36% em novembro e acumula 4,82% em 12 meses, acima do teto de 4,5%. O Itaú elevou de 41% para 50% a chance de o PIB encolher em 2027.",
+      "custos": "Inflação alta com economia fraca encarece insumos e aperta orçamentos; vale rever cláusulas de reajuste e metas de custeio de 2027.",
+      "fonte": "TV Sim Brasil",
+      "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/13/por-que-risco-estagflacao-brasil-cresce-dezembro",
+      "data": "2026-12-13"
     },
     {
-      "titulo": "Custo da construção sobe 0,23% em novembro e metro quadrado chega a R$ 2.010,15",
-      "resumo": "Pelo Sinapi, divulgado pelo IBGE na sexta (11), o custo médio nacional da construção foi a R$ 2.010,15 por m² em novembro, alta de 0,23%. No ano, acumula 6,27%, com mão de obra subindo 7,56% e materiais, 5,31%.",
-      "custos": "O Sinapi baliza orçamentos de obras públicas; com alta de 6,27% no ano, estimativas de adutoras e barragens pedem atualização.",
-      "fonte": "NC News (dados do IBGE/Sinapi)",
-      "url": "https://ncnews.com.br/2026/12/11/construir/",
-      "data": "2026-12-11"
+      "titulo": "Ata do Copom e Relatório de Política Monetária dominam a agenda da semana",
+      "resumo": "A ata sai na terça (15) e o RPM, na quinta (17), após a Selic ficar em 13,75%. O Bradesco quer ver como o BC pesa atividade fraca e inflação acima da meta; o Itaú vê chance de projeções maiores pelos preços regulados.",
+      "custos": "A sinalização sobre a duração dos juros altos orienta a taxa de desconto de projetos e o custo de financiar obras hídricas.",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/calendario-economico-ata-do-copom-e-relatorio-de-politica-monetaria-sao-destaques/",
+      "data": "2026-12-13"
     },
     {
-      "titulo": "Confiança da indústria sobe 2 pontos em dezembro, mas segue abaixo de 50, diz CNI",
-      "resumo": "O Índice de Confiança do Empresário Industrial, da CNI, subiu para 42,2 pontos em dezembro, ainda abaixo da linha de 50. Juros, custos de petróleo e frete, tarifas dos EUA e incerteza fiscal estão entre os fatores citados.",
-      "custos": "Com petróleo e frete pressionando a indústria, fornecedores de tubos, bombas e produtos químicos podem pedir reajustes; monitore os contratos de 2027.",
-      "fonte": "Acessa.com (Agência Brasil)",
-      "url": "https://www.acessa.com/economia/2026/12/345997-confianca-da-industria-sobe-2-pontos-em-dezembro-mas-segue-baixa.html",
-      "data": "2026-12-11"
+      "titulo": "Congresso vota LDO e Orçamento de 2027 nesta semana; meta é superávit de 0,5% do PIB",
+      "resumo": "A LDO vai a votação no Congresso na terça (15), com meta de superávit primário de R$ 73,22 bilhões (0,5% do PIB) em 2027. A CMO vota o Orçamento na quarta (16) e o plenário, na quinta (17).",
+      "custos": "A meta de superávit pode limitar repasses federais e emendas; convém prever contingenciamentos no plano de obras hídricas de 2027.",
+      "fonte": "O Tempo",
+      "url": "https://www.otempo.com.br/politica/congresso/2026/12/13/congresso-vota-orcamento-de-2027-na-ultima-semana-do-ano-e-motta-decide-se-pauta-maioridade-penal",
+      "data": "2026-12-13"
     },
     {
-      "titulo": "Prévia do PIB do BC sobe 0,1% em outubro, mas recua 0,4% no trimestre",
-      "resumo": "O IBC-Br, do Banco Central, cresceu 0,1% em outubro ante setembro, com ajuste sazonal, e caiu 0,7% frente a outubro de 2025. De agosto a outubro, recuou 0,4% sobre maio a julho; em 12 meses, sobe 1,3%.",
-      "custos": "Atividade fraca pode reduzir a arrecadação e apertar orçamentos estaduais, exigindo mais controle do custeio em empresas públicas.",
-      "fonte": "Acessa.com (Agência Brasil)",
-      "url": "https://www.acessa.com/economia/2026/12/345930-atividade-economica-cresce-01-em-outubro-informa-bc.html",
-      "data": "2026-12-11"
+      "titulo": "Sabesp terá reajuste de 6,2% na conta de água em 2027, com aporte de R$ 4 bi do Fausp",
+      "resumo": "O reajuste autorizado pela Arsesp vale a partir de 1º de janeiro de 2027 em 371 municípios; a conta de até 10 m³ passa de R$ 75,39 para R$ 80,05. Para conter a alta, entram R$ 4 bilhões do Fausp.",
+      "custos": "O caso mostra como a regulação repassa investimentos à tarifa e como subsídios públicos alteram a recuperação de custos do serviço.",
+      "fonte": "NC News",
+      "url": "https://ncnews.com.br/2026/12/13/paulistas-reprovam-aumento-conta-sabesp/",
+      "data": "2026-12-13"
     },
     {
-      "titulo": "Resolução do Senado fixa CBS de 10,5% em 2027 e redutor de 39,7% em compras públicas",
-      "resumo": "A Resolução nº 61/2026, publicada no Diário Oficial na sexta (11), fixa em 10,5% a alíquota de referência da CBS para 2027, abaixo dos 11,3% calculados pelo TCU. Compras da administração direta, autarquias e fundações terão redutor de 39,7%.",
-      "custos": "Segundo a Agência Senado, o redutor não alcança estatais; empresas de recursos hídricos devem simular o efeito da CBS nas compras de 2027.",
-      "fonte": "Portal Reforma Tributária",
-      "url": "https://www.reformatributaria.com/reforma-tributaria-congresso-nacional/resolucao-senado-fixa-cbs-105-redutor-397-compras-publicas/",
-      "data": "2026-12-11"
+      "titulo": "CNI: 71% das indústrias veem risco à produção e às vendas na estreia da CBS em 2027",
+      "resumo": "Pesquisa da CNI com 203 empresas, feita de 7 a 9 de dezembro, mostra que 77% defendem adiar a CBS. A entidade pede início em junho de 2027, com seis meses de fiscalização orientativa sem punições.",
+      "custos": "Se fornecedores falharem na emissão de notas com CBS, créditos e prazos de compra podem atrasar; mapeie fornecedores críticos antes de janeiro.",
+      "fonte": "Times Brasil (CNBC)",
+      "url": "https://timesbrasil.com.br/brasil/reforma-tributaria-se-aproxima-com-empresas-temendo-falhas-em-vendas-e-creditos-em-2027/",
+      "data": "2026-12-12"
     }
   ]
 }
