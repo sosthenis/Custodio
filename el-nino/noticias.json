@@ -1,25 +1,35 @@
 {
- "geradoEm": "2026-12-14T14:03:01.546Z",
+ "geradoEm": "2026-12-15T13:56:01.833Z",
  "updates": {
   "internacional": {
    "status": "error",
-   "checkedAt": "2026-12-14T14:03:01.546Z",
+   "checkedAt": "2026-12-15T13:56:01.833Z",
    "message": "Coleta indisponível neste momento. HTTP 429",
    "last": {
-    "status": "success",
-    "checkedAt": "2026-12-13T21:34:13.758Z",
-    "count": 30
+    "status": "error",
+    "checkedAt": "2026-12-14T14:03:01.546Z",
+    "message": "Coleta indisponível neste momento. HTTP 429",
+    "last": {
+     "status": "success",
+     "checkedAt": "2026-12-13T21:34:13.758Z",
+     "count": 30
+    }
    }
   },
   "brasil": {
    "status": "success",
-   "checkedAt": "2026-12-14T14:03:01.546Z",
+   "checkedAt": "2026-12-15T13:56:01.833Z",
    "count": 30
   },
   "ceara": {
-   "status": "success",
-   "checkedAt": "2026-12-14T14:03:01.546Z",
-   "count": 30
+   "status": "error",
+   "checkedAt": "2026-12-15T13:56:01.833Z",
+   "message": "Coleta indisponível neste momento. HTTP 429",
+   "last": {
+    "status": "success",
+    "checkedAt": "2026-12-14T14:03:01.546Z",
+    "count": 30
+   }
   }
  },
  "items": [
@@ -295,39 +305,48 @@
   },
   {
    "channel": "brasil",
-   "title": "Impactos do El Niño: governo anuncia decreto de emergência por chuvas extremas em MS",
+   "title": "Super El Niño causa chuvas acima da média histórica e provoca danos em MS",
+   "source": "agenciadenoticias.ms.gov.br",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONmdVLV9UVWF2dkk2MDFJbEx2cmM2SnU5cmdkVHAxZVVQLW5meHlNY21MZ2E4RWo5T3N1OGllNUdBN2JldXh5blF6Z2h4bU50cENrTm9GNzZWRklDYTVYN0x4Sk9ENmVUcmhESFdRYjV6U3BzOFlJS1I4amgtdi1WaUZCWTJuRmM2cmtxTnJYRmMySjBhald2d2FfdEZqMzR6V3FqNF9Xb3k?oc=5",
+   "date": "2026-12-14T20:33:57.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-15T13:56:01.833Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Estudo vê impactos do El Niño em sistemas elétricos da América Latina",
+   "source": "Agência Brasil",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLW56VzBxbHF4YkY0czNYRGpOclFrU01SWl91NGNmSHRGdER3TTc4THNRYWhQeU5OWWhJeThPZ2dQazRmNFhYVVo4aEx1MTlpVDlmTTV3VDhlM2s4Z1NrdHd0Q3I4emVWdGhWQWJqdVpFdWVuNDk1QlJldzA2RWMxdkk4UFpqR2FCX3VzRGlYUjVfMVRoTlc2X2JlSENUZU5BcDRCSk5feWhHc1FxTEk0NC1relpMdHRHM2MtWkpRQzg0RDJodjItbERsNEI?oc=5",
+   "date": "2026-12-15T13:32:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-15T13:56:01.833Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Comitê Estadual de Enfrentamento dos Efeitos do El Niño",
+   "source": "Agência Brasil",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcEV3blpTajJzNHFOV2YyOUp2ZnZhd2s1SmZ2Q0JMUmYyUkRDXzYtSGJWeHp4dE1YRHVPTk5kTk1lUWxFX19Kb0RSdTQtbW90dGQycTdka3l6NGp6SEFCYWpHVTZ3OEhzZ3hEcldqNFE4MElIc05Ia21MY3VOMnNMTzBhcm55U1VwbGlGcWU0encxOE5HdDNEdzZDT1A1NGc3ZEt5Sng4WS00SWFXMk1RVlZUVnM0UQ?oc=5",
+   "date": "2026-08-20T07:00:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-15T13:56:01.833Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Governo anuncia decreto de emergência por chuvas extremas em MS",
    "source": "agenciadenoticias.ms.gov.br",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZnlCdFdJY0IyTzYzOFNaTENydlAzY05vOVRUbVRuRFFDb3BSc1d5cGNzdzlUS2YxbTJvZ2Z2VkpyRHRFcXQtRUZCSHNSWHUtZ2tuR3pUX01HVFNBZVVNTm9YWG1wb1YyMTlOMmJndUhKRFFSREtuMDRzY3RmX0piZGRseWo1eTkxSW81ek9jZEFKMW1zb2prZ2puY1lSS3lFVlhOSnV1TWhqMC1hSEMzSmpoYnVQVjhta3RtMQ?oc=5",
    "date": "2026-12-13T16:01:07.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-14T14:03:01.546Z"
+   "collectedAt": "2026-12-15T13:56:01.833Z"
   },
   {
    "channel": "brasil",
-   "title": "El Niño e ciclo do gado afetam preços e dominam a inflação de novembro",
+   "title": "El Niño e ciclo do gado afetam preços e elevam a inflação de novembro",
    "source": "Agência Brasil",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSElROWwwT0hPTUUxR2FXdWgwaDl4VGtKVWFRM2otUkNtNVRFTjFIdFo4ZXdDWEU4emFPNVZHekNDSVpVeFFlVjZQQXdueUpIWWdFZnJCWnZZQnp2M2JYUmJIb1BvMkNhS2JFMWlNREk1RTRiOUhvNU1UMms0MHBjZzJOVzFOVjlYM29EaWFEeE53T1pkNkRPaTJMa3FtSnNZSE1QNmNQWjR1azlVdXE3dXdEaGFMSTljN1F1NU5XLXFkbDc3TjNKaGMxZw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbmN5UXpGSVJ6dVpUNEZGRlBMWlBtVDVVaWhVdUU1Q3ZUYXBXYVVSaTVEOUFSRGYyb3d5eURvakIxQWphMnlZQXp1RlQ5YmxraUhaQzY1bWd4M1ktWXBRQlNqZ2Mtd1k1VmRmeUhUd01nSzdUYTJFV0UtNEl5VUE1cVZ4allmalhWZy1CVjRuNGhZcWlVaUU3UEFtajh6QWRpY0FSQkxELWZRdS1iNElBSFFwR1lIdTJGVVBCdzlfTENTb1dwd0V5SU5B?oc=5",
    "date": "2026-12-11T15:58:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-14T14:03:01.546Z"
-  },
-  {
-   "channel": "brasil",
-   "title": "Agência climática dos EUA confirma El Niño intenso até março de 2027",
-   "source": "Agência Brasil",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPLTY4aFFBVDl5cXAxU3ltQjJ4R19lZDZLOGZTNlJXZHdSZDctcEE5dXBlc0NZRW5YUWZSOEktWlFXYWRQcU1VOEJsWWM5V1BGSmJtUDVmOHRteXVVZWNiUWE0UE5YUWowYmxxS0NOenI1aUZXNjVpY1BWdXVtdnIwWm52WlZRdlFZLUM4eXRFa2VWRjlGcm1TREkwZEo1T1pKaW93NjVsLUc2a2JNS3AxdXNub0RFTGY3SjMwT2VDQXpTd0lkbUt4RHlzNA?oc=5",
-   "date": "2026-12-11T00:51:00.000Z",
-   "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-14T14:03:01.546Z"
-  },
-  {
-   "channel": "brasil",
-   "title": "Com avisos sobre eventos climáticos, Inmet reforça aplicativo do Governo de apoio ao produtor rural",
-   "source": "INMET",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOX080c0RfTGJ4MmgxMEd5LVhCOHJDa1dCN1l5WFR0Y0IwTVNDaS1xa0Z3Yy1GWWpTUkxNR2p0RkVTOWZWMHBEaXY2VG9BdGFkM0phTUJrTThmTTUwZVNtMDhMSWZPbkJ1VmJjdHZHYjdMdDZzTjkwNlFtNE9mZTNaNTVmUUQycnc5c1dwamVLaFhUZmpiSUNJejFmR0Y5UFhEc1J4bnhZUGtCQ1JEZDBmRm1oWGlELS00VVhRLVBqekRWYU03UFJrX0cwQllIdEVYRTgyS2JUdlkyMk9uOGc?oc=5",
-   "date": "2026-12-11T18:17:00.000Z",
-   "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-14T14:03:01.546Z"
+   "collectedAt": "2026-12-15T13:56:01.833Z"
   },
   {
    "channel": "brasil",
@@ -336,34 +355,34 @@
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQalFVLWg3T1FMWXVFRUQ5YU01T0F2SWE3WEZyUTVKUDMxaWluM0dxT1RPWXdidVF5TXhNbTJrdjNkWEdCcWRLWWoxa0VFUmJnYzlKdGRERWx1LVFFQ3YzUDZVcllhZWRwSjdfNzdHMWpnSEp0TVdENC10bFZndHdUME93dEw3SFJhYVYtM08xcmRTWncwZTFDdl9DUjJVcUZyNkt0WXBReFIzTDE0MmhtMGZKTVNRU2QxT3pweg?oc=5",
    "date": "2026-12-11T16:15:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-14T14:03:01.546Z"
+   "collectedAt": "2026-12-15T13:56:01.833Z"
   },
   {
    "channel": "brasil",
-   "title": "CMSE reforça medidas contra impacto do El Niño para garantir a segurança eletroenergética do país em 2027",
-   "source": "www.gov.br",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOeGtZS0pENVhRNFNhZDdMdFJMc2o1N0hFZ3k2MUp2N1paUjNmOWQ1d2RFdmw1U29UamdpRk9BVWd4OXYtWFVET282VFF6OGd0UFhNbzlmNEdXcVVLZzFnMmhrMF9sVzdrUW1IYW9qODhHSHVxSUttZ1F0ZzBWUkJubXJTYkp3M0owS1pzZHctWjNoX19tZkNUel9nUVJqbFhjQl9GQUVHaTFpQ3BwdlBPd1ZkTXhfOFltQUw1djMyeU1YcExJajRyNmhXU0c1R1QzNW56d2VkQ0ZTekVCaGlSdzZUVXhtVW9YVkV1MnlMZm5WTENTVTJR?oc=5",
-   "date": "2026-12-09T23:23:00.000Z",
-   "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-14T14:03:01.546Z"
-  },
-  {
-   "channel": "brasil",
-   "title": "Com ebola e El Niño, ONU eleva apelo por ajuda em 2027 para US$ 37 bi",
+   "title": "Agência climática dos EUA confirma El Niño intenso até março de 2027",
    "source": "Agência Brasil",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRUdCNVRFa2MtU2ZqaFd6TmdKakpnODBpVVpqb0xJS0dyVm81Q0h6dUx0R3RwZjVaQ2V6UU55OGYybVlfSU1qdFI4czNvdmYyNmpXODdUZl9OendVY0NmVHFpb2FZTnlzY1loVDZLQ2xCVE9DV0VhelJnVjV5aXRpeVB2ZVpIZkhWMUNQTFRkNURKM3J5NVVyTGpxNlowaFpzWE0yQjBDQVVhcHVjRTVIWnRuX2tiMGUxZjVzNTEtcEZYVjNZYU9PWEtR?oc=5",
-   "date": "2026-12-07T15:00:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPLTY4aFFBVDl5cXAxU3ltQjJ4R19lZDZLOGZTNlJXZHdSZDctcEE5dXBlc0NZRW5YUWZSOEktWlFXYWRQcU1VOEJsWWM5V1BGSmJtUDVmOHRteXVVZWNiUWE0UE5YUWowYmxxS0NOenI1aUZXNjVpY1BWdXVtdnIwWm52WlZRdlFZLUM4eXRFa2VWRjlGcm1TREkwZEo1T1pKaW93NjVsLUc2a2JNS3AxdXNub0RFTGY3SjMwT2VDQXpTd0lkbUt4RHlzNA?oc=5",
+   "date": "2026-12-11T00:51:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-14T14:03:01.546Z"
+   "collectedAt": "2026-12-15T13:56:01.833Z"
   },
   {
    "channel": "brasil",
-   "title": "Mais de 800 mil imóveis ficam sem luz após ventania em São Paulo",
+   "title": "Peru declara 90 dias de emergência sanitária por casos de dengue",
    "source": "Agência Brasil",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNjV1V1RYV3ZvcjlsQmNDelNGaWxkSVFDQlBDbFM0SUtibXVPSnZZV0JHOFhiWks4Q0tVMUtpZmRuVURzNEJjYTlCeXdjMXlwUkltcEMwZW5GM2huQnAxYjlSR3NuZHFaVXVQSGFBYldCcXFBbnEybGRpU2tEYUY2UVVXV1dtcGJpZzNCekVUeHVHT3RjOEhHTmtGTGlaT1NoX2xTQm5NTmZxdHZta2FBazNKRktHUzFoc1VlWlgxYkNTSmNFQW5CdWxlelI0UC1BaS1BUGp3?oc=5",
-   "date": "2026-12-07T18:56:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQb2FZTjdzRHNYcWxZaHg1VzB0WmhGMXBvTXZKTzlHVHg1SVhDZGRiQVRWUmtPd1E1WG41ZWxpQmptU09nRGdhSW9KWjhIZ0NwaTNZMHNYczM5YlEySU91dXJ6QlVuMEgzWXE2RDZseGVmNWpNVU1YWXctOTJyTXlNcjluR3lHTm9kTEJUMTBfODBJNFJGbE8yRmFuVXVTd3o2eWVnMjhFU25UZ1J6aFl3anhOemZuV21lcDVLcHc3amNBRnpHT1E?oc=5",
+   "date": "2026-12-14T14:03:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-14T14:03:01.546Z"
+   "collectedAt": "2026-12-15T13:56:01.833Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Devemos conviver com o El Niño até o outono de 2027 — Ministério da Ciência, Tecnologia e Inovação",
+   "source": "Governo Federal",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd3kxMS1CZ1ljbW9yZkozeEYybnRfbzBDNGNfdnBkbmp2aEg4WGkteHo3N1Q0SFJDZFVxdTRrV3NmcWUtSk9kUGR6NWc3c0tKQW5xWUVHQXJyU0ZfVlBQMkgyWllVRVkydEk5ZTF0SkNrVEJYbk0yMU9HcWwyUHMxYW91Y0V3N0FxN2NEdkUwX3pFY3g3ZVg3SVhyMGdpU3dWTFkyN2RveDdYakJLcGVaT3VwODBzUQ?oc=5",
+   "date": "2026-12-11T16:44:38.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-15T13:56:01.833Z"
   },
   {
    "channel": "brasil",
@@ -372,7 +391,7 @@
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMmYyem1hUzJDWmQ3YnlWd0ZlTlItRDM0YmJTajdGc0JWeTh2Z0VGZFRsUTcza0hUZmpUQ2EyYy1Laks4OTUzeFIySFp5NG9oMlUyUFBMbk1FZGRjWE9DM0g2T0RVTUgzT2VNSjY4M2VfMXBrOU1lOHBDVDkwSDZkQ1pQTzVGUmx3aTl3MFdPV21zZlhFUXhxOFFob3lEX3hBSm9GVGZrTWNkS2NUOFUzMHBLaWg1SzB0WWtxbzhyTFc?oc=5",
    "date": "2026-12-09T21:57:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-14T14:03:01.546Z"
+   "collectedAt": "2026-12-15T13:56:01.833Z"
   },
   {
    "channel": "brasil",
@@ -381,7 +400,7 @@
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN1R4TlVyQ3VjRTM5MnlXaWRfaS0xTmFFb05TU0xsWTVpTWlJOWY2ZEVJWFlCYXhVT1UwR05aQ3VMM3haYWZqZjJfdDgybGd6MlliOGhvcjNYZFNHRHZ6d2tkWkZ5TFAtZFVHbk1CSVE5SS1WQXh4ZC1wMnI4dzZsQ2xJeVc5NVVXRDhvWkhTbXRSZDd0cWdGZUs4VFBLMjB3dThjcDJsNzlCQmRHd1hjaXgxRWN1SG1FVFJQMnlBM1IwdmtQUklZVGY2QQ?oc=5",
    "date": "2026-12-11T17:32:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-14T14:03:01.546Z"
+   "collectedAt": "2026-12-15T13:56:01.833Z"
   },
   {
    "channel": "brasil",
@@ -390,25 +409,7 @@
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObmJweDhScEx3V0VkcHB5aEJ3UXNRMkxmN2g5c2NrcEI5b0loZlljY2VYRUhhbEEwbDh5VXhVdGJDeXBQdWQzYk51b1Q5ak5NbDFjbnl5LUlpT054djgwVFdoMkNRQ3pvNzREOEpBOTRwQVVCanlGVlZ6d2hkZTlyc1ZnaUg5Vmc4eXk4MzBlMVlxSXpnWTN3QmVSb3ptWFYzYTl0SlpXQnJFRTB3V3Y1WEJfbno5STZDV1k0YzJBYmY?oc=5",
    "date": "2026-12-12T15:48:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-14T14:03:01.546Z"
-  },
-  {
-   "channel": "brasil",
-   "title": "Queimadas no Pará: fumaça compromete a qualidade do ar e previsão indica chuvas abaixo da média nos próximos meses",
-   "source": "INMET",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNSnJBWWdicnBpTDRSVkRONGJfWDRHdHUwMTRXa081bURuSjU1Nm1aR3Z0Yi1uNGEweWo3ODZ5RXVCNVNUa2FjYWMyRUYzcjVkczlQM052MFNJU3hxTTNvblRKYjdXMmFqSUFmclBfdkNObnZYWkgzTG16RmpfcGxZeGY1THplUkp4bW5hMUpaN1dpcDRieE45ZHNTc19rSnBCYXE0SDhyZU45cndGYzctNm5fMDJPZ1Bka0dKU2pId1VtbThpdExTcExndFBDM2JsaFVoQ1ZsY1k0X0MwUzdFTU9oLTJqNkljajlodTVSQ1V5aXJZU0lZYXJNSm1KYUplWHhwb1Vn?oc=5",
-   "date": "2026-12-08T18:08:00.000Z",
-   "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-14T14:03:01.546Z"
-  },
-  {
-   "channel": "brasil",
-   "title": "Copom deve manter Selic em 13,75% na última reunião do ano",
-   "source": "Agência Brasil",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONzM4cUltel9BdTZJLWlkRWo1RGFrRDhZVUxTdmo1b2dRRkVlaVVrT0NWT0NUU18zdE43LU1vMjl0VmRKand5ZnplTlNxQ19oVF9KYmNmUm43Vk1UOWtiLUZ6dVoyaFFpQkd5VVZndTE5MXgyVFMxX0pqenRIOVBKOFg2bzRJazdRQ1FVM0t4VUZ4YmtjVDhrQ1E3UlNuRmZ1aHZiVzRfMnBrZnh5M25wSDBsWkc?oc=5",
-   "date": "2026-12-09T10:48:00.000Z",
-   "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-14T14:03:01.546Z"
+   "collectedAt": "2026-12-15T13:56:01.833Z"
   },
   {
    "channel": "brasil",
@@ -417,16 +418,7 @@
    "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNNjRQLVQ4emFPa0pFTDlMVEpSeFBOSDZndDVxX2lTRkJMUUVQN0oxRXctTjRidjVmZF9nMkxqWGZuSDJCVlZIVXBBNUxOOF9HM1FYV2pKRFdNMHhNWFdsaGxDNERwbl9kb2dBczE5NVVjd1lfdXgtR1FWcFZjSjdEekplckxqc1RQZDlPbmNfTjZTbjFwTEZjeENjc2Q5R3o0S2hON3lwVldWVXhjbC1waXFRNGplYnV0dHVDUjBXRjVNUVN4R0ZsaE5yQkptREZpY0t1TTRSR05OWEY5ZVViZGppWmx4eUZaTDdfVFJsQkdrUERfTFMtY2FfZDRUTERqNFpoWDFzcG9oYy1BWGt1UTExT2tpbVA4UFF5cTZ4NnFXUU01YW0zMTBIZUxXQQ?oc=5",
    "date": "2026-12-11T18:45:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-14T14:03:01.546Z"
-  },
-  {
-   "channel": "brasil",
-   "title": "HOMEPAGE CPTEC - 2025",
-   "source": "Cptec/Inpe",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZV9lWmo2b3BFaDFVWlQzbXUzZVdFUjBGRDhWczdlb3V4N1FpeDZNcFJnc1RvOVRNbGhUZ2pHTngzMUx6eVg4bFlPUkt0bVJidGhRcjVqY0xlSHlYMTBMSFRaMnJrZ3hnaV8zVDd1UFlUQmQzWW9ITlE0TDRyRGQwenVlODhCVEUyTnc?oc=5",
-   "date": "2018-03-06T13:00:35.000Z",
-   "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-14T14:03:01.546Z"
+   "collectedAt": "2026-12-15T13:56:01.833Z"
   },
   {
    "channel": "brasil",
@@ -435,7 +427,7 @@
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZXZzU2hVWksxSVlsbkFwNXlKVXdTUGhPa0RrOU9TUjVfYVZhSDdwOFdZdHBNODJUMURSdjZtSnl3VU9vb3pZYUZObUpVX0libVV2YlJiZ2xjZGlxbEI3R1ppNDRLTDBLRW0ySTl1NGlnY3lkcGcxdWNjM1c3X25KWTRqOUVzV3pfNEppZmZYOEE1TWtVc1pJOHg5M21FZEZIWGlBX0lRWlVFbFk3VndIZHROTWNLcWpZNjFncS0xUzgzbDNza2swblFSc2hibzJUNGZHcWpXeUFfZHU1SC0w?oc=5",
    "date": "2026-12-09T23:01:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-14T14:03:01.546Z"
+   "collectedAt": "2026-12-15T13:56:01.833Z"
   },
   {
    "channel": "brasil",
@@ -444,25 +436,16 @@
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUG81MnFBNmpiMjhJMExMYmhIYkdqd19KVUsxWTlKeGpSdzAyTVpyQS00TU5hT1VIOHpmU1BRRzBrNVVjSWRxeHNPVFRwS0w3YXBWdk1VcU9IbmRZMEFTTF9JVUJicV9ZV2p1Y0EwNWlJLXBUOVphZW5pYXVjallLazRFVDlvdU1BYlhZdWNVMFo4WkdmQy1qR1JyWVVvNlVVbFF1MHZOdWc2Q01SX3BnWmp6Wl9idEFPbGc?oc=5",
    "date": "2026-12-10T09:45:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-14T14:03:01.546Z"
+   "collectedAt": "2026-12-15T13:56:01.833Z"
   },
   {
    "channel": "brasil",
-   "title": "Defesa Civil de SP monitora prejuízos causados por chuvas e ventanias",
+   "title": "Tempestade deixa mortos no Paraguai e capital sofre com apagões",
    "source": "Agência Brasil",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMXNMeHlOTHdXcVlIZThKaGM4VzRkcXBfaC12UkdldzR4NTNVZnpMRXlXQ3lmMENXcjFldXZuQmNxNzh3dWswbmFMU3VkYzJCNWJ3d2UwX2dna21TelN4R1NxU0RELXNfN1I5eDR1dXdZX01ZV1hoSENCU2JTQkhxNUhWeGFTbmh3SktwMmpYQmJGcUUzTDJOWXYyUlV5MFNDMG1rRVdia250VzZBbDFLQkhsZ0JUNmVtMVUzclV1bUg1Zw?oc=5",
-   "date": "2026-12-08T14:36:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT3ZYcENnUmZJb1pPeVZVS0RlQWFsQndfcUVUMVBYTTVFYmttZTlPY19tSmpzUUZsM1FMa0ZUZTllUHdhSXMzRWJCblloa3A1RGJuVDRzaDJ1YV9uZFQwXzJDOUtvLXRFRm80VGJ4Yy1fTW9veVotekdvbEN0UmFsdTJDdzU2Wmp1YnRneWRFTy1MMFpBVWlpbkdsT0tsTXAybmVDbUp3RXFyMkxBY3lJUGR5QnlXai01X3c?oc=5",
+   "date": "2026-12-09T14:20:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-14T14:03:01.546Z"
-  },
-  {
-   "channel": "brasil",
-   "title": "Governo de Sergipe",
-   "source": "Portal de Serviços de Sergipe",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTjNDZ19tT0VlYkhlVzBZZUJsNTRKUU9QVGFoMDZYSTN4ei1pS1ZTbEZucHg0V202U0U0bEpJZEZsOFBGTDVpNEhlN25JRWtlR3RxTE9GZ01aWDlWWkctX3FFUHdMRHBReVNPM1Y3OUg5V2NyX1dBbURPcXZmdHQyUEVSQ2dPSWlGMDdpRDV4SGNkVHJLUXJIc25hRnRteFQ3a1cxWFJEdHBzOUdQRUFCUlprd2l5UGJXRWxPMWZzQ1BJNDBYcWhjSGJMY1JCcHFXd0RzTVdxWUoxVWtOc3FfdVd4OGREcTlGZmhJMzV5akw?oc=5",
-   "date": "2026-12-11T17:10:00.000Z",
-   "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-14T14:03:01.546Z"
+   "collectedAt": "2026-12-15T13:56:01.833Z"
   },
   {
    "channel": "brasil",
@@ -471,16 +454,7 @@
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSVVMeHV4cF9RTE96S25iYTZ3VHAxeEI1c1NBUmV4ZE5vWXVUMXBYeGllMEFpc01rVWtQVnFLZjR4V1dHYlRIRHY0cjlPOUN4NjhVWEFoaXE1MlowLUxWZXBNZDllNDBsenBrNWplYlMzdW1QXzk1NzRJdE1jZ1ZKUF8zR2N6d1hNQWxHdmZpNHphZ2V2MVloX1hkNmVfV1ZPSnRVTlZyLVVjMHQ1amlaYkVUdFc2TWRqRVdBVUVvMHdRNGhJbVJqQl9n?oc=5",
    "date": "2026-12-11T14:52:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-14T14:03:01.546Z"
-  },
-  {
-   "channel": "brasil",
-   "title": "Nova Iguaçu vai criar rede de refúgios térmicos para proteger população diante da previsão de calor extremo",
-   "source": "Prefeitura de Nova Iguaçu",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNX1B4TXNOdHV4bGtxcXAwTkw0WFRjWTZvb0tPWUtvWDR5UVpabTgzeEI3VUVIRW01LXY0UzFHalotc3NtSm9BZTBqUmI3QmFGYXdBWVJHWXUySHh4RzlLOEJhRGJUSDdyWXBKTVpiTDdyZkR3RWRhZ1dROHlWblpESUZRYUdFOW5zVHVQVF9rdklfc3pNVTA1VXpTYXBhMVFfR1B5VFAwRG9tci1SczN3MkNmUFFjdVZhTnh1RktYWlVGYTlZeVVCQTBWMmpmVm01TzVKVHBuOFdibEZrRlpiTUJSeUU?oc=5",
-   "date": "2026-12-10T20:02:08.000Z",
-   "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-14T14:03:01.546Z"
+   "collectedAt": "2026-12-15T13:56:01.833Z"
   },
   {
    "channel": "brasil",
@@ -489,16 +463,16 @@
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONWR5NkNGOUs1eFdTZ21HS1BXUWZ4UUMtc1otMDNzemVKZGV0SEl1VjVoZW9LWFVkb2ZuTmJZd1UtYnNUVXBMTkhRYjB4U2dOaHZRZGxnbHV2VGJfZm5OejJSTXo4TXIyN1lRTUVON1F0SzBCWk81Rm92ZUVPS1N5OWItbjhTWlRTMERJNnhHVHZETm1oT2dDQUEyaTNZUy1QQ05ueVktZGNMa3ZHZlltU29Yc3dVLThpeGVFaQ?oc=5",
    "date": "2026-12-11T13:26:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-14T14:03:01.546Z"
+   "collectedAt": "2026-12-15T13:56:01.833Z"
   },
   {
    "channel": "brasil",
-   "title": "Defesa Civil alerta para risco de tempestades até terça-feira (15) – CGNotícias",
-   "source": "Prefeitura de Campo Grande",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdnIzQ2twVUtQSVpFSGhlSGVFanZHOFBxM0UzamdWSHVENS1oNmFTeVFzUVZlQzlLVWVNZGZSd0ktVWtHaWNqalgyMi03aHBId29Jamp4Y3k3SUlMZVJvcFExWkx0Qkp2STZlTUxNdUQ4TGVucG5oLUFTazZyOGVRYnZScmNGcVRJRmttaFBGUTgtVW5nT1NVZzEzNnFtdDhuNXVWYm43WDB2OW1ubGFCVkVwelBLVlhXa2c?oc=5",
-   "date": "2026-12-12T09:50:00.000Z",
+   "title": "Governo de MS decreta situação de emergência por 180 dias devido às chuvas",
+   "source": "agenciadenoticias.ms.gov.br",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaVhmM3EtR2gxTm91NmN6dkhXNGcwTHhFcHZrRVhYbVZlZXVNVkdsZm9qcEtrVGIxUXo3dnprTENkeThUZ05xamxQcjRadzN3Y0ZfRk1BN0JrQXpCWUM5dnVVbldGYVVhc1lISVFIazAtRWcxMjF1b0UxV0tFTHlKWlBKS3otTWlkTTJQRmhMcnVrSkRoNG9sMVljbW93RGxCWXR1THlHTnRNWnpmREhwZA?oc=5",
+   "date": "2026-12-15T12:36:41.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-14T14:03:01.546Z"
+   "collectedAt": "2026-12-15T13:56:01.833Z"
   },
   {
    "channel": "brasil",
@@ -507,34 +481,25 @@
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaktzNkxYVFlLeThEZXlJTmtsU082WmRmN25OMklZZVcyX0NsR3lnYUxzTVpWazNuX3AwSHBrOXRfbXVMa3BmTEphdHR6eW5VbVM1bUExTmtEWjdvb2ZhWnUyR3JEdXkwVlAyM20tV3c1eHhmZGprQnJiaWVXN3RtZnh5VXNfcTVzOHk4ZjRNZVBXbU9GSzVwejJlNU50WmxJOURhNlJNZHUtVmpXVzExdnpyMWU2c2syWVFuNFh3V0ZmUHJJQjd5Y1hR?oc=5",
    "date": "2026-12-10T12:41:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-14T14:03:01.546Z"
+   "collectedAt": "2026-12-15T13:56:01.833Z"
   },
   {
    "channel": "brasil",
    "title": "Notícias",
    "source": "Prefeitura de Volta Redonda",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xN29VaVNfQjNpYzZvSHQ0dWN4RVNBRWxzWTBZOE5PelhIMUtjclBQd2Ewd0VVMUhKbGxYMTlhOF9MRDJQaUs1LXpWWEVKLUstV2EwYm5taDVMVV9XQW1wd04wVlZEa0tGMzVtXzYyVHpDc0JYMXRKcQ?oc=5",
-   "date": "2026-12-14T04:58:36.000Z",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10N1cxLWdVNFFVQzI5RHhjWnhhU1RQN29DSFMzQjJSWFJGWlFEZGNFYnBuVjVTTnFxdE5yUUdPcUlpSS1GSVRyWTlmSHhTVHF4Yk82YldwZ3FMVVlXeEJ3ZkFDb1NpMzdfSVlhakRHdS0?oc=5",
+   "date": "2026-12-14T11:53:14.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-14T14:03:01.546Z"
+   "collectedAt": "2026-12-15T13:56:01.833Z"
   },
   {
    "channel": "brasil",
-   "title": "Prefeitura do Paulista intensifica monitoramento e ações de proteção na Mata do Frio",
-   "source": "Prefeitura do Paulista",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcU9jYU9FQ0ZlVVhNSnZ3akhrZTVyaVRPQXpFYkc4WUtQRHJBSFVYSGJpLXhUTUNadFM2QzE0TU43WTdTOWJIVVpQaUtXdHpJbHZFV0NhU3Z1bGRUY0E3b044SklhQ0F4Rko1N1FsNFBOSXV4Y3E0MDZiVTNJME1OTUc4MEIxOXVpd0NwdGVRVEZCSWxHcDNJcjFlQ2xMcXNFTjc2UnlHUzNGelJsYV9fVDBR?oc=5",
-   "date": "2026-12-10T18:22:22.000Z",
+   "title": "Plenário aprova proposta orçamentária em primeiro turno",
+   "source": "Assembleia Legislativa da Bahia",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBkM2xIMm9JWkxGaDg5SkVrbW93WjI5UEVSa0dfdjNsRkhyTEVBbFdsWEduZW9pVlZTMVpYb0c3ZDVLU3ZaUEpGLTZZaUd4YWdZQ08tcXlLSWZuTW5YVGlwLUlB?oc=5",
+   "date": "2026-12-14T23:01:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-14T14:03:01.546Z"
-  },
-  {
-   "channel": "brasil",
-   "title": "Alece aprova proposta do Governo do Ceará que isenta 190 mil agricultores do pagamento de sementes e mudas",
-   "source": "Governo do Estado do Ceará",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQkhrRlJCUktsTzk5dHZfako5NzEwT0R2VDBWYXdSZUE1YUw1d3NJamhNVnVxTk9PWjlBbnYtQ3FraGdlaUVDeXUwclduYm9vQnliRzBENkY5QkZsTkl6a25LVUtMZ3pxWGRySjZQVzQ3QWhHWWotX25JNERKd1ZGOFpaUzh5dTNwUE5rejBRZUVBZmdHMUMwdlZjaXg2Rm91NzZXMG9yY0M0Z0YwY3FQMWZ6MmgyTlRxSGs0T2pJUWlZeFhVS21xc2J3OTZGYUZWUzI4SHhTNA?oc=5",
-   "date": "2026-12-10T17:42:32.000Z",
-   "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-14T14:03:01.546Z"
+   "collectedAt": "2026-12-15T13:56:01.833Z"
   },
   {
    "channel": "brasil",
@@ -543,7 +508,25 @@
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOb1JWSWloaGpkZ0tPenVHSnBBRVFlZFd5Zmt6YW52cTZoRmE2dXhOcS1PS2oxTFlxRS1MbDdrM3p1bldTOEVvSWlLa0VsMmRtblM0czhteVlOSDJPUU9KUkNQSjBhU2ZqNFEtdmlWbmdwbV96QzVja3RERVlTcXVXV2pfck9USnR2aGJHdUFIVkZtOUZjS3Z5aXNjcHhMeWpWcjU1dDlZRjUzR1oxRXM2OFNxamZaREFSdEpXXy1mcw?oc=5",
    "date": "2026-12-14T11:35:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-14T14:03:01.546Z"
+   "collectedAt": "2026-12-15T13:56:01.833Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Brasil promove cachaça na África do Sul e busca ampliar oportunidades no mercado internacional",
+   "source": "Governo Federal",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONEo4V0RnWm5QekNNRlo0bDZWd3lzOXdzZWVEX19rSEhFM1dDRFlaZXhkam1DQUNJeFRZeDNVV3FpcG9JZjNYRjQ1U2tWS3lkYl9aQU1YQkRqREhGZ3ZnZFpwdzBEVk1lNzUxRVplZG1rSkRsU2Z4dUNjSVppUW4xelNLSnlnQkJXQi1QWGlDR2d1WnBod3dITlk0Q1VYMTNaM1k2dWU2ZXhwSXZla1JhOUV6amZHQl9OWjU1Ymtrd0VWdmliX0xUVkxYMUVsOTlhMmE3VFU5b3llRDRUSHpHYTRVT0JjdU0yOGc?oc=5",
+   "date": "2026-12-11T15:28:49.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-15T13:56:01.833Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Desinsetização suspende temporariamente visitação ao Museu José Antônio Pereira – CGNotícias",
+   "source": "Prefeitura de Campo Grande",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZVVCTUNnWFNFekhNSVFvSkdlTzRTTW0tY3MxSW1HUGxNdFZVMHN3SmRmMkJXLWlabFdyUHNlS2ZwSTh1SWR5dlV3Nk1WdzBxZkNSZ1J6SEE3Z2o0R2Z4ZHh4dkJDUkd4MFdGWm4tOTRvc2lTN2Z5ZDktckc1ZFJ6dTNYSnc4NmNxdnhhYXp2akZmNVVla3J3NElWZHVrcmZCQWpnR2EzSFl1NGJTREtyYVpIakhlbTdiU1FIUnVOcmxkaVBSS2d1OEQzbi1Zdw?oc=5",
+   "date": "2026-12-14T13:42:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-15T13:56:01.833Z"
   },
   {
    "channel": "brasil",
@@ -552,16 +535,43 @@
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVUI3OTBzdlJFaFdQd05PX0x5cXNicGJjR0p2QXhwdGZvMjVfTzh2U1hLWjZjaHlwOGctRk9ITUJhUkI5czl5QmlSOEpxajdkQThwNEFNRGxNSkxHTmp5d0N6ZXVad0RDVW9STXJ3QW81X2JrazQ5WlJJd3YzQ3VqQVFBMzRUSjZWazh1eHYyTFpJZWF2S2VvdnVUNUlXVENtRGRNeEk5bGxUYXE1SmNqR3YyNjQ2cGFZMVJiSnhENGVFRVNScDhz?oc=5",
    "date": "2026-12-10T00:59:52.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-14T14:03:01.546Z"
+   "collectedAt": "2026-12-15T13:56:01.833Z"
   },
   {
    "channel": "brasil",
-   "title": "EDITAL DE PROCESSO SELETIVO Nº 007/2026 – SEAD/SEED",
-   "source": "Prefeitura de Alegre",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdzFobzNBSXduSFhaWmkzYVVGSmk5clB2VjhmNVRRaFdTRWtva0VDVHFfSEJ3ZS1fZ0VWblRGQ0JQLWNHNDhLd3VlMDJJTVIyUl80VFNhUWFhVnE4UTI5TnZ0aVZRMnZ1VTF0aVhWcm9LVWVFcXR1NFhPZ3E5X2RzVGQ4cUJPN3ZxMUxxZkVmOTc?oc=5",
-   "date": "2026-12-09T19:05:24.000Z",
+   "title": "Defesa Civil alerta para risco de tempestades até terça-feira (15) – CGNotícias",
+   "source": "Prefeitura de Campo Grande",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdnIzQ2twVUtQSVpFSGhlSGVFanZHOFBxM0UzamdWSHVENS1oNmFTeVFzUVZlQzlLVWVNZGZSd0ktVWtHaWNqalgyMi03aHBId29Jamp4Y3k3SUlMZVJvcFExWkx0Qkp2STZlTUxNdUQ4TGVucG5oLUFTazZyOGVRYnZScmNGcVRJRmttaFBGUTgtVW5nT1NVZzEzNnFtdDhuNXVWYm43WDB2OW1ubGFCVkVwelBLVlhXa2c?oc=5",
+   "date": "2026-12-12T09:50:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-14T14:03:01.546Z"
+   "collectedAt": "2026-12-15T13:56:01.833Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Brasil e Argélia avançam em negociações comerciais para o setor de ovinocultura",
+   "source": "Governo Federal",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTV9HOUdxMzk4VktvOWZSc25BN05OWmRUUHpSb21MTVZjZ2FFUU1VcklQNVVTbnJpYXJ4bjNSWF9wenQtX2lqcENSWm16d1FUR0pQYUlkem9ZMnVoV2FIU0dReE1lT04yMUxReDdfcnZUR0tEaGU5NEJVNmxDWUI4Nl9RZEo0aVlWV3lac0owY25Cd0UwckZIRUhrTVVCOEkwZW80ZFFad0pOR0VfODhYVkJXX200dVFtY3BIcnNwOElDTVdFODNxd21uRW9lbkoyTDkyejV3?oc=5",
+   "date": "2026-12-11T14:50:55.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-15T13:56:01.833Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Governo institui Programa Aldeia Produtiva para fortalecer a produção indígena — Ministério da Agricultura e Pecuária",
+   "source": "Governo Federal",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORnlVNVJQU2V3ZDk5cHdvRUhlTnJhYkRiY1o1YVJXWGUyOTRHRjF5TXlWVEJpd2tMV0ZnQzJ3bmViTFVFUnpFNzRLUXJzaFFndm5PRjF3a1A3SWZ6YVNRZThZaXRDTWJuVzJVMEJXZWg3QjBRdjR3MzNoeDVzOEllNHBsRGRkUEo0R0lZdml1aTh4VmlhNGJpaDFMZXFDT3R3YkxuRGtrbGtaSUhTSmVJQ0JUTVdkMlN4SkFjSGp3b3o1X2VsQ2hRdWNEOElHQnBTYzJIcQ?oc=5",
+   "date": "2026-12-10T19:46:12.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-15T13:56:01.833Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Mapa amplia políticas de desenvolvimento rural e fortalece a agropecuária sustentável",
+   "source": "Governo Federal",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWlNTT1ZEU2VKbFA5UTBjRm1IeWJIckl3NjN3aHVFMDJXVDQyMmhvNTMtS0t1aS0tTTdqYVcwMENaWDdFUEJ0ZWpjTXQ5YUNVLUNWdmoydWRiSnBJOFRfUlRDcGc1T1ozSXVRQnZUblJobnRWU0d0a2xfZzFLckRvejdUUWR5bkdrMVZQSlh0Q0x0Rjhxc3A4VFg3TVlLMFNPTGFtV2xYRUY3WDZCZGxmTGxMUEdMNWZnaDdSYkRHZnNFdk9OSGt0Q3dhLUlVSVV5UVJEZUhwLXhtRTd2SWc?oc=5",
+   "date": "2026-12-14T17:04:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-15T13:56:01.833Z"
   },
   {
    "channel": "ceara",
