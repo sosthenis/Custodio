@@ -1,46 +1,46 @@
 {
-  "data": "2026-12-14",
-  "gerado": "2026-12-14T08:54:59Z",
+  "data": "2026-12-15",
+  "gerado": "2026-12-15T08:52:12Z",
   "itens": [
     {
-      "titulo": "Inflação acima do teto e PIB fraco elevam risco de estagflação, aponta análise",
-      "resumo": "O IPCA subiu 0,36% em novembro e acumula 4,82% em 12 meses, acima do teto de 4,5%. O Itaú elevou de 41% para 50% a chance de o PIB encolher em 2027.",
-      "custos": "Inflação alta com economia fraca encarece insumos e aperta orçamentos; vale rever cláusulas de reajuste e metas de custeio de 2027.",
-      "fonte": "TV Sim Brasil",
-      "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/13/por-que-risco-estagflacao-brasil-cresce-dezembro",
-      "data": "2026-12-13"
+      "titulo": "Focus: mercado eleva IPCA de 2026 para 5,20% pela quarta semana seguida",
+      "resumo": "O Boletim Focus de 14 de dezembro elevou a projeção do IPCA de 2026 de 5,18% para 5,20% e manteve 5,32% para 2027. A Selic esperada no fim de 2027 ficou em 13%, e o PIB de 2027 caiu para 0,70%.",
+      "custos": "Inflação projetada acima de 5% em 2026 e 2027 pressiona contratos indexados de obras e manutenção; o orçamento de custeio precisa prever esses reajustes.",
+      "fonte": "ISTOÉ Dinheiro",
+      "url": "https://istoedinheiro.com.br/focus-inflacao-2026-520-pib-dolar-selic-14-dezembro",
+      "data": "2026-12-14"
     },
     {
-      "titulo": "Ata do Copom e Relatório de Política Monetária dominam a agenda da semana",
-      "resumo": "A ata sai na terça (15) e o RPM, na quinta (17), após a Selic ficar em 13,75%. O Bradesco quer ver como o BC pesa atividade fraca e inflação acima da meta; o Itaú vê chance de projeções maiores pelos preços regulados.",
-      "custos": "A sinalização sobre a duração dos juros altos orienta a taxa de desconto de projetos e o custo de financiar obras hídricas.",
-      "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/calendario-economico-ata-do-copom-e-relatorio-de-politica-monetaria-sao-destaques/",
-      "data": "2026-12-13"
+      "titulo": "Dólar sobe 0,4% e fecha a R$ 5,77; Ibovespa vai à menor marca desde janeiro",
+      "resumo": "O dólar avançou 0,4% na segunda (14), a R$ 5,773 na venda. O Ibovespa caiu quase 1%, a 163.550 pontos, com queda da Vale, preocupação fiscal e juros altos no exterior após o Fed.",
+      "custos": "Dólar mais alto encarece bombas, tubos e insumos importados ou cotados em moeda estrangeira; convém revisar orçamentos de aquisições de 2027.",
+      "fonte": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-dolar-ibovespa-14-dezembro-2026/",
+      "data": "2026-12-14"
     },
     {
-      "titulo": "Congresso vota LDO e Orçamento de 2027 nesta semana; meta é superávit de 0,5% do PIB",
-      "resumo": "A LDO vai a votação no Congresso na terça (15), com meta de superávit primário de R$ 73,22 bilhões (0,5% do PIB) em 2027. A CMO vota o Orçamento na quarta (16) e o plenário, na quinta (17).",
-      "custos": "A meta de superávit pode limitar repasses federais e emendas; convém prever contingenciamentos no plano de obras hídricas de 2027.",
-      "fonte": "O Tempo",
-      "url": "https://www.otempo.com.br/politica/congresso/2026/12/13/congresso-vota-orcamento-de-2027-na-ultima-semana-do-ano-e-motta-decide-se-pauta-maioridade-penal",
-      "data": "2026-12-13"
+      "titulo": "Custo das baterias contratadas em leilão divide setor elétrico e pode pesar na conta",
+      "resumo": "A FNCE quer que os geradores paguem pelas baterias contratadas; a Abeeólica defende rateio entre todos os consumidores. Os leilões de dezembro somaram quase 3 GW, e a FNCE simula custo de até R$ 6,26 bilhões por ano.",
+      "custos": "Energia é custo relevante no bombeamento e na adução de água; possíveis encargos na tarifa a partir de 2028 devem entrar no planejamento plurianual.",
+      "fonte": "Gazeta do Povo",
+      "url": "https://www.gazetadopovo.com.br/economia/alta-conta-de-luz-divergencia-custo-baterias/",
+      "data": "2026-12-14"
     },
     {
-      "titulo": "Sabesp terá reajuste de 6,2% na conta de água em 2027, com aporte de R$ 4 bi do Fausp",
-      "resumo": "O reajuste autorizado pela Arsesp vale a partir de 1º de janeiro de 2027 em 371 municípios; a conta de até 10 m³ passa de R$ 75,39 para R$ 80,05. Para conter a alta, entram R$ 4 bilhões do Fausp.",
-      "custos": "O caso mostra como a regulação repassa investimentos à tarifa e como subsídios públicos alteram a recuperação de custos do serviço.",
-      "fonte": "NC News",
-      "url": "https://ncnews.com.br/2026/12/13/paulistas-reprovam-aumento-conta-sabesp/",
-      "data": "2026-12-13"
+      "titulo": "Porto Alegre aprova nova estrutura tarifária do Dmae; reajuste passará a seguir o IPCA",
+      "resumo": "A Câmara de Porto Alegre aprovou na segunda (14) o projeto, que vai à sanção; a cobrança no novo modelo começa em fevereiro. O reajuste, hoje por cesta de IPCA, INCC-M e energia, passará a seguir só o IPCA.",
+      "custos": "Indexar a tarifa só ao IPCA pode descolá-la dos custos reais de obras e energia; é um caso para discutir recuperação de custos na regulação.",
+      "fonte": "Porto Alegre 24 Horas",
+      "url": "https://poa24horas.com.br/noticias/2026/12/dmae-tera-nova-estrutura-tarifaria-a-partir-de-fevereiro/",
+      "data": "2026-12-14"
     },
     {
-      "titulo": "CNI: 71% das indústrias veem risco à produção e às vendas na estreia da CBS em 2027",
-      "resumo": "Pesquisa da CNI com 203 empresas, feita de 7 a 9 de dezembro, mostra que 77% defendem adiar a CBS. A entidade pede início em junho de 2027, com seis meses de fiscalização orientativa sem punições.",
-      "custos": "Se fornecedores falharem na emissão de notas com CBS, créditos e prazos de compra podem atrasar; mapeie fornecedores críticos antes de janeiro.",
-      "fonte": "Times Brasil (CNBC)",
-      "url": "https://timesbrasil.com.br/brasil/reforma-tributaria-se-aproxima-com-empresas-temendo-falhas-em-vendas-e-creditos-em-2027/",
-      "data": "2026-12-12"
+      "titulo": "Reforma tributária: cooperativas têm até 15/12 e Simples até 20/12 para decidir IBS e CBS",
+      "resumo": "Cooperativas podem formalizar até terça (15) a opção pelo regime específico de IBS e CBS para 2027. Empresas do Simples que aderiram à apuração regular desses tributos podem desistir até domingo (20); cerca de 1,1 milhão optaram.",
+      "custos": "O regime escolhido por fornecedores do Simples afeta o crédito de IBS e CBS de quem compra; vale mapear esses fornecedores antes de 2027.",
+      "fonte": "MundoCoop",
+      "url": "https://mundocoop.com.br/economia-negocios/reforma-tributaria-tem-dois-prazos-nesta-semana-para-cooperativas-e-empresas-do-simples/",
+      "data": "2026-12-14"
     }
   ]
 }
