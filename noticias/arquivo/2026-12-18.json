@@ -1,0 +1,54 @@
+{
+  "data": "2026-12-18",
+  "gerado": "2026-12-18T08:55:40Z",
+  "itens": [
+    {
+      "titulo": "BC projeta IPCA acima do teto da meta em todo 2027 e retorno ao limite só em 2028",
+      "resumo": "No Relatório de Política Monetária de quinta (17), o BC elevou a projeção do IPCA de 2026 de 5,2% para 5,5% e a de 2027 de 3,9% para 5,1%, com 67% de chance de superar o teto de 4,5% no próximo ano.",
+      "custos": "Inflação acima do teto por mais tempo pressiona reajustes de contratos, folha e insumos; o orçamento de 2027 pede premissas de preços mais altas.",
+      "fonte": "SBT News",
+      "url": "https://sbtnews.sbt.com.br/noticia/economia/banco-central-inflacao-acima-teto-meta-2028",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "IGP-M desacelera para 0,32% na 2ª prévia de dezembro; INCC fica em 0,24%",
+      "resumo": "Segundo a FGV, o índice subiu 0,32%, abaixo dos 0,97% da 2ª prévia de novembro. O IPA foi a 0,27% (antes 1,27%), o IPC a 0,57% (antes 0,24%) e o INCC a 0,24% (antes 0,31%).",
+      "custos": "O IGP-M ainda corrige muitos contratos de aluguel e serviços, e o INCC serve de referência para estimar o custo de obras hídricas.",
+      "fonte": "BM&C News",
+      "url": "https://bmcnews.com.br/economia/igp-m-desacelera-sobe-0-32-segunda-previa-dezembro/",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "Dólar recua 1,72% e fecha a R$ 5,6771 com exterior fraco e falas de Galípolo",
+      "resumo": "Na quinta (17), a moeda caiu 1,72%, para R$ 5,6771, acompanhando o dólar mais fraco no exterior e falas de Galípolo sobre as contas públicas. No mês, ainda acumula alta de 3,74%.",
+      "custos": "A queda alivia, por ora, o custo de bombas, peças e insumos importados, mas a alta acumulada no mês recomenda cautela nas previsões.",
+      "fonte": "Dourados News (g1)",
+      "url": "https://www.douradosnews.com.br/noticias/brasil/2026/12/17/dolar-cai-e-fecha-a-r-567-com-falas-de-galipolo-no-radar-ibovespa-sobe.html",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "Aneel aprova CDE de R$ 56,4 bi para 2027, primeiro ano com teto de despesas",
+      "resumo": "Do total, R$ 47,8 bilhões serão pagos pelos consumidores na conta de luz. Outros R$ 7,6 bilhões, acima do teto, ficam com beneficiários de fontes incentivadas e geração distribuída, via um novo encargo, o ECR.",
+      "custos": "A CDE é um encargo embutido na tarifa de energia; para quem bombeia e trata água, isso pesa num custo operacional relevante.",
+      "fonte": "Terra (Reuters)",
+      "url": "https://www.terra.com.br/economia/principal-encargo-na-conta-de-luz-alcancara-r564-bi-em-2027-mas-com-teto-de-despesas,ef43da5c737eece41ffbc17d5d62409airy8fchh.html",
+      "data": "2026-12-16"
+    },
+    {
+      "titulo": "Câmara aprova tarifa provisória de saneamento se regulador não decidir em 30 dias",
+      "resumo": "Aprovado na quarta (16), o texto permite à concessionária cobrar tarifa maior para reequilibrar o contrato se a reguladora não responder em 30 dias, com compensação após a revisão definitiva. A proposta segue para o Senado.",
+      "custos": "Para empresas de saneamento e recursos hídricos, o texto cria um caminho para recompor custos e receitas quando a decisão regulatória atrasa.",
+      "fonte": "Repórter Diário",
+      "url": "https://www.reporterdiario.com.br/noticia/3946494/camara-aprova-projeto-que-permite-alta-de-tarifa-de-saneamento-para-reequilibrio-de-contratos/",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "Receita e CGIBS mudam prazos de pagamento de IBS e CBS de janeiro a outubro de 2027",
+      "resumo": "O ato conjunto RFB/CGIBS 15/26 cria regra transitória: os saldos de IBS do primeiro trimestre poderão ser pagos até o último dia útil de abril. O ato não altera alíquotas nem o início da cobrança, em janeiro.",
+      "custos": "Os novos prazos mudam o fluxo de caixa dos tributos em 2027; a área financeira precisa programar a apuração mensal e o saldo estimado.",
+      "fonte": "Migalhas",
+      "url": "https://migalhas.com.br/quentes/470742/receita-e-cgibs-flexibilizam-pagamento-de-ibs-e-cbs-em-2027",
+      "data": "2026-12-17"
+    }
+  ]
+}

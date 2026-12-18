@@ -1,54 +1,54 @@
 {
-  "data": "2026-12-17",
-  "gerado": "2026-12-17T08:50:55Z",
+  "data": "2026-12-18",
+  "gerado": "2026-12-18T08:55:40Z",
   "itens": [
     {
-      "titulo": "IPC-S sobe 0,76% na 2ª prévia de dezembro, puxado por Habitação; 12 meses: 4,85%",
-      "resumo": "Divulgado pela FGV na quarta (16), o índice acumula 4,85% em 12 meses. Cinco de oito grupos aceleraram: Habitação foi de 0,47% para 1,12%, enquanto Alimentação recuou de 2,25% para 1,94%.",
-      "custos": "Com Habitação, que inclui energia, puxando a inflação, convém revisar as premissas de reajuste de contas de luz e contratos no orçamento de 2027.",
+      "titulo": "BC projeta IPCA acima do teto da meta em todo 2027 e retorno ao limite só em 2028",
+      "resumo": "No Relatório de Política Monetária de quinta (17), o BC elevou a projeção do IPCA de 2026 de 5,2% para 5,5% e a de 2027 de 3,9% para 5,1%, com 67% de chance de superar o teto de 4,5% no próximo ano.",
+      "custos": "Inflação acima do teto por mais tempo pressiona reajustes de contratos, folha e insumos; o orçamento de 2027 pede premissas de preços mais altas.",
+      "fonte": "SBT News",
+      "url": "https://sbtnews.sbt.com.br/noticia/economia/banco-central-inflacao-acima-teto-meta-2028",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "IGP-M desacelera para 0,32% na 2ª prévia de dezembro; INCC fica em 0,24%",
+      "resumo": "Segundo a FGV, o índice subiu 0,32%, abaixo dos 0,97% da 2ª prévia de novembro. O IPA foi a 0,27% (antes 1,27%), o IPC a 0,57% (antes 0,24%) e o INCC a 0,24% (antes 0,31%).",
+      "custos": "O IGP-M ainda corrige muitos contratos de aluguel e serviços, e o INCC serve de referência para estimar o custo de obras hídricas.",
       "fonte": "BM&C News",
-      "url": "https://bmcnews.com.br/economia/ipc-s-sobe-0-76-2a-quadrissemana-dezembro-acumula-4-85-12-meses/",
+      "url": "https://bmcnews.com.br/economia/igp-m-desacelera-sobe-0-32-segunda-previa-dezembro/",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "Dólar recua 1,72% e fecha a R$ 5,6771 com exterior fraco e falas de Galípolo",
+      "resumo": "Na quinta (17), a moeda caiu 1,72%, para R$ 5,6771, acompanhando o dólar mais fraco no exterior e falas de Galípolo sobre as contas públicas. No mês, ainda acumula alta de 3,74%.",
+      "custos": "A queda alivia, por ora, o custo de bombas, peças e insumos importados, mas a alta acumulada no mês recomenda cautela nas previsões.",
+      "fonte": "Dourados News (g1)",
+      "url": "https://www.douradosnews.com.br/noticias/brasil/2026/12/17/dolar-cai-e-fecha-a-r-567-com-falas-de-galipolo-no-radar-ibovespa-sobe.html",
+      "data": "2026-12-17"
+    },
+    {
+      "titulo": "Aneel aprova CDE de R$ 56,4 bi para 2027, primeiro ano com teto de despesas",
+      "resumo": "Do total, R$ 47,8 bilhões serão pagos pelos consumidores na conta de luz. Outros R$ 7,6 bilhões, acima do teto, ficam com beneficiários de fontes incentivadas e geração distribuída, via um novo encargo, o ECR.",
+      "custos": "A CDE é um encargo embutido na tarifa de energia; para quem bombeia e trata água, isso pesa num custo operacional relevante.",
+      "fonte": "Terra (Reuters)",
+      "url": "https://www.terra.com.br/economia/principal-encargo-na-conta-de-luz-alcancara-r564-bi-em-2027-mas-com-teto-de-despesas,ef43da5c737eece41ffbc17d5d62409airy8fchh.html",
       "data": "2026-12-16"
     },
     {
-      "titulo": "Dólar cai 0,35% e fecha a R$ 5,76 nesta quarta-feira (16)",
-      "resumo": "O dólar comercial encerrou a quarta (16) a R$ 5,7622, queda de 0,35% sobre os R$ 5,7823 da véspera. Na sessão, oscilou entre R$ 5,7489 e R$ 5,8017, segundo a Reuters.",
-      "custos": "Mesmo com a queda, o câmbio perto de R$ 5,76 mantém caros equipamentos e insumos importados; contratos atrelados ao dólar pedem acompanhamento.",
-      "fonte": "Jovem Pan",
-      "url": "https://jovempan.com.br/economia/dolar-fecha-16-12-2026/",
-      "data": "2026-12-16"
+      "titulo": "Câmara aprova tarifa provisória de saneamento se regulador não decidir em 30 dias",
+      "resumo": "Aprovado na quarta (16), o texto permite à concessionária cobrar tarifa maior para reequilibrar o contrato se a reguladora não responder em 30 dias, com compensação após a revisão definitiva. A proposta segue para o Senado.",
+      "custos": "Para empresas de saneamento e recursos hídricos, o texto cria um caminho para recompor custos e receitas quando a decisão regulatória atrasa.",
+      "fonte": "Repórter Diário",
+      "url": "https://www.reporterdiario.com.br/noticia/3946494/camara-aprova-projeto-que-permite-alta-de-tarifa-de-saneamento-para-reequilibrio-de-contratos/",
+      "data": "2026-12-17"
     },
     {
-      "titulo": "Aneel aprova tarifa provisória de Itaipu para 2027 com queda de 27,7%",
-      "resumo": "A tarifa cai para US$ 12,76 por kW-mês, ante US$ 17,66 em 2026, e é provisória porque o valor final depende de novo acordo entre Brasil e Paraguai. A potência contratada pela ENBPar caiu 27,9%.",
-      "custos": "Tarifa fixada em dólar mostra como câmbio e acordos externos movem o custo da energia; a matéria não estima o efeito nas contas de luz.",
-      "fonte": "O Povo",
-      "url": "https://www.opovo.com.br/noticias/economia/2026/12/16/aneel-aprova-tarifa-de-itaipu-provisoria-de-usss-1276-kw-em-2027-queda-de-277.html",
-      "data": "2026-12-16"
-    },
-    {
-      "titulo": "Senado autoriza União a emitir até US$ 35 bilhões por ano em títulos no exterior",
-      "resumo": "O texto, que segue para promulgação, troca o limite total de US$ 100 bilhões por um teto anual renovável. O parecer cita custo médio de 12,99% ao ano na dívida interna e de 5,86% na externa.",
-      "custos": "Ilustra a troca entre custo de capital e risco cambial: captar mais barato fora do país exige gerir a exposição ao dólar.",
-      "fonte": "Agência Senado",
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/16/senado-autoriza-emissao-de-ate-us-35-bilhoes-por-ano-em-titulos-no-exterior",
-      "data": "2026-12-16"
-    },
-    {
-      "titulo": "PPP de esgoto da Cagece sai na segunda tentativa, com dois consórcios vencedores",
-      "resumo": "O Consórcio Jangadeiro levou o bloco Três Climas-Maciço com deságio de 11,5% sobre a contraprestação; o outro bloco saiu sem desconto ao Consórcio Carnaúba. São 23 municípios por bloco e contratos de 28 anos.",
-      "custos": "O deságio reduz a contraprestação paga pelo Estado; bom caso para discutir custo de capital, risco e contratação de PPPs no setor hídrico cearense.",
-      "fonte": "Agência iNFRA",
-      "url": "https://agenciainfra.com/blog/ppp-de-esgoto-da-cagece-e-arrematada-por-dois-consorcios-em-2a-tentativa/",
-      "data": "2026-12-16"
-    },
-    {
-      "titulo": "Toffoli nega liminar e mantém cobrança de CBS e IBS a partir de janeiro de 2027",
-      "resumo": "Na quarta (16), o ministro rejeitou os pedidos das ADIs 8.053 e 8.071 para adiar a etapa de 1º de janeiro, afastou a tese da noventena e pediu referendo da decisão no plenário virtual do STF.",
-      "custos": "Com o calendário mantido, empresas públicas precisam ajustar sistemas, notas fiscais e preços de contratos à CBS de referência de 10,5% já em janeiro.",
+      "titulo": "Receita e CGIBS mudam prazos de pagamento de IBS e CBS de janeiro a outubro de 2027",
+      "resumo": "O ato conjunto RFB/CGIBS 15/26 cria regra transitória: os saldos de IBS do primeiro trimestre poderão ser pagos até o último dia útil de abril. O ato não altera alíquotas nem o início da cobrança, em janeiro.",
+      "custos": "Os novos prazos mudam o fluxo de caixa dos tributos em 2027; a área financeira precisa programar a apuração mensal e o saldo estimado.",
       "fonte": "Migalhas",
-      "url": "https://migalhas.com.br/quentes/470665/reforma-tributaria-toffoli-mantem-cobranca-de-ibs-e-cbs-em-janeiro",
-      "data": "2026-12-16"
+      "url": "https://migalhas.com.br/quentes/470742/receita-e-cgibs-flexibilizam-pagamento-de-ibs-e-cbs-em-2027",
+      "data": "2026-12-17"
     }
   ]
 }
