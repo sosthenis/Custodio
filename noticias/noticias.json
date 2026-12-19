@@ -1,53 +1,53 @@
 {
-  "data": "2026-12-18",
-  "gerado": "2026-12-18T08:55:40Z",
+  "data": "2026-12-19",
+  "gerado": "2026-12-19T08:52:27Z",
   "itens": [
     {
-      "titulo": "BC projeta IPCA acima do teto da meta em todo 2027 e retorno ao limite só em 2028",
-      "resumo": "No Relatório de Política Monetária de quinta (17), o BC elevou a projeção do IPCA de 2026 de 5,2% para 5,5% e a de 2027 de 3,9% para 5,1%, com 67% de chance de superar o teto de 4,5% no próximo ano.",
-      "custos": "Inflação acima do teto por mais tempo pressiona reajustes de contratos, folha e insumos; o orçamento de 2027 pede premissas de preços mais altas.",
-      "fonte": "SBT News",
-      "url": "https://sbtnews.sbt.com.br/noticia/economia/banco-central-inflacao-acima-teto-meta-2028",
+      "titulo": "Inflação da Fipe em São Paulo acelera a 0,59% na 2ª quadrissemana de dezembro",
+      "resumo": "O índice subiu 0,59%, ante 0,48% na leitura anterior. Alimentação avançou 1,16% e transportes 0,38%; seis dos sete grupos aceleraram, e só despesas pessoais perderam ritmo (0,99%).",
+      "custos": "Inflação de consumo em alta pressiona reajustes da folha e de contratos de serviços terceirizados, que pesam no custo operacional.",
+      "fonte": "O Povo (Agência Estado)",
+      "url": "https://www.opovo.com.br/noticias/economia/2026/12/17/ipc-fipe-sobe-059-na-2-quadrissemana-de-dezembro-apos-alta-de-048-na-1-previa.html",
       "data": "2026-12-17"
     },
     {
-      "titulo": "IGP-M desacelera para 0,32% na 2ª prévia de dezembro; INCC fica em 0,24%",
-      "resumo": "Segundo a FGV, o índice subiu 0,32%, abaixo dos 0,97% da 2ª prévia de novembro. O IPA foi a 0,27% (antes 1,27%), o IPC a 0,57% (antes 0,24%) e o INCC a 0,24% (antes 0,31%).",
-      "custos": "O IGP-M ainda corrige muitos contratos de aluguel e serviços, e o INCC serve de referência para estimar o custo de obras hídricas.",
-      "fonte": "BM&C News",
-      "url": "https://bmcnews.com.br/economia/igp-m-desacelera-sobe-0-32-segunda-previa-dezembro/",
-      "data": "2026-12-17"
-    },
-    {
-      "titulo": "Dólar recua 1,72% e fecha a R$ 5,6771 com exterior fraco e falas de Galípolo",
-      "resumo": "Na quinta (17), a moeda caiu 1,72%, para R$ 5,6771, acompanhando o dólar mais fraco no exterior e falas de Galípolo sobre as contas públicas. No mês, ainda acumula alta de 3,74%.",
-      "custos": "A queda alivia, por ora, o custo de bombas, peças e insumos importados, mas a alta acumulada no mês recomenda cautela nas previsões.",
+      "titulo": "Dólar cai a R$ 5,6588 e recua 1,59% na semana; déficit externo de novembro é US$ 4,4 bi",
+      "resumo": "Na sexta (18), a moeda caiu 0,32%, mas ainda sobe 1,63% em dezembro. No mesmo dia, o BC informou déficit nas contas externas de US$ 4,4 bilhões em novembro, acima dos US$ 3,4 bilhões de um ano antes.",
+      "custos": "O câmbio ainda volátil afeta o custo de bombas, peças e equipamentos importados; orçamentos de compra devem usar cotação atualizada.",
       "fonte": "Dourados News (g1)",
-      "url": "https://www.douradosnews.com.br/noticias/brasil/2026/12/17/dolar-cai-e-fecha-a-r-567-com-falas-de-galipolo-no-radar-ibovespa-sobe.html",
+      "url": "https://www.douradosnews.com.br/noticias/economia/2026/12/18/dolar-fecha-em-queda-de-olho-na-agenda-fiscal-ibovespa-fica-estavel.html",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Aneel calcula reajuste médio de 9,3% na conta de luz em 2026, acima de IPCA e IGP-M",
+      "resumo": "Segundo o boletim InfoTarifas, a alta supera as projeções de IPCA (5,2%) e IGP-M (6,8%). Pesaram custos financeiros (4,6 p.p.), encargos setoriais (1,6 p.p.) e compra de energia (1,1 p.p.). A CDE de 2026 soma R$ 52,7 bilhões.",
+      "custos": "Energia para bombeamento é custo central em sistemas adutores; reajuste acima da inflação reforça metas de eficiência energética e revisão de contratos.",
+      "fonte": "O Povo (Agência Estado)",
+      "url": "https://www.opovo.com.br/noticias/economia/2026/12/18/aneel-aumento-tarifario-medio-de-2026-foi-estimado-em-93-com-impacto-de-subsidios.html",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Orçamento de 2027 passa no Congresso com R$ 7,5 tri em despesas e R$ 68,7 bi em emendas",
+      "resumo": "Votado na quinta (17), o projeto prevê superávit primário de R$ 108,5 bilhões, acima da meta de R$ 73,2 bilhões da LDO, aprovada no mesmo dia. Do total de despesas, R$ 2,2 trilhões refinanciam a dívida. O texto vai à sanção.",
+      "custos": "O orçamento federal condiciona transferências da União para obras hídricas; acompanhar a sanção e eventuais bloqueios ajuda a planejar o fluxo de investimentos.",
+      "fonte": "Agência Senado",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-nacional-aprova-orcamento-2027",
       "data": "2026-12-17"
     },
     {
-      "titulo": "Aneel aprova CDE de R$ 56,4 bi para 2027, primeiro ano com teto de despesas",
-      "resumo": "Do total, R$ 47,8 bilhões serão pagos pelos consumidores na conta de luz. Outros R$ 7,6 bilhões, acima do teto, ficam com beneficiários de fontes incentivadas e geração distribuída, via um novo encargo, o ECR.",
-      "custos": "A CDE é um encargo embutido na tarifa de energia; para quem bombeia e trata água, isso pesa num custo operacional relevante.",
-      "fonte": "Terra (Reuters)",
-      "url": "https://www.terra.com.br/economia/principal-encargo-na-conta-de-luz-alcancara-r564-bi-em-2027-mas-com-teto-de-despesas,ef43da5c737eece41ffbc17d5d62409airy8fchh.html",
-      "data": "2026-12-16"
+      "titulo": "Por 7 a 3, STF rejeita adiar IBS e CBS, e a cobrança começa em janeiro de 2027",
+      "resumo": "A Corte negou pedidos cautelares de CNA, CNC e CNT para adiar a cobrança e manteve a decisão de Dias Toffoli. Fux, Mendonça e Nunes Marques divergiram. A CBS substitui PIS e Cofins, com alíquota de referência fixada pelo Senado em 10,5%.",
+      "custos": "Sem adiamento, a empresa precisa ter sistemas, contratos e tarifas ajustados ao novo regime já em janeiro, inclusive na apuração de créditos.",
+      "fonte": "Brasil de Fato",
+      "url": "https://brasildefato.com.br/2026/12/18/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027",
+      "data": "2026-12-18"
     },
     {
-      "titulo": "Câmara aprova tarifa provisória de saneamento se regulador não decidir em 30 dias",
-      "resumo": "Aprovado na quarta (16), o texto permite à concessionária cobrar tarifa maior para reequilibrar o contrato se a reguladora não responder em 30 dias, com compensação após a revisão definitiva. A proposta segue para o Senado.",
-      "custos": "Para empresas de saneamento e recursos hídricos, o texto cria um caminho para recompor custos e receitas quando a decisão regulatória atrasa.",
-      "fonte": "Repórter Diário",
-      "url": "https://www.reporterdiario.com.br/noticia/3946494/camara-aprova-projeto-que-permite-alta-de-tarifa-de-saneamento-para-reequilibrio-de-contratos/",
-      "data": "2026-12-17"
-    },
-    {
-      "titulo": "Receita e CGIBS mudam prazos de pagamento de IBS e CBS de janeiro a outubro de 2027",
-      "resumo": "O ato conjunto RFB/CGIBS 15/26 cria regra transitória: os saldos de IBS do primeiro trimestre poderão ser pagos até o último dia útil de abril. O ato não altera alíquotas nem o início da cobrança, em janeiro.",
-      "custos": "Os novos prazos mudam o fluxo de caixa dos tributos em 2027; a área financeira precisa programar a apuração mensal e o saldo estimado.",
-      "fonte": "Migalhas",
-      "url": "https://migalhas.com.br/quentes/470742/receita-e-cgibs-flexibilizam-pagamento-de-ibs-e-cbs-em-2027",
+      "titulo": "ES passa a cobrar tarifa de esgoto de cerca de 110 mil imóveis não ligados à rede",
+      "resumo": "Pela Resolução 107/2026 da Arsp, imóveis com rede disponível e sem ligação pagarão, a partir de janeiro, tarifa de disponibilidade igual a 100% da tarifa de esgoto, chegando a 140% em agosto de 2028. Quem não tiver viabilidade técnica pode pedir avaliação à Cesan.",
+      "custos": "Cobrar pela rede disponível ajuda a cobrir custos fixos de infraestrutura já construída e a reduzir capacidade ociosa, tema clássico da disciplina.",
+      "fonte": "Folha Vitória",
+      "url": "https://folhavitoria.com.br/cotidiano/110-mil-imoveis-do-es-terao-aumento-na-conta-de-agua-a-partir-de-janeiro",
       "data": "2026-12-17"
     }
   ]
