@@ -1,20 +1,35 @@
 {
- "geradoEm": "2026-12-20T17:21:29.916Z",
+ "geradoEm": "2026-12-20T21:36:25.426Z",
  "updates": {
   "internacional": {
-   "status": "success",
-   "checkedAt": "2026-12-20T17:21:29.916Z",
-   "count": 30
+   "status": "error",
+   "checkedAt": "2026-12-20T21:36:25.426Z",
+   "message": "Coleta indisponível neste momento. HTTP 503",
+   "last": {
+    "status": "success",
+    "checkedAt": "2026-12-20T17:21:29.916Z",
+    "count": 30
+   }
   },
   "brasil": {
-   "status": "success",
-   "checkedAt": "2026-12-20T17:21:29.916Z",
-   "count": 30
+   "status": "error",
+   "checkedAt": "2026-12-20T21:36:25.426Z",
+   "message": "Coleta indisponível neste momento. HTTP 503",
+   "last": {
+    "status": "success",
+    "checkedAt": "2026-12-20T17:21:29.916Z",
+    "count": 30
+   }
   },
   "ceara": {
-   "status": "success",
-   "checkedAt": "2026-12-20T17:21:29.916Z",
-   "count": 30
+   "status": "error",
+   "checkedAt": "2026-12-20T21:36:25.426Z",
+   "message": "Coleta indisponível neste momento. HTTP 503",
+   "last": {
+    "status": "success",
+    "checkedAt": "2026-12-20T17:21:29.916Z",
+    "count": 30
+   }
   }
  },
  "items": [
