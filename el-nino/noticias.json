@@ -1,19 +1,19 @@
 {
- "geradoEm": "2026-12-20T12:14:14.468Z",
+ "geradoEm": "2026-12-20T17:21:29.916Z",
  "updates": {
   "internacional": {
    "status": "success",
-   "checkedAt": "2026-12-20T12:14:14.468Z",
+   "checkedAt": "2026-12-20T17:21:29.916Z",
    "count": 30
   },
   "brasil": {
    "status": "success",
-   "checkedAt": "2026-12-20T12:14:14.468Z",
+   "checkedAt": "2026-12-20T17:21:29.916Z",
    "count": 30
   },
   "ceara": {
    "status": "success",
-   "checkedAt": "2026-12-20T12:14:14.468Z",
+   "checkedAt": "2026-12-20T17:21:29.916Z",
    "count": 30
   }
  },
@@ -25,7 +25,7 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeGFacUlLbUtvYmRhU2NlcHRyaDNobGd1dGRnU2EwYnhQTUVERlhPOEhTT2ZVUEJKSkxmb0pBelkyakMxdl9kanBTbHdmM0tMR3cza05MU3h3eXF5VnJuS1d1QXFUc25HU0U1YU9Id3g3VVBGcVZZQ0F2cFNjVzdGZFBOam0wNjlrR2VTdEJSb0h6bF9jby1jeFk0Y2FwRFVTUS1DcU9PaWxBUDE2?oc=5",
    "date": "2026-12-19T20:43:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "internacional",
@@ -34,7 +34,7 @@
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQck1SdVp4VEE5SXFQRUxkSlJHSHFHWE4xYURQZmczNUoyRG5aOUFkY3JMMzExWjRLUWNkdHZRRXFjU0FoOHI4djc3alpjbHBBRy04UFF4VUlqNUJncEhSU0Q4LURReXYyT1hORDM4eXdyMHc0QUloaWtLeDBjcDRfU0Z3?oc=5",
    "date": "2026-12-11T16:54:48.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "internacional",
@@ -43,7 +43,7 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNGZMUXZWclVIdHdBT2VpZXNLQ2xxU1dpN1o3MndaMHd2c0h6bGF2c0IyTWo0VGdHSy1mMUpZdDlpcEhDR3N0ZlI4VmdwbEIycHRRdkJMdldmM3JOTEhzejAyekJGYkhRZ21mSTlMOFc4TkFCRjlEQ2dmb0tBQXIxSV9nV1NpUHFWeXltQzdkMnZBdlNNQ2Rfb1AwOE9lSXNRLXpkOURUZw?oc=5",
    "date": "2026-12-02T08:00:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "internacional",
@@ -52,7 +52,7 @@
    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5nUDNGNE1pbjRUSGhGb1QwZnJvbnp3Sm1Ic292Q2RKSE4zM1B5VmpkdV8xZDRQajdKdDVZRERuRjVzSGZM?oc=5",
    "date": "2026-11-13T08:00:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "internacional",
@@ -61,7 +61,7 @@
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYjA3OUFVZ2w0ME1tMkhkS0tQT3Z1R3BWTzZWRWhocUxwdlZNRVZrUmxlUVlyRnRtMW1qZzlIcWVOeS1sRUhZdkFtQ3V1MnNQcDFUVUtNamR1Z0JkbzlpbnphWmpiWG0zbEdGc1hlVnVteEVjNjFLV2xBbnE3VHJ0VFVSMGNIbXBkMHl4M3o2Ny0?oc=5",
    "date": "2026-12-10T08:00:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "internacional",
@@ -70,7 +70,7 @@
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMTBINmIyRlZTODRFTGF4c3RJa3o1bmh6cTFIUGxyOEtXRmNWcDB5UnAzMWFBbkRHRVo3cm5zc0huM1BfYlJ2d3J4cURnYTFrblVSdklkNU8tb3ExbExjR052ZEx5VGcwMzlFeHdTRXdNRnNsZHgta1phSHdpY0JmS0x3aXRLcm85Z1JSUVBTbi1YSk0?oc=5",
    "date": "2026-11-09T08:00:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "internacional",
@@ -79,7 +79,7 @@
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeThMcDBzY0EwYVFtdmZFSTNLbDRyazR4RWhpSTBkR1ZsZmdyMDM2TzFsV0UySzRTV1NMQnZjNmNHOUlxa19OZVZpTG5qRi1PYTVSaTB5SV80MUltMHJ6YXpBVU1FNHpNZ1FOX0NubmxjN1RKT29qdXZoa1dGY3M4alRzem5BZDVqazh4WGtwR1ZoVk5QNFpzUzhGeFp2MHhlSFI5NFplX2dIbVU2SGNhdU9meE41VUhwUml6ZndacjZzZEt6SU1z?oc=5",
    "date": "2026-12-16T03:14:48.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "internacional",
@@ -88,7 +88,7 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdjNqWDlCVHdNYXFMclFiUlBHMmZXTHBZWTVBb1VBQmU4dC1kelF2QVZiV0ttX1ZJR29GSXBteEpHbzNJX3JmNkpHRVk0QjMyUEM0cWF1VHZGbzJOSWcwc3RSY0pXejhKTVFzWDdDa3FtbzBKdk1KdDRXZGFQR2dQR1RfY1NtZS1QSWptUy1VNnJBM3BrbklyY2NVVkN4dlRnLXRkT3FJaGhfRTRq?oc=5",
    "date": "2026-12-14T18:27:44.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "internacional",
@@ -97,7 +97,7 @@
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObVFZRVNWYzVhVkpxVWhvMWhvY2h5VGliNE1mbzh0Y0JyLWktSzI3V00xc3BtbXBNLXVjd0t0R280STc1QVhucVVHRW1BYXpFR1lXMkNkQW1jZkg0QUpJc25XVHh6NXVHXy1peV8yU2JvdThYZlN4SlFEb3JsN2Yzc2laN1l5ZUdBRkszeElmcFAtY3NHaTBHZkk0NVJtZ3JRMGdWMVpSTlI2Ukl3QVRkUWdCVTNVQmJGUkZDSkxEWGpOdw?oc=5",
    "date": "2026-12-17T13:25:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "internacional",
@@ -106,7 +106,7 @@
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTUYydlVXbkJBcFRSM25wQzZReGd5c2ZaR09oMTJ0a0llRDVkVDgyWlkxcmNFM203QXFXOVUwTDNVQTJKM1dCLUJJU2h3b0lONXVwNjlXY09SNU1nZEZpR0tya19CYXFtMFpiUHJoUGFzMWhiMzBISk1FQU5aWEZWSnFCZU5raF9mek5Fb3BfeXh6bUk2MXZUWHdxZnRidHBYWUNYcjFnREYtR1J3NkQxS0VfRml1TmtRMDFBQ2p5MkM?oc=5",
    "date": "2026-12-16T07:47:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "internacional",
@@ -115,7 +115,7 @@
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQndJaHpuRGhIRFZrYlVQWkRPVXNHQkhqcjBfSHh0ODhrUFB2NEFfQnhTRXRlaFFwaW4yRlBPQUhDSXpMRnNPaUlZSS14Q1FuWHNvbDBlaWVqbGhYMmU0Y0RtcGtLZUZudTV6Y3VoQkFXR3QyRTYyUTA1VHZBU0ZyWVRLLWRYTVJUM2o1MnJOdUxRVmJneHU3aUZMMkJYM0k?oc=5",
    "date": "2026-12-18T23:21:43.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "internacional",
@@ -124,7 +124,7 @@
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9GNldwaV9DLVI2MERTOC1uenkxOW52cE9YbDc1RU9jZjBWUEU5OTNiLUpMUENEaFY2bU1yN09ETFJkUEVUcVUwcEs3TEsyN2pIMEs1SEF1VGxWUE9uaERpdy1vMlBGbGEybURjVHE0aFJjZWRiVlkw?oc=5",
    "date": "2026-12-18T15:51:10.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "internacional",
@@ -133,7 +133,7 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0aTVxcUJVQnh0OHZncnEzaHg1R2UtQjRKUVF1TWM3Sm52eUV2RWFmLTNUNnc2R0VtcHFGeEMybDhUVTJ2bTI1X2dobjNzQXNtMElWN2hvaXJhOG9PSlRtS1VyWjBrb1ZDTTlwa2NUb28?oc=5",
    "date": "2026-12-11T08:00:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "internacional",
@@ -142,7 +142,7 @@
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVHZVUDJ0VmJVelhmMmNySWt3RkRCMEZkRll1MG9VTmVlWndZTGd1VWxvWWZtckZEdElDRlZ4OWVFcG9nTzEtT2lnTW0ycENvTHhfUkwwbERJNHNnQmliY19YWDNHUFNjVjl2YkFFdXNPVTVZRVhGZ09lMElGQjRIT1pUR19qMGxjUHYzYlVtcmZhWEJGV2ExZ1JoRnA4WkQzYTBQQ2ZPTHRjRFpOdzZFbEFTRUZnZGliTTU4?oc=5",
    "date": "2026-12-17T23:40:45.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "internacional",
@@ -151,7 +151,7 @@
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRFNLNUY5dGVJNzU4Tm44Nkw2bmZ3bDRGdlByd0xrRl91MXQ5U3lKaF9oYWpEUGtVMC1IbjNMNDZWLUMzY3g3LWFldGlFdHZ1bE8tWjlEWEhpeUpCc0ZUcW45UVN1ZEF6S00xeEpkbXh1M1phNm5KSmxYcFBpYjJ5R2M1aHNRQlQ4UmJYNTdZaVIwOEUtNFhqaUxtZm96dl9UYjN1X2kxT1BGeDZheUY1SWFrYmVLZw?oc=5",
    "date": "2026-12-18T08:29:20.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "internacional",
@@ -160,7 +160,7 @@
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUlh1T2RYc3VsTzdIVTkwbnF4anItelhMSjQ4cjhRTjBoanFLS2poY0daY3lkbVppQ0tKWjdxWDdaUHVsZm1TS2J3LU9yZnRkczNvZkNEM3BDVnVrTllMTFJIY2hXdG44eWhiOEVianJiYU9pOUgyNE9zU1hma2tMVWJaLWN3U0s0c1p5RGRhNDc2NlhxLXQ0c2Q0STg3U3c4U0lxd0FneWF5UUM0U3l5NDhMV3JwZGsxWXgwQg?oc=5",
    "date": "2026-12-19T20:23:46.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "internacional",
@@ -169,7 +169,7 @@
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMTlOOVBTbkxKREVSaS1CYURscElCVnNubml3UGhvNmp6Y3ZGX2N6Q2kzSjJmUzdXYmNHR0ZDME5SVmhndWRLNldlTGtLNEQwd1NsMHUwdmRfaXNjNFZoaWhCb01rUW5LT2hpYlR3M1Q2Q0hBV0VTSEZUVmRuM291WkJ1ajg3TXBfZzNPX1Y3Y0kxMDVjUEp0eVF1SDJZUDZJbmZXZmJnUnhDU0JramRER1VxNGYyUQ?oc=5",
    "date": "2026-12-18T11:08:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "internacional",
@@ -178,7 +178,7 @@
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSmtnSkZQVmMyRVBQRjhqbFAtaC1FVG1KVjQ0SUJsWklpdllsOEZCOWZGZUtmMUpQMUpPSDlGaTdGWERlNWtQaEg0ZENRRVJueERMWDNPQ01kOVVjSFkyQm9FNTFNS0ZUeTFtcFllazJQRTVTYl81SHpsM2JqV0pxZ01hdUtpdjFuTVBpVFkyM3ZpTnE3LUptU3l0R2g4RVFKdjR2Mm95LUJxam5SSlRiZHlhQzg2eDFScGlBZUdEV2xZZWFG?oc=5",
    "date": "2026-12-14T12:00:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "internacional",
@@ -187,7 +187,7 @@
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaEQ0NFNXN09mdnB3Q3VTdjN0T0pMZjlBSWNsYWJMQkpyOGxzNXZsX1V0ampncl9TV3JIWWZ0T25RQ3pPcHVTM09TcE5ndWloeDk1Y0pLTkpjWmlIVmR0S0U0NTFvNkJsOFdqUjhnRnRKRW1PWWlIQktuVllSclFmVUl2YXgzLUJlTjRLNA?oc=5",
    "date": "2026-12-14T00:02:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "internacional",
@@ -196,16 +196,7 @@
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNY3dSU19JVDZpMzFkUWpCVl9uOE1HTEg4aUpIVFltVllxN2J6bkhoTUNpaFNnYWFwYnJCamRGWVh5WmRBT3pTbVJxV1dhSU13S2pzLVlwRmhKY0ViWkxISXE2LUt5ZFFBRVcyTDZZSHlDYVlaekpyekNsZlNkU0lhTUZtZTV2Z1c2VTYwX0JHdTExLUVoNnMzeFZB?oc=5",
    "date": "2026-12-03T08:00:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
-  },
-  {
-   "channel": "internacional",
-   "title": "El Niño remains dangerous, but meteorologists are split on whether it’s strongest on record",
-   "source": "AP News",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0w0VTVvVVFhdlRjbmp0SU8taDhuRTRqTjFXZnRsMndtQjNGZW1UVEltUDlkcHltSTkyczJKeHNYRC1UVmR4bGE3WmY0NFpmYWpVREFGN293bFZ6azZpUzFUeVVjd0FpOGt0WDBhbkx4ZEJwSUxHTDI3NDBIY2thbmFmVlJHZ0prQk1NQjYzeVROeW5CQmh1ZzVKYk44VGM0Snl6WTNSZw?oc=5",
-   "date": "2026-12-10T08:00:00.000Z",
-   "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "internacional",
@@ -214,7 +205,7 @@
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5rdllvbEVUWDdJQVBZdGhXRWloNTRJemtQcXN2ekNudjhZZ09faDhjV1VrcFdxSDZ3TEtDLXIzTnlxTzdtZlVibQ?oc=5",
    "date": "2020-12-12T15:40:01.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "internacional",
@@ -223,25 +214,7 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOWFuQ3pNbjN0X2JNM19LTlNSU0V0cWFFTy0tTEZSNmhJakQ5Mml5cXEyUTlSUVN1TDhvbjdtcjJqekU0QzBvcHNPYUdidmYxVXhwcjhRTlQtWTg0d1E5MmlEX2tPTVlfMlFOZUhHQUdpbE1hMmJSdnN4djRHUjlpOUNmSlBnT1FPUjNNUUpQaEF2aDM4VTJHeHFiaw?oc=5",
    "date": "2026-12-03T08:00:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
-  },
-  {
-   "channel": "internacional",
-   "title": "Young Salmon Entering the Ocean in 2026 Found Less Food, Signaling Reduced Survival and Returns",
-   "source": "NOAA Fisheries (.gov)",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWXNkLUlRd3RwUUhpTTlRSTR4cnJfMGlfUlFiNDBOSlY1MHRaVkJDdGJmZ0l4YmwyNjZXNmFaRmZVRFNMOVZJSUU2QnlkNXFZTGR2NVRJT3FiODR4SVlyVjRFT2tkRXhURnVuUDlicFlqa1p5RTFhR3ZPSTdRWFpKc0lsVUQ3Z1NlZkMxcG5HVUh3dmNLM0JhR0FITXZVSzl6LVJOSlBfRUhfTi0xNFdVeFh6aDBEUQ?oc=5",
-   "date": "2026-12-10T08:00:00.000Z",
-   "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
-  },
-  {
-   "channel": "internacional",
-   "title": "El Nino rains flood coastal Ecuador, causing deaths, heavy property losses",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOLXZib1FxZmNhLUtQREJITE42bkl0MERsTXJIa2xudjdiWTNXbFdJMUllVnQwY09RQjRsOGdyREZmX3RMMUJBVFZlOXpIdkNMTTdMekYxLTYwMjh6a3NtWDMzci03aUdwSWtPY0JDcGltb2p4UW9hX3dYTkhKSm5fa3dIY0JqdnhpcTdBVk5MVnEyLXBicXhlZWNsTFY4YUswS3BTR1FYdG9HM2FxM2kyWG5lS2hPa09XNDRpcEtfNGVlZjJVb1l6QQ?oc=5",
-   "date": "2026-12-10T08:00:00.000Z",
-   "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "internacional",
@@ -250,16 +223,34 @@
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY3o0cHdzV1FOdmxhODY2Wm15cEtDUlpfdGQtT1pPeXhYcWlEblV6WEltaTdMN01qSTd0SURwQkhMQ2dvLTlSZGJQUXU3V2dRVFFEd0d5bVFfSHZWRUlsclU3Y1lFdEZXT2stQ1JoYTFRTWZFUkRtYmhQZ3EyU25PWFk4UDZpYVpmUDlHazd6aVFMOUhtamVwOW5MSnBPZnRBX2ViNjU4U2FPbDV4aFJDdlczaFc?oc=5",
    "date": "2026-12-11T08:00:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "internacional",
-   "title": "India's inflation stays above tolerance band, backing RBI’s steep rate hike",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNzhiUHVDYjc5QXhaUUt1Z3FWN2hFWEJnVVlOWDdycFluN05weEdadmNlNDM0X3F0SXpjTWI4Y3I1N0ZTZi1zWUhCV1JQTjNmVloxY1VmdFNQX0hGQnJ1U2R6NDh5YWRKUGdvSjYwN1FoRGp3cU9VeS1raDRaNHk1c3JDZzdvSUdHMWZDNHo0bldLWkFBQXp3?oc=5",
-   "date": "2026-12-14T12:10:47.000Z",
+   "title": "Young Salmon Entering the Ocean in 2026 Found Less Food, Signaling Reduced Survival and Returns",
+   "source": "NOAA Fisheries (.gov)",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWXNkLUlRd3RwUUhpTTlRSTR4cnJfMGlfUlFiNDBOSlY1MHRaVkJDdGJmZ0l4YmwyNjZXNmFaRmZVRFNMOVZJSUU2QnlkNXFZTGR2NVRJT3FiODR4SVlyVjRFT2tkRXhURnVuUDlicFlqa1p5RTFhR3ZPSTdRWFpKc0lsVUQ3Z1NlZkMxcG5HVUh3dmNLM0JhR0FITXZVSzl6LVJOSlBfRUhfTi0xNFdVeFh6aDBEUQ?oc=5",
+   "date": "2026-12-10T08:00:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
+  },
+  {
+   "channel": "internacional",
+   "title": "El Nino rains flood coastal Ecuador, causing deaths, heavy property losses",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOLXZib1FxZmNhLUtQREJITE42bkl0MERsTXJIa2xudjdiWTNXbFdJMUllVnQwY09RQjRsOGdyREZmX3RMMUJBVFZlOXpIdkNMTTdMekYxLTYwMjh6a3NtWDMzci03aUdwSWtPY0JDcGltb2p4UW9hX3dYTkhKSm5fa3dIY0JqdnhpcTdBVk5MVnEyLXBicXhlZWNsTFY4YUswS3BTR1FYdG9HM2FxM2kyWG5lS2hPa09XNDRpcEtfNGVlZjJVb1l6QQ?oc=5",
+   "date": "2026-12-10T08:00:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-20T17:21:29.916Z"
+  },
+  {
+   "channel": "internacional",
+   "title": "El Niño remains dangerous, but meteorologists are split on whether it’s strongest on record",
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0w0VTVvVVFhdlRjbmp0SU8taDhuRTRqTjFXZnRsMndtQjNGZW1UVEltUDlkcHltSTkyczJKeHNYRC1UVmR4bGE3WmY0NFpmYWpVREFGN293bFZ6azZpUzFUeVVjd0FpOGt0WDBhbkx4ZEJwSUxHTDI3NDBIY2thbmFmVlJHZ0prQk1NQjYzeVROeW5CQmh1ZzVKYk44VGM0Snl6WTNSZw?oc=5",
+   "date": "2026-12-10T08:00:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "internacional",
@@ -268,16 +259,7 @@
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPa1V6WFg0QUpKZV83SjZ2WllKeUs2cC1yMnJ6X3VERU1jOU9haWo1azhpR2xtWmlvQW9YUlV5SWtoMmp3QXNsd2drbVQ3djZwNXE4ZXhyTDFxUndVTVpNWDBqVWRFM3dWTWM0TW13N3EwR1QwbEowYTJyOXEzVFRmVWlDNGpBUmFlY1lFdWxwZVJFSWdUUWtyM3p0YnB4aFluQnRGVXZtS2poOUwyc2dGMTRocmxWSDBSTGdiYmI0YTZFaWtENHVEM2pR?oc=5",
    "date": "2026-12-09T08:00:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
-  },
-  {
-   "channel": "internacional",
-   "title": "Unusually large 2026 Antarctic ozone hole closes",
-   "source": "World Meteorological Organization WMO",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNFRfYWR6dEwwRUdGMlNaSm9veER4X3JzdGtqRDBrSWVXS2RNajNDM0M4WjJFcXY3WW1nLTVZajFzVXZsMEo5bk5UNVBFX0RQelFJeE1xbzJYNUxPaGZCdVdMN1dHLW13aU9YWWR6dng1aU9VdG9xUk5RQTZIS0FMdA?oc=5",
-   "date": "2026-12-14T12:07:24.000Z",
-   "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "internacional",
@@ -286,7 +268,25 @@
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYjNjeWt5TXY5MGwxTWhtQ1ZURFA3czc5VUxaenZsT3JHcl9ZNUhCNk5ZeUtJWEZ4bWk4b1R3R29WNk5TVGFIcGFUeXdJWU11VHdRNC1pSDBsdHRqR1NiSjh5cVBMNl9UQkwzcjdYcTVRWnBoS0tPY21FNDczX2VITmIyVy1OakN6Z3hEUE82Zw?oc=5",
    "date": "2026-12-03T07:31:12.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
+  },
+  {
+   "channel": "internacional",
+   "title": "NOVEMBER 2026",
+   "source": "WMO e-Library",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaWhVYWxsMEtxY2tqMmxVcEU0R0dnZzVCS043Rm0wb1cwajhxQ0JzWEx1QUFvYUpicTg5eEJ3emlQNXA4ZGxsNEswTGxPeEE5UUI3Vk5fMUVsa3A2V2RhMG1IaFlhUGhLMDE4YU9GWEE5SWk3NFBUMi1nTE45TGFXTEsxVmtKeU1sQ0ptc2FsMm9IaDlMWlRLQy1NRk94dWFC?oc=5",
+   "date": "2026-12-03T12:09:07.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-20T17:21:29.916Z"
+  },
+  {
+   "channel": "internacional",
+   "title": "UN raises 2027 aid appeal to $37 billion as Ebola, El Niño fuel needs",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX3VOLW9aNC1zLVkxX3lfRXFCTkpzQlFjNWxoYWQyQ2dCN2pRZDNpSTQySjdlNEI5dGxyeUZkaTJMYUY3T0tlMUFSaXcybHB6UmxtU1E3cmZNLTlwa2lYTVhVYktGUXJTSkFKTUhtLTNqbDMzYWlzQ2xlcVl2U1BwV1BsQ1d0U2tvUGEtb196OVZtQTc1YVl1N0I0YndXZjRTUmxTUzNFSUJmc1lHN3czMnJoTVdRLS1t?oc=5",
+   "date": "2026-12-07T08:00:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "brasil",
@@ -295,7 +295,7 @@
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOGlDUnNRWUNlWUctVkd4clBMbFVkVzlGZHhPQldyU0Z6c0lzYWVoNVd2T1FCZDFUbzNlQzR5SUN1dmJicmk3dy16dkhBWVhLbzhfaWhxbF9DeDQ1QzJ5NUdJQW91bkJEaE1ZM2xLYXdlSG0xYldlNUFkS3BNUG5WQ18tQlFiUzUzRkNLQmR0U25hcC01b3lsb2xoS29qLTF5dFJLcnlfMXIwZVlLZHdvcWZQOXBjV2NSRE1KNXFjWHhUNk1nX3U5ZTBOODhVelFOQVJxZnhNb2prT2o2Ym9ieDV3QQ?oc=5",
    "date": "2026-12-19T16:18:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "brasil",
@@ -304,16 +304,7 @@
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONzUwbmR5WGQ1eTlBTUhnVDFEd3QtbEVvNDRhcmNJOUVuczNua1BpWXRYV0p6Zzh0SllIcktKQjhwcURLWE1wZEVtNXB5RXM3cDc5clJHUEJyVGFvNDB4Zk5SYkE3dGlHeEp5ZWhxczhzbUlVNDNDMnUtVlpSWnFSd01KRE9NaUpINVZBTmo5MkJPUno3UFltQlU3QjZ2YjhLNFQ4ellBTGtJVFBRU0JHNVB0U0pzOHV4emdHQmFFbWJJbFhIYnZmMTJ0ckNlb2cya0JfSVByUWN5Q3pZR3R2cVFXVWNuQTVo?oc=5",
    "date": "2026-12-18T14:47:29.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
-  },
-  {
-   "channel": "brasil",
-   "title": "Operação El Niño – Agência de Notícias",
-   "source": "agenciadenoticias.ms.gov.br",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80bThTaVZPcV9lcFgyVHJpU2ExTHpmY3ZYTEh5VVpnUUkwRkRUVi1Gc1FqVnlDSmpDMWNfS1NXMmRWNXNBQlBvUWE0LVhOZmNScUlkekVKYjdkaTltMHJxNVNwWHdDWUE4eXBz?oc=5",
-   "date": "2026-12-20T07:59:59.000Z",
-   "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "brasil",
@@ -322,7 +313,7 @@
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLW56VzBxbHF4YkY0czNYRGpOclFrU01SWl91NGNmSHRGdER3TTc4THNRYWhQeU5OWWhJeThPZ2dQazRmNFhYVVo4aEx1MTlpVDlmTTV3VDhlM2s4Z1NrdHd0Q3I4emVWdGhWQWJqdVpFdWVuNDk1QlJldzA2RWMxdkk4UFpqR2FCX3VzRGlYUjVfMVRoTlc2X2JlSENUZU5BcDRCSk5feWhHc1FxTEk0NC1relpMdHRHM2MtWkpRQzg0RDJodjItbERsNEI?oc=5",
    "date": "2026-12-15T13:32:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "brasil",
@@ -331,7 +322,7 @@
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZmd6VVN6R1lpZ1laaHFUSTBpeGMtOW1Mb3hnQ1F3NE1tc1FaQ3dwdmxpWmdNdktWNzhKYUZSMjVvaVRxNkZOaC1qNTFqQmNNVFprRm8tdHlwNmZFclFxcTZkUUEyTDVnbVhmSzM0TnhucmU4SXlaVkVTMG12TWU1MHBRS2FoQmJHNV94b0Rpdw?oc=5",
    "date": "2026-12-16T17:33:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "brasil",
@@ -340,7 +331,7 @@
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQb2FZTjdzRHNYcWxZaHg1VzB0WmhGMXBvTXZKTzlHVHg1SVhDZGRiQVRWUmtPd1E1WG41ZWxpQmptU09nRGdhSW9KWjhIZ0NwaTNZMHNYczM5YlEySU91dXJ6QlVuMEgzWXE2RDZseGVmNWpNVU1YWXctOTJyTXlNcjluR3lHTm9kTEJUMTBfODBJNFJGbE8yRmFuVXVTd3o2eWVnMjhFU25UZ1J6aFl3anhOemZuV21lcDVLcHc3amNBRnpHT1E?oc=5",
    "date": "2026-12-14T14:03:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "brasil",
@@ -349,7 +340,7 @@
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ2p1QUswOGNvT05lcG1ESnNjbkRDWlVsTFE1Wm5xT3N0NkJEa1FkNmpXMlYtZE9LRzg4cVBZTEMwb1JzcWtNalNhYVNmOG1WNFRDZ1ZQVTgyelVPVnBmc0pFYkJkMkpNb2hfV20xS2YyZENnaHVRNW5oWEJoOXR3c0xuTFI1eFpobTJEblVmanBtbDRfUHkwY2V5WElKWnBUa3c?oc=5",
    "date": "2026-12-18T20:15:36.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "brasil",
@@ -358,7 +349,16 @@
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZWNZUXlvaWktU2dySFdmZS1WbHN3NkFLLTdLa3JiWTlvdl81ejhDdkdwZHVKUDlsNzVndndoZE1FcldHQ1ZpQ2M4UWdXcWVrWlhOZ1JwWmMtbWVIanBNeXNyTDJfem9PenJsdmVpajdjTnJaT3NJMmFnNHM2UDZHeVdGMGVfbHBFTktKMnZkT1JweF9Ja19LTjByNzlRbkRUVXRRS2ViRDdpYXpEVzdlUHZoQVU5N01GeXc?oc=5",
    "date": "2026-12-18T08:32:50.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Operação El Niño – Agência de Notícias",
+   "source": "agenciadenoticias.ms.gov.br",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80bThTaVZPcV9lcFgyVHJpU2ExTHpmY3ZYTEh5VVpnUUkwRkRUVi1Gc1FqVnlDSmpDMWNfS1NXMmRWNXNBQlBvUWE0LVhOZmNScUlkekVKYjdkaTltMHJxNVNwWHdDWUE4eXBz?oc=5",
+   "date": "2026-12-16T20:14:31.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "brasil",
@@ -367,16 +367,7 @@
    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQNldQUmVzNjl3YVlyeTM2RnBKaE9yYUJ6SDRGX0kwOU16Vl8yUE9YVFVid2d5cWpvMm9HSktrVHF1UlZNajFQMFVpSWRsX290X0NFaW5odUVSRmNQdXdyTEJnTFRyR3lEeWQ0X2hrMHgzUVkyNU8xMW1Rdm5jS1JJRWVXa2xVbFpTb3BjUWlOc2ozc25CSlE1V1lSNHdUOTlkQVVaU1NQU2JieVcyRUJNZnVGUktQVGZ2WWxLaGxRVXJfcVVYMEFZeEdRcXMwSnFMNF9nT0NVcExONjdHSWNzamdpQzJqMDgtS0JHVlRBbkxmWUc2Si13WGpoc3l1V2d1TzA5TG92OFc?oc=5",
    "date": "2026-12-15T19:19:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
-  },
-  {
-   "channel": "brasil",
-   "title": "Prefeita Emília assina decreto que suspende festividades e apoio a eventos durante emergência hídrica por efeitos do El Niño",
-   "source": "Prefeitura de Aracaju",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQV05VdWRhSjZfYmYzcDFZQ1A2SVZWQnl0WEMtWE1WSXNaMVNadTZmcFVVUWxzclhmeEJnc1g5WEJxZTVOb29rUVVOdE5wSTJtYk85bmcweGtFdXZTeWdJOGVXc2FKNWROeGFCcXR5VDd6eHRkVU82azFPTzFXdDlTcXA0UFdKaEdyVFVaYmFjQzNVengxV2pxQ1lGWHhLU2xMaWM4ejRWRFI2OFE1TGp5M1NEQkxWMVM1dVUxS1ZVOUJ3T1dId3RTZUFhcTRNeE1kWF8wdVlFMjhjWDF5cFVDT3J6b3VCWEdiNDRvdFdxM3UxVXkxTElNRy1zWTVia3M?oc=5",
-   "date": "2026-12-16T10:15:23.000Z",
-   "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "brasil",
@@ -385,16 +376,7 @@
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaVhmM3EtR2gxTm91NmN6dkhXNGcwTHhFcHZrRVhYbVZlZXVNVkdsZm9qcEtrVGIxUXo3dnprTENkeThUZ05xamxQcjRadzN3Y0ZfRk1BN0JrQXpCWUM5dnVVbldGYVVhc1lISVFIazAtRWcxMjF1b0UxV0tFTHlKWlBKS3otTWlkTTJQRmhMcnVrSkRoNG9sMVljbW93RGxCWXR1THlHTnRNWnpmREhwZA?oc=5",
    "date": "2026-12-15T12:36:41.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
-  },
-  {
-   "channel": "brasil",
-   "title": "Com influência do El Niño, Saúde alerta para prevenção e sintomas da leptospirose",
-   "source": "Governo do Paraná",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcUJpMl9WaW53a1NDNmJiamNlS19BRXRRaEM5cGpSVjNFVE1zU3dyLWd5bmRMUjJFY2dfcERBQmRPRmZqY3NMejJhR1J1bTY0ME1yOWkyVlF3d1gtT2tZaHZ0Q2J3YzNuVjVjb3BHbTE4YVJrUHRkeHBVanJlQmxBTng2Y1NoSzNoZUtZRjQyckZ6N1QwWDdEOXB3U0YyV01TNUdXZ1diQmkyRjdvaVhBeWxqeFFnQ2FmSHVmNnNR?oc=5",
-   "date": "2026-12-15T15:35:00.000Z",
-   "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "brasil",
@@ -403,7 +385,16 @@
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTThKMlFUdG8ydzdyeFduenB3RU5kdGlKMFhocjNXeUZWYjRRZjRVRGZNNldpenZYZkJZWXJ1bUdRZVN0cGtPZW8zMTFaWEVXZm9TclJqM2RKeE9ITm0tLV9CV19CN2g5ZXR5Nnpuazk0U0VYU3A4dG9QX0dnVnA5THZ0dGdaVW95M2RFRzVVZVBNRnBtSndTel9hM0JBNjg2bTFDeUJzZWZLMGZqOE5QNnBncw?oc=5",
    "date": "2026-12-16T16:38:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Com influência do El Niño, Saúde alerta para prevenção e sintomas da leptospirose",
+   "source": "Governo do Paraná",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcUJpMl9WaW53a1NDNmJiamNlS19BRXRRaEM5cGpSVjNFVE1zU3dyLWd5bmRMUjJFY2dfcERBQmRPRmZqY3NMejJhR1J1bTY0ME1yOWkyVlF3d1gtT2tZaHZ0Q2J3YzNuVjVjb3BHbTE4YVJrUHRkeHBVanJlQmxBTng2Y1NoSzNoZUtZRjQyckZ6N1QwWDdEOXB3U0YyV01TNUdXZ1diQmkyRjdvaVhBeWxqeFFnQ2FmSHVmNnNR?oc=5",
+   "date": "2026-12-15T15:35:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "brasil",
@@ -412,7 +403,7 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUUJva0duRzU0SUNsdVNmSFlfUlg5WkVnX1dOd0dxdnpJYU1RN3Z1cEsyYVRubmlmQjhWYU40VXUxQ3Q5TVdSUW8wM2owYks3SDBFMVBmQ19FeG1RRUo1b3RXN1dPdmpPTkNSUExTNThTT0FpOW1heUdHMGtnTjE3Y2lUdnI4Z25FQ1hCTnhlQUtMYW9sZDEzSVBiVlhQdEc2akJoSmQyRkxaUndaZ0hMaDJkWFdHMVN4?oc=5",
    "date": "2026-12-19T14:23:59.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "brasil",
@@ -421,34 +412,7 @@
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZV9lWmo2b3BFaDFVWlQzbXUzZVdFUjBGRDhWczdlb3V4N1FpeDZNcFJnc1RvOVRNbGhUZ2pHTngzMUx6eVg4bFlPUkt0bVJidGhRcjVqY0xlSHlYMTBMSFRaMnJrZ3hnaV8zVDd1UFlUQmQzWW9ITlE0TDRyRGQwenVlODhCVEUyTnc?oc=5",
    "date": "2018-03-06T13:00:35.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
-  },
-  {
-   "channel": "brasil",
-   "title": "El Niño mais forte desde 1981 coloca Bahia em alerta para irregularidade das chuvas, aponta Inema",
-   "source": "ba.gov.br",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZnlrbE5Sam9nVkJRcEgwaU1aXzBVVTZ6UVhaWjhjdm5GbWY5dHRaRk0tT1IxaGhXWERwVmJuSjJ6MjdMQUljbmxic05DcTh3RjVGOUhkTmxFd3ZUUzBhWXUtUkJ5QWU5NkpyblFxZWdldGFEaHQ1TjE3QV8xT0dLbXIyWmhHZE5mV053U1Q5dUprUWZLVGh2cDFMRmItX2d3dkphTXQ1RWp1MTdKQndCY3ZXa0xCRGlyZWRlcG10YXpRZ1l6?oc=5",
-   "date": "2026-12-14T13:04:37.000Z",
-   "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
-  },
-  {
-   "channel": "brasil",
-   "title": "Governo de Sergipe",
-   "source": "Portal de Serviços de Sergipe",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeUZiYmlJN0t0eG1JQndnd05jNGU5cmotR2xNeGNaQmp5eTJ4SnplZEJ5ekhJTzE3VEtvMUFSbzhrREFzRFpVcVJvM003ODRiY3ZMem1NSzBuT25FQ3RMSUViRlp0ZV85ZFk0MHJ4LXoxRGxBdW4ydVJySkxnZTR1ZkhKRGtZUE9zU0UwMGJjdEt6ZzNZd3dRUE9pQ3hoVTREZkw1TENrNlJpbmc4ZXVyT3JRRlpITG1yT3gwWmxmNmFWVHY2d042T1NROWtydHZKTDdTeGtyeTA?oc=5",
-   "date": "2026-12-15T12:15:00.000Z",
-   "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
-  },
-  {
-   "channel": "brasil",
-   "title": "142 câmaras municipais aderem ao Desafio El Niño, lançado pelo TCE-PR",
-   "source": "TCE-PR",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU0ctbUFfa0FZSS16T2dMdXRLc1Z5TXFSZHZSN2MzSkVES3VZMU54VklDQmNqQ3BCbEFpdElBdzhzekZhckRVMXRMMTdGQnFDWU9LNllrdkxHWGFYNFZvN2JhRVVOanhoaXhmamZ5OUZVVHN1eVpEQ3k0V1M4dnI5ZmZfeGY4SHdDa0RFWmZsSXVYdGxDVVJWWXZxVHNBWWd5UlFRRndKTXFiVDg?oc=5",
-   "date": "2026-12-17T17:00:00.000Z",
-   "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "brasil",
@@ -457,7 +421,25 @@
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWVpYX011LUZmSTBuOUdqRDc1LXNicmpkX1JBTVFvWk1TZ2lWR2pEUXR5VzNQUDQ1Qm1pa2FMNnpMSXowSlNaQ1dCMm1XU1F4OWdRNWdRczFhOGROX2FoZ0JpZDlYWENPeTkzVHYwZTAyMlYtOHpURy15WW1lRC00TXY2V2oyV0MxVzhlTEdqcDd3S1Y0dVItUjhrWndBajlNQXExVjhCa3h1dG8?oc=5",
    "date": "2026-12-15T14:53:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "142 câmaras municipais aderem ao Desafio El Niño, lançado pelo TCE-PR",
+   "source": "TCE-PR",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU0ctbUFfa0FZSS16T2dMdXRLc1Z5TXFSZHZSN2MzSkVES3VZMU54VklDQmNqQ3BCbEFpdElBdzhzekZhckRVMXRMMTdGQnFDWU9LNllrdkxHWGFYNFZvN2JhRVVOanhoaXhmamZ5OUZVVHN1eVpEQ3k0V1M4dnI5ZmZfeGY4SHdDa0RFWmZsSXVYdGxDVVJWWXZxVHNBWWd5UlFRRndKTXFiVDg?oc=5",
+   "date": "2026-12-17T17:00:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-20T17:21:29.916Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "El Niño mais forte desde 1981 coloca Bahia em alerta para irregularidade das chuvas, aponta Inema",
+   "source": "ba.gov.br",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZnlrbE5Sam9nVkJRcEgwaU1aXzBVVTZ6UVhaWjhjdm5GbWY5dHRaRk0tT1IxaGhXWERwVmJuSjJ6MjdMQUljbmxic05DcTh3RjVGOUhkTmxFd3ZUUzBhWXUtUkJ5QWU5NkpyblFxZWdldGFEaHQ1TjE3QV8xT0dLbXIyWmhHZE5mV053U1Q5dUprUWZLVGh2cDFMRmItX2d3dkphTXQ1RWp1MTdKQndCY3ZXa0xCRGlyZWRlcG10YXpRZ1l6?oc=5",
+   "date": "2026-12-14T13:04:37.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "brasil",
@@ -466,7 +448,16 @@
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTE1HV3g3Zk1xT21RclZmRnBkcHNsNUNtZ3EyUVFKU2xmMVAxMkVFOTlxeENWbEtkWUszRkpNNjBBWDRraVNId2p1Y2ZwQ0tJTEUweTBmQXN2QjRsMnFfNm1xSXVqOVhjaTI4NXBnSFVfSHlUUDF3RGxncmNmMmYybDJNZnd5aXlYSmZ5Q25nWUlFNmVmMXZ3a3E1T19xOVhIUFFHekJUbEFIXzhMWW00SlZwd0hFRkp3eldlcm1KS2FoQlNWVWpldVY5TzcweGs?oc=5",
    "date": "2026-12-15T20:04:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Governo de Sergipe",
+   "source": "Portal de Serviços de Sergipe",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeUZiYmlJN0t0eG1JQndnd05jNGU5cmotR2xNeGNaQmp5eTJ4SnplZEJ5ekhJTzE3VEtvMUFSbzhrREFzRFpVcVJvM003ODRiY3ZMem1NSzBuT25FQ3RMSUViRlp0ZV85ZFk0MHJ4LXoxRGxBdW4ydVJySkxnZTR1ZkhKRGtZUE9zU0UwMGJjdEt6ZzNZd3dRUE9pQ3hoVTREZkw1TENrNlJpbmc4ZXVyT3JRRlpITG1yT3gwWmxmNmFWVHY2d042T1NROWtydHZKTDdTeGtyeTA?oc=5",
+   "date": "2026-12-15T12:15:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "brasil",
@@ -475,7 +466,7 @@
    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPV2lYV1I0NDlKWlp2c2Y0TG04Wll1eDZzYUtPUUxhZERtX1FRWkotQmR1c0wyRzFhYjVUSGZrTjM5d0tHMnIyMWtGMkZGVWpITGpSTlpDZ2lKTnFTVUFwTzNhSV9xb3VlZG4xaklwUDF3RVVFSjA1OXdZRHAwZWZ1b21uckx3RXRMbUZMT2tNLTdBZ0lfS0V6TV9KdDgxZTBBS05qbDV3NFdQTWZnSlhJY2pnSXpucVktcFpQZW9GeGw4LXoxazhacV9KT2pERUpBMTZ2dVdYdEx4aGFLS3VKUDhaWmFXN3JNbFE?oc=5",
    "date": "2026-12-17T18:36:44.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "brasil",
@@ -484,7 +475,7 @@
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSERLY0w4N0tqR1pJSGp4ME5sVWZtT1BXeTVzbEFkNTh4a29wRXhwdUM1N2huLTBzMml4aTgxZF9oVXFrdzdnbWw4Z0dZSnlvN0picVhYa1ZDUk9mdVhMaFpQUlJISEh2QnJ2VlEwWnlydHY1MWh0QTFtWmx6bmtFd0tpV0o0cDNVZHRwWEp1WDlXeUlVVGNHRjZ6SXJvVGc4QUFNRDI5bnVKTk5aaDFKeFR6eTc0eml3Q2pycVc0R3VJQi1VU2JIUUMxTkQ?oc=5",
    "date": "2026-12-18T13:20:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "brasil",
@@ -493,7 +484,7 @@
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLVk5OFJldndLR1JUWEVmclFndl9ZcnNMbk0ycTVsVmJNckR3Y2xLLVllMjN0a1FCaHAzUHZkZENwbHUwb2NweDZLWXpTVldvVzY3b01ZWl9nUkhqdktxUU9VczFiazF0NlZZak1YUXA4UUk5cE5RejhWdzJnY1VOc1F1Q3RNNUtfM2Q5ZTBvbi1zcFUwUHMzR2ZCYWtUY2gtV3FfMS1yQUQtMmRJSlN0VV93?oc=5",
    "date": "2026-12-17T11:40:47.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "brasil",
@@ -502,16 +493,16 @@
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMWlOZDcxZ0xGUHRfaDR4Z0pEX2pmZWlfQmJKSkVsQjUxczd6WC1JSTlWaXAwdWZ5aFJTbmRucU52Nnd2MjFYeXdYNTBlN1pQTG5GZFZueVFicUxBekczcFNNWlpEd0IzSC1SRE9YZF9qQi1rckFvLTY3TjFpVXM0MXotSGd5NGVGa2h3ZmwtbzNzelZtUHdvYXMzOVlsZ2NjcnBxVENrVkY3MldfQmNjY2JVeEdBdnRRa2I3OVJyTWE?oc=5",
    "date": "2026-12-17T18:47:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "brasil",
-   "title": "Painel El Niño - Boletim Mensal No 04",
-   "source": "www.gov.br",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT085YkZnbDNHdTNyT2J2YVZ5RE80NC1kYjN2ZFl5S3B5cDNxS0RURDFnSTNGVC1PTFpLaHhORWJTZjFiVGRkamE0R242ZFZzellXVWZxaUlOYVRoRDBIcmFoS3FCMm05N2Vud09JSjZxcFkwb25QVTR0VzRIeUVHVFk5a1g4MkFPMERrdmpZYklKMkRkNzE3VFZ1anBsTl9PeHQxWHZ3RkNGUV9DWGc?oc=5",
-   "date": "2026-11-23T08:00:00.000Z",
+   "title": "Secretaria-Executiva moderniza estruturas e amplia capacidade de gestão do Mapa",
+   "source": "Governo Federal",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdlFQZ01LbXFjbldOeHJDcFVGV0ZOYjN3d3FBay1hVXNVc1FHYks5THRLWjhtWFZ4VDE4MnFMbURoeVRvQWdIOVduT0hHVko3eEFQMWt0T1VuaGFzM3FEbDJBQkNtWGZKckhEaFJTNEhVNzVmVnFxMkR3QmNHU0tibVJ4R0c4MHl0NHMxM195NVI4bFdaZFgydU9qOTlVUkpxTk4wWC1uV244ME90RmI0czBUR1Nwc01qTFJPcTZfdEZsS2xWc1RweDlVa3d1V1QwaVdKVk9B?oc=5",
+   "date": "2026-12-17T22:33:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "brasil",
@@ -520,7 +511,16 @@
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWUpwS0J2WFRmam5tcDJRM19sSTgwaEFUeEVqTnZldkRJOTdFV2FsV2szSXd1cGdqOUJ1X0liMHhIYXFaXzdhOFE4SVMzc0xVaG5MY3l6Q1pMRnlncnFXYXZzaXVzVnNZRGRsZmNrcnZnOV9pcjdDNGh6RVN5eWZVMk93OV8zNEQ0djNZT2pKbkxaZGFCZGRXWVh2TjlraFJSNmQyTnFLWlpSdlZTMDFjekFFbHVwdzRHMFFV?oc=5",
    "date": "2026-12-17T15:29:21.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Painel El Niño - Boletim Mensal No 04",
+   "source": "www.gov.br",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT085YkZnbDNHdTNyT2J2YVZ5RE80NC1kYjN2ZFl5S3B5cDNxS0RURDFnSTNGVC1PTFpLaHhORWJTZjFiVGRkamE0R242ZFZzellXVWZxaUlOYVRoRDBIcmFoS3FCMm05N2Vud09JSjZxcFkwb25QVTR0VzRIeUVHVFk5a1g4MkFPMERrdmpZYklKMkRkNzE3VFZ1anBsTl9PeHQxWHZ3RkNGUV9DWGc?oc=5",
+   "date": "2026-11-23T08:00:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "brasil",
@@ -529,16 +529,7 @@
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSU9qYnN2VElhaXUzY0xJeHE2SnVUSzJNOWpLODF1c3RrZDBxNTVQWG5GZWtsbU54QmxxalBsLVN1YUNjaGpOMVM3dWNZZEdFbktUUXY2ZWtlbHZwQ0RyUDdQY3V3XzM5OVdnMXZCd0VPaG1WNFFmb1pqVnpfb1BJdEVJTUhIZjc5blZ4cGZiUTk0Q1lKT21VNkRsLUw?oc=5",
    "date": "2026-12-18T14:52:22.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
-  },
-  {
-   "channel": "brasil",
-   "title": "Rio Grande do Sul tem aviso de grande perigo de tempestades",
-   "source": "Agência Brasil",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOb1JWSWloaGpkZ0tPenVHSnBBRVFlZFd5Zmt6YW52cTZoRmE2dXhOcS1PS2oxTFlxRS1MbDdrM3p1bldTOEVvSWlLa0VsMmRtblM0czhteVlOSDJPUU9KUkNQSjBhU2ZqNFEtdmlWbmdwbV96QzVja3RERVlTcXVXV2pfck9USnR2aGJHdUFIVkZtOUZjS3Z5aXNjcHhMeWpWcjU1dDlZRjUzR1oxRXM2OFNxamZaREFSdEpXXy1mcw?oc=5",
-   "date": "2026-12-14T11:35:00.000Z",
-   "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "brasil",
@@ -547,7 +538,16 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qWTdkWXNIQ3dwR0JTZjJZSUxvNW92bk9ucG10NTB5cXplbmFRZEpmNVBLeExxR1RNODFPS3A0dnhmWUdGMnJFdnZTakVRSFpTUENsdTRUd3QyZUtxOWktU0pzdTd2X0d6bTFqSnVlUl8?oc=5",
    "date": "2026-12-19T16:58:06.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
+  },
+  {
+   "channel": "brasil",
+   "title": "Rio Grande do Sul tem aviso de grande perigo de tempestades",
+   "source": "Agência Brasil",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOb1JWSWloaGpkZ0tPenVHSnBBRVFlZFd5Zmt6YW52cTZoRmE2dXhOcS1PS2oxTFlxRS1MbDdrM3p1bldTOEVvSWlLa0VsMmRtblM0czhteVlOSDJPUU9KUkNQSjBhU2ZqNFEtdmlWbmdwbV96QzVja3RERVlTcXVXV2pfck9USnR2aGJHdUFIVkZtOUZjS3Z5aXNjcHhMeWpWcjU1dDlZRjUzR1oxRXM2OFNxamZaREFSdEpXXy1mcw?oc=5",
+   "date": "2026-12-14T11:35:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "brasil",
@@ -556,7 +556,7 @@
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONTNMd2RDemI3dk5pNGtNV3BDLVJrSWVCUmxWUmJ6ekpNcGJDOEFacWNHTjRycEV4VGxxY2tmMEV3bWpkWDQwa25Yb21uc0ZYX1RObGpMMU9pZVlPa3JmUTMwanhvUEtuVkR4bFN0b29fcndZSXBJcHdiTXB6cmtJeVJ0b1N4LVpxd3RpRGx3LWtMVW1VOEYxSmRjT0RNSzl6Mm9FWlVyeDV0cUNUaGhsbUZXU3JqRnFsbGROSVdSRVJmNWkyLVIybndBSmVSUV9GTnBwVmtNNjJlMkhpOGZSakx3?oc=5",
    "date": "2026-12-16T22:30:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "ceara",
@@ -565,7 +565,7 @@
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZFJYWkxDdWF4eUxkbGFmRGpSVHRNT1BXSG90LU1ZVXZaRVlXMkdOV2U0d3hoVEVSdDNTRkhSUHQ5bW9jQ0JlakJJSHN0VU0wSm9IS1hMRFNPTi1TNlprc1JPYXBuTjd6WklTYnJWQXZwck1VNzFLWFhOVUszczg3QkNJTEhfVURVdmc2X3pUZ1VEVUJIeU5CRXk5U2dURlZwREhqNWVCdkhyelJsaXhHS1BieWFCdzgxay1mZW4yazg?oc=5",
    "date": "2026-12-19T17:34:04.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "ceara",
@@ -574,7 +574,7 @@
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcE1kM0dFXzlOMnpId0dPbEpzblVlcDVseEFHUi15b2JqbWk4MTE2VmpRS0hEWDhHdWlkTDJoeDl1X091dXV3aTNocWRFWEJCR1p6TXZKb1VsVFE4QWN2aTB3OWNyMHVQdmZ1NHVSMEZzS1dSRXBqZjlGOENUalBEM2FDbGRabWV4M1NmTnk0b0ZncDRvOUluOHh2WVVGdUE1b3Y1LWcwOE1nbzZXc0syTnhnb3dYYmRnLU5WNE5Wb0VvN29yUmJaalFzSXVEUHc?oc=5",
    "date": "2026-12-19T12:34:03.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "ceara",
@@ -583,7 +583,7 @@
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTHVNSU42MVd2UXpfeDIwTEZwTk83VFRkNU1FRkVtXzM2MXl0T21IeUM2Ql95eWJsRGhveTRNSHVBQXg2QVFUejJrNGppZFVPbmY4aDN6T0lkUXpnWHlTSnBuamxMZTVuOTY2ejFZZURpVUNyanhYdzZqRDZYbDlLVkg4bk9CWVQxNlpEYlJiejAtYm1DemRpbk80RHpnbHVPUmhqbXJDRnU3MDBjcjlXZkNwZ3QwUklYQjQwUnNiLXZSTkdEM3BkN2ZTVWlyT3hqa3VxT2JKNA?oc=5",
    "date": "2026-12-18T09:00:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "ceara",
@@ -592,7 +592,7 @@
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbnhxZ0RYdHJYTUVPbTRXUnV1N0c4SzVtMjNna3lfTnhtVjlmRUQ0SGhNQkNmSDNEcllLeXFZMEZvMVNjN0xKV1ZKM1Q3aGZkRjhoUl9IWkVraHNrTXNEdVNCYzZVRGx1S2FjLWhnRXJHZnBWRVpFVjN3SF9zaXBULXZ2YnhZMWtWd0QxVTQ3LTctU0M5eTEtd3FlYU9uejRlN0ZHLTFJa19vT0JtSVQ4aXNtOV95bXNSVlEyOGExQkE2dk9wV3FiN0daMA?oc=5",
    "date": "2026-12-18T15:33:57.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "ceara",
@@ -601,7 +601,7 @@
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPelpIQ2hfbjB5d2Znd245Smd1SS1LYnlqU1E1dGNDMHlYb1pQQXhqaXpoM1ZwdlVoWlh4U0RIbG5OUzZ0Y3hhOE9PMlZLdVcweF9odlBUOXlUc3dXcFpPVm9uaERKLTViQ1lEZlVhcDdKWkpqZEh0c0NNek53blNzTmtzVXZDUGxKaEVfSzR4TkJNb3p1MmtTY3Q3R0czeF82RnhiaUpySzFpbmtvWTBrMjhlVDlVS3JJdDVOWWVaQ0RLTi13eUVYNTRjLThmYjJvRkE?oc=5",
    "date": "2026-12-18T10:03:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "ceara",
@@ -610,7 +610,7 @@
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRmJPTzk4VjJQWkxaZk80RGRUelNZdW05T0xueERHSFp1QkVlOTVqclQyWnpSYV95NVpiQ29lVjBzd2NfMmVkZXNUUTVKdFpGOVJ0SEItR3ZlZzFXZm9DLTdSWnNCUm1aUWZPcDNDaDd3ZUZZNGNNMVBPaDhnMnhMbnRGVjIyeGp2QVV1RXN5MVZLUzRCMEJNU0Z3ZXFpSFA0TXVNMVlraGJMTFl0NjkzVGNSS250Uk9fS0E?oc=5",
    "date": "2026-12-17T13:33:46.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "ceara",
@@ -619,7 +619,7 @@
    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQY09GVm81U1pEYnBVbDlpYW5YbEtzR2dxYnh6bGJNdWFhVEdIajkyMVFUUHladElfZUdvSk80cHBiNVdzbldwZ19CT1cyMTM0MmhoXzRKQXNWVjE0ZFBXZkpjV3JKTmtoN2Y2WkpqUk9jdjlHbVNpd21jTDJEVVh2RG5aSzhWRUJPaXluaTNGY0RpTlBtcEdPbzVQWktjOFhPSzhhVnlxem1HRjBiZHhWaUF1RkJvSUZZUjd5UWNCbzZGWGdSNVhWRHcwZ1FUa1BnMkZlVEw4M2ttYWVpMzBLbjhaQUFHejlaQ0hkbWt0cVNXRlcwZHdQVU1lbVE?oc=5",
    "date": "2026-12-16T09:00:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "ceara",
@@ -628,7 +628,7 @@
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU0NsSVRGVlBuYlo4RDdXWWJ4RXZWa3Q2aDl6YWt2VnkwdERZcWlxeEpvYkxxM0oyeHE3V09yWEYtXzh4cTRyaFp1NjBrWmtRMEdZVkhuZ0h4Ri1QcnNud0FTNmowTi1IazJ1cVFSOV9kcGxHMEk0SXY3amtmVlplaVd4cXg0ci1tYjY2TTlIYUVZVHJIdFF2a3YtY0NPMTNzaEZGbTM1Z0tLQWdqVEdQdml4bmg?oc=5",
    "date": "2026-12-17T01:03:48.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "ceara",
@@ -637,7 +637,7 @@
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVUVoeGdFemhwN1JxNV9fYUh4MHB3NTJNVUdla3BHbTNHd00zNndiZDBBS0g0a2ItYkFBM2xjbi1EV01DUDlneDZwbkxFc3o4bzRuTm1PZjFnVUgzMjVCVmE0NGpURm9UUVVnbkxydDBlN3JfcHRmVUhDdW44X3lZRnJoeVRfbDNCb05tUXRfQW9NdEM2RVI0b0xXOXdUb1RvTDJOZm9nNlZJbERfcXJWX0pB?oc=5",
    "date": "2026-12-16T04:15:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "ceara",
@@ -646,7 +646,7 @@
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYTFVcDBpNVBsTXlnQjRnU1VHcm8xRUppYndDZGVEOTN3VnY3V3pfclMwOVVfdTJCdmRScjZuZXp1YnZHVVZFUzBxd09sZEtGZG5CbW5md0NrM1NiR0VyQ0VMV1FJSHA2YnNOc0tSVGl5bnZyOXJvUjdQNERyU1UzOGJSdUczWGEtY1EwY0F3SHkxeU1kVzJTUzdWMFVoM2dxcEp6bU9Ob2tkT3YwV3NscGFaUm5Ra0xxczhRenU3RTdPV3hvOWFaV0t1MklVaDc3S282bjJyTy1GSWR6OHdaQ3Bn?oc=5",
    "date": "2026-12-14T12:10:58.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "ceara",
@@ -655,7 +655,7 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUkdYTUxQTTQxc0tyYzdONkN6cWJjcEZQNEU3MFBPYVlZWnZJeHZGdXg0eWNabExXRFlYMWRZSXNHNWJaaWdlT2FoZGJxVHZkcmxhc3hzREtIc0tKbWxXcFZndkZIVV9yOEUxRGUxbUFsckV5ZjVDZG44UFVsUUYtdDVxbGR0S2EwMDNGdWt0NDlYS3phWFRJcWtGSU9VMnBIZlF1d0dLUQ?oc=5",
    "date": "2026-12-14T09:00:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "ceara",
@@ -664,7 +664,7 @@
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSm1qc2FlZXk4MWp0aENHZFV0TmIyOWs5b3NGRWhvSmlOR0RiU1JCaGxxLXdnOHBKYXpJTWtHbkFRZlBvRmtLSDAzX01ybjYtZVdhTjFOZ2d3SVBoVm5fQ2hUMmU3MlRkQ0FocWJBeHRZaU1WQU9remJ2RjF4MXBZQTdBdUdDbzFhZkJScDl1OXpDandESC1acTlRVlQxcWhncXhjbjlBSWM0OGl4SjhFeG1RU25IUjFhaDUzWHFDOFZHNVJwd1o1eGdjbV92MUFfRlZn?oc=5",
    "date": "2026-12-15T04:15:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "ceara",
@@ -673,7 +673,7 @@
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNc3YtM3k1ZWdEdTMyTTJlUEpISi15dDN6WVpvT2p5SGpIZjMtSFRMcFhvejJDTHEtbW0zWGVkODlDRHhsazFMWmV1OExFSFNWeVh5OFhLSEg4V244ZWE1TERmZF9sWDZYLXM0RDczWWsyUEtJSE9tUktWTEdTNVJBRTRlTkUzaF90ajd6eWc2UGFYOFFpWFZROU1LVDNNUktERTF4V210RDdFc3hBQ0Nua3dHUnJFbXVSeHlPcGk2TTdTeHlQ?oc=5",
    "date": "2026-12-15T14:18:11.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "ceara",
@@ -682,7 +682,7 @@
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ1BBV2syd2N3S0k3ZW9rVlhWdmdOWVdjOGZodnc3Q2NyWjFCZnJEcU8zcDZwcHBBaDRSZGRRUzRlX0E2dUpoT0xDaG5pSUhDUlBkWUxkY3FjUWtKbm5NTlFMS0hGbmFERkZZRWliMFM2Tnk2NUk1dV9SWTYwcmpvb0s2WjFidllLYzFDVGxuelZUWVRSb0ZPdmpFQ3dsdk1QYXlUOVYxZ0UxVmptVWxuX2dMOA?oc=5",
    "date": "2026-12-15T03:08:11.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "ceara",
@@ -691,7 +691,7 @@
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT2llYUtiX0RINHJsVm05TXJhVWVkYXFHRTFhcnp0SjVzWkxyOUJTZkZwWDBGeTI0MG9VblVKRFJvVzVxOHd4VXU5eGVjOEc1NzZORzBPQUtIbEE5WGYtb1I2bXBGWHE0REltcndjUHE5UmQtMFVBdFBTSXFxd0dBUDQwRWhDR1R0NVloOG92bmx5WkdpOWdDXy1ESXBYdHpkUm5TMTk1QTdVNjhIeV9OWHRfNDN0aTFZaU1VSF9LR3lDQQ?oc=5",
    "date": "2026-12-14T19:58:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "ceara",
@@ -700,7 +700,7 @@
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVzd5bVFvaDhIcjBvT3RKQUpkOS1UalV1UjBzNEE5LWVQOWJSMWVTejE0Z2hZWC0yNWl6WEdhMGJqM1hvZ0JkR2xSWXdaSEpwc3RmSEotR053R1dWeXpzdkNxQVR6RFBrSklHZXF5cDNGRmtCMDhfb29FTW5BNWROc2ZkbGdvUW91M1JrZG1SUjFGcC1hZnBUZzktU1hvV3hqYWhXTDRNSWVRdHpoVUdVMVVtT3lrUkNQWGc?oc=5",
    "date": "2026-12-19T20:19:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "ceara",
@@ -709,7 +709,7 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQejg3VWRPZ184MGx1MUdjdkotTXZYQUJ6djZTc2MyV1pDTkJ4RkVvSm8ydmVYSS1OWjF1QTRFeDNhRWNOUDRPcUlyeEFGckZGSGZqWWc5d0JJZU9nbzBfUl9JLWNQTFMyWXROR3VkRXVBNUZiN0VlTVZZVlJybzU5N2RaX0U5MGhnME9SbTlKQ0x3RkFvVmVodWZUY3RXRGxWMGlKZExTQQ?oc=5",
    "date": "2026-12-17T19:48:54.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "ceara",
@@ -718,25 +718,7 @@
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVHI4RlNnUjNGZ2VGRGQzSExOVmlRcWNYRGhVeC1NWFNNQU9vc3pLTXVNM2ZJd1Z5cjlUM1BEVEZXVy1VSGQ5VTZoMjV6Wm00anJWRHRDY19iRGwzYTZJdW5zOFhveUN0VmI3T0lqS3BUMFNMZFlERzlvbUxOeUZwS1BWdDdLRXdteDJnT05XeTctUjJOcGZqX05KdnFYUHdfc3REWUNHbnBPNEdURlFKaGNBdWJyOFl5UEQ2Y2xrSm43eVY5UDNCaDdjajV3d0VRTkRRZ3ZINXNtYmc?oc=5",
    "date": "2026-12-14T09:00:32.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
-  },
-  {
-   "channel": "ceara",
-   "title": "Sensação térmica chega a 42ºC em Fortaleza neste domingo, 13",
-   "source": "O POVO",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNFZBRmRmQnBhdFZPVlpiOVBMWVFFOENSX1pGUDNNMjJKcVlsVWphVUpxajJLXzZvUjJYMFlKZmFaSTNmaEw1MnBNeXRRYjluT2xycWNseGw2N01VaFRBV2ZNSDd4dWFJRWpISHZCWkpOMmwwTG0wYjY5OE5UV1dUQVU2MFY5T1JsMk9TZms2VkxhM2R5WE5xSUVwWGdGNkg0Q3JNLWFZVUdFQmdhRno5T0FXZ1NZLUEwOXc?oc=5",
-   "date": "2026-12-14T01:15:55.000Z",
-   "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
-  },
-  {
-   "channel": "ceara",
-   "title": "Açougue é autuado por mau armazenamento de 152 kg de carne e falta de higiene em Fortaleza",
-   "source": "Diário do Nordeste",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWXRlRTRQMkZDdV9DM0tHLXNwQzZDM2t4R0M3V2pJcm9MeEFENmRvVjRTT0ZoNEZNRHJwRE14ckc3RFhNMjJjc0wxbWRCZFJ0TlJsR1Rac2pUS0g3c1NGZnVBWU5tcXB0d2x2LTBRWkFqY2hNaHZ1NjZOUjEwa2pLeGxmMDRBdTJpQUZpcGI3V3QxM1N5U0FwVl9FYjlpMnBNTm96OWhDejM5V2JNSVFuYmxicHVQNXI1cjBCRXdjZ2hOUm1BdFlfNXloNmNGbEVSelg2UlEtTGtYZ3dsMFIxeUtvRWlSdw?oc=5",
-   "date": "2026-12-14T16:07:00.000Z",
-   "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "ceara",
@@ -745,7 +727,7 @@
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPejJ6elo2aUZPYzRMemd4VEhwY29hUk1hMWpoZGlQRFRDQlVQZWp6eXVHajVyX2F4aHJkcnpQX2cyWTEzVFhLa3VqbE4yLTAzYUk1LTlTRGNTU0JXaWM4WldjZGFfSEFJZkZEeEFrLUQtTDcwTDJtR2FEMVIwZ2tSaGVWWkxydTZ3NmlYd3hKeFBuRXJNalFDYnBvb2tIVlN0dGlJbjZoeEo0YkZGU2VCQzdPLWppNldPVU5RLWxMTkZqZG14bDF4U3hhTW43ek40REQ0Ymd2M09IUG9HUk84M1BB?oc=5",
    "date": "2026-12-16T16:53:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "ceara",
@@ -754,7 +736,7 @@
    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUkQydU44dXR2SlJoR2JqQXE5akFvWFpyMEc5V0w3ejJZb21xc0VvMVNPU1JNYzlsS21rSHRHeFVLN09SR05YclZlclJ6aGZSREQxcmhfWmd6X2FLeHcteFRCTXF2MVV5VGMxTGlORzlKWTMtRl9nRDdDSG9xYVNhOVBJbjUweFFTN1RGT24zMk1qbkZneWluMkZCY0lJNEFXTnBMUE9mRDNnNGVEOGVVaVlFRk9tRGpKSnRVRUd2dkpVLUlmTGNQNDVfbHFaOWFWckZ5eTBOZ1F1NnhvNklBZDc1N3Jrd2JIRjR5NUFnZw?oc=5",
    "date": "2026-12-18T15:20:13.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "ceara",
@@ -763,7 +745,7 @@
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdVR3bGlYSnhMMEZYVTl6LTdkUGxpNGhnNHZ3VV9rRElCT0pzQkcxNXRIaGlrYzNTdU9YTWd1eF9zcnlaeUdhQ1lvb21BYUtmYTZ4a2JBQnBJaWlwUEViZktvZVpkSUgtbDlIWThmY1ZjZWFyNUEySlR5VXBmeW1vZW9HU1RiQzdwR3ltd1hLZ2tGUUlpcTZybHFfTHFJM3J2X3BienIxTm45bVZjUUdTUW1YaVJULXVTQi1tdHhZdjJyZW1EVDk4eU1CRnp3VEVtQ0E1VnRqQVEwYTZB?oc=5",
    "date": "2026-12-14T21:25:00.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "ceara",
@@ -772,7 +754,7 @@
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUTI2X0k2czFaYjg0YUFiZzZYeFZXRUgyX293Ml9HVU13eG83YzZKYlVBcF9YcmZVdjFuRUtlcFl6UF83OVVtaFBLZDJtQnI5WHRXVlRNeEhhMHR1MEcwZEx6aXpNaThFZkJiZnQyMk5IOVJuNmZ4QlRDNXpEWlMyYXNvNC1nZ3ozaGthN2lVWDkySGkxZzBMMEMtWkV0VU1HRDRDQkdrbngyRHEtRUJKSFlLSFZpMUlqd0cwSTB2RnprZVZNRUpfcjlTaw?oc=5",
    "date": "2026-12-14T13:36:32.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "ceara",
@@ -781,7 +763,7 @@
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSmZOVnVzSWZVeHhyeXZWQzZfZktCeTZuUU5nY3ZDUktndUg5b3RUU0FGemxkZm4xUkJXYlB6TUNGMmZ4Vl9BUGVuU3BTQWVXN0cwM20xSFJVZ2FNUFg3NWtQS0JrTlBEcTVQY3ZuQzRIU3FZVHZVNk1jYTh4aXN1aE5iRldqLUVMcFE4N1NuQzBBczNMRk1CQUR5WS1STDJaY2hDNS0xZ0w0cFh5ZVdEaGlDdTNjTzdiVFVtc0hGZW1Ibm0xRnowYUxxTHBiTThjaEcxbmRHa2lfWkl2U1NXRkRLQQ?oc=5",
    "date": "2026-12-15T11:00:42.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "ceara",
@@ -790,7 +772,7 @@
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOVFIVmVXNXZMM2lfZXZveXFmcTU1U2F3LWh3TklwTXhQNm1QWXRfczBOZ1Zuc2tVc2ItQWxhX3Q2UVFJQzZxU254R09XS3B1NGpRb3MzUS1Bb29WOUxVdlkwS0Vld2pEMl9OQzB2OTZ6aDVnT0hpb01rYjM0X0dzbWhDV2ZCeTU2bnVJMTRCUjdmTUxVN19oaWt4QUtjdVMwYXo1Q2FtYklhNDM3YWsxTkVWelVLZ2VCNUJ4d0dtLTY0QnBibkhzNDN2Y201U05uNGc5QVRVR2Q3eU0?oc=5",
    "date": "2026-12-18T21:00:33.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "ceara",
@@ -799,7 +781,7 @@
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcXVTUHpBMmpHcXFsU09tWWxTQTlMek5KbGVDakpiQXk5RlVaY0Z3ZWN0Q0V0ZjBZbkduRDdtZ1lYc2J5Q3lWX0xlekxWdnU2VnR0dGNMZ3MzRnJ0cFZOQThxa0o3Yk5Ic003S2ZiTzFENjZpOWpEQU0tdHA4T3AySDUxZkNlQVotM0RlM3FUVGNXNUxYdy1DekJHMjluNVhwY29pSktMSENaelhHNHNRV1Vmc0g?oc=5",
    "date": "2026-12-16T17:19:26.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "ceara",
@@ -808,7 +790,7 @@
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYXdxRzUxSFRJUjkzaUdhT0cyN1QyVzRtUWRKYTkwU1Z3VGs2akdmamFHeDVvY0c4NXItMDZ5cml1M0pnTlhOcUlNUVR6VWtYYmY1OEhvX0xqR2U2TDU3TDl5MFllOWJNTUI5UEU0Q0txdkF0MWJxZEpvWTJWUEdxN1FUZGROQTVrakRENmlTYndDbTFxTm5XZEZNd2JQQ1R2M2dTa25DR051Z3lwd20tSHVRNENuQ3RQM2tzdUxKbXJfWjNQZjdTbm1DNTR6RFNEOTVlb0tYS0hDRC1Idk9BOXBXUnU?oc=5",
    "date": "2026-12-19T19:48:50.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "ceara",
@@ -817,7 +799,7 @@
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNRXUzdHNHOXdJWnl4UzgtOGF2Y2U3WjZMZXU0LXpHSXJ1MjlJcW5OLWo3eDRpbHRtcERaUC1ZWXZvREZ2UXJmcmtKc0E0NU15MHpUZkltVQ?oc=5",
    "date": "2019-02-26T04:52:34.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   },
   {
    "channel": "ceara",
@@ -826,7 +808,25 @@
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRnF5SFNiZEhNSVNMYVNtTXFGTUtJaGxYd2xQYnhhRW5PWGZvWlF3NTA0eWRJVXNwOXZrejAzblZjUE56M1hrQWRvWFlFbEpWc3hhRzNNb3NfVm0zSkhSSkFSOE9ST0pUZXVpd1RyalZoX19Xc3ZjRU9uUjhvNlR6eDN4elZRQkxldUIxQ1VWNDFiSmE5WDNqY2xmYzQ3STRJeHYyT3lQVXB1TkZuM1laeEgtWQ?oc=5",
    "date": "2026-12-20T03:04:01.000Z",
    "via": "Google Notícias · coleta automática",
-   "collectedAt": "2026-12-20T12:14:14.468Z"
+   "collectedAt": "2026-12-20T17:21:29.916Z"
+  },
+  {
+   "channel": "ceara",
+   "title": "Caldeirão com Mion desembarca em Gramado para especial de Natal",
+   "source": "Diário do Nordeste",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMTBWWF85MnFwOUJQdkl6aFJuVWUyZUJyYjY3bG1PWEMwMmI5SmNmZHc1MjhTMFRrU240QTVEWHNOSWo4Q1FGRFlJRWt2SkVNXzkwZGl6SlliSG5TelBrUmRZWG5qTmxCSTE1NGRLR09iMTR3bmJQM0puQTdnMUVTN01DNW9oWXdvU2hxeXhVMTEteEtJUjlBc2hmbVpWOVNXRU9ldlNMVVRGVEp5bVRUZnpsUHp6Y2VXa1cydUVuRXo0eC1YOXhlQ0pSQVF5YUFaUUFLNFdn?oc=5",
+   "date": "2026-12-19T17:00:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-20T17:21:29.916Z"
+  },
+  {
+   "channel": "ceara",
+   "title": "Do 1º açude do Brasil à Transposição do São Francisco: por que o CE recebe e transfere água",
+   "source": "Diário do Nordeste",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNckdxd3lDWldvSGhhWldrSXo5akZEdGNhaUR5NXVTTHNfNWdBYWlrbzBUZXd5bHQ1TExVWXo3OFlPZXR5ck5CMG5BN28yaU1pN1h6LXBOVEZNSjdwNnFkS01BalNXVjBKYUNMTzY2TDFhVlkxVnBTVHNRXzF2U01lOVZHanZNQjRMNjZ2cHVvYXpEZ3U3Ulgxb0piaFlob3JfM2dZaWdaTlplUkhpYWQ4blpXOVhuczBFajRnX1lSM1pvTTU3aGlBcHFQSzhGTVZfY2IyYjQtajNJejBnbkZpdDVBQQ?oc=5",
+   "date": "2026-12-18T20:06:00.000Z",
+   "via": "Google Notícias · coleta automática",
+   "collectedAt": "2026-12-20T17:21:29.916Z"
   }
  ]
 }
