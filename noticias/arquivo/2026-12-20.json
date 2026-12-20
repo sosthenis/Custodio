@@ -1,0 +1,54 @@
+{
+  "data": "2026-12-20",
+  "gerado": "2026-12-20T08:57:17Z",
+  "itens": [
+    {
+      "titulo": "Juros futuros recuam na semana e curva perde inclinação; Tesouro divulga PAF 2027",
+      "resumo": "Na sexta (18), o DI para janeiro de 2031 fechou em 13,735%, com queda de 30 pontos-base na semana. O PAF 2027 fixa faixa de 47% a 51% para LFTs (ante 49% a 53% em 2026) e de 22% a 26% para prefixados.",
+      "custos": "Juros futuros menores podem baratear financiamentos de obras e reduzir a taxa de desconto usada na avaliação de investimentos hídricos.",
+      "fonte": "Diário do Grande ABC",
+      "url": "https://www.dgabc.com.br/Noticia/4375314/taxas-de-juros-encerram-sessao-de-lado-mas-curva-perde-inclinacao-na-semana",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "CNI: 27 de 29 setores industriais fecham 2026 pessimistas; previsão é de retração em 2027",
+      "resumo": "O ICEI subiu a 42,2 pontos em dezembro, mas só dois segmentos ficaram acima de 50. A CNI projeta PIB de 0,5% em 2027, com queda de 1,7% na indústria de transformação e de 1,3% nos investimentos.",
+      "custos": "Retração industrial em 2027 afeta fornecedores de tubos, bombas e produtos químicos; convém acompanhar preços e prazos nas licitações do próximo ano.",
+      "fonte": "Times Brasil (CNBC)",
+      "url": "https://timesbrasil.com.br/brasil/industria-fecha-2026-com-27-de-29-setores-pessimistas-e-perspectiva-de-estagnacao-em-2027/",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Arrecadação federal bate recorde em novembro: R$ 253,9 bilhões, alta real de 6,84%",
+      "resumo": "De janeiro a novembro, a receita somou R$ 2,899 trilhões, alta real de 6,99%. Pesaram IRPJ e CSLL (R$ 44,1 bilhões, com R$ 8 bilhões extraordinários) e a tributação do petróleo; PIS/Cofins recuou 1,22%.",
+      "custos": "Receita federal forte amplia a margem para transferências da União a obras hídricas, mas parte dela vem de pagamentos extraordinários, não recorrentes.",
+      "fonte": "Band",
+      "url": "https://www.band.com.br/economia/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Governo confirma salário mínimo de R$ 1.743 em 2027, alta de 7,5% e ganho real de 2,5%",
+      "resumo": "O valor atual é R$ 1.621; o reajuste combina o INPC de 12 meses até novembro (4,89%) com o crescimento do PIB de 2025 (2,5%). Vale a partir de janeiro, e o decreto deve sair nos próximos dias.",
+      "custos": "O mínimo é piso salarial e referência em contratos de terceirização; o reajuste de mão de obra deve entrar no orçamento de custos de 2027.",
+      "fonte": "Brasil de Fato",
+      "url": "https://www.brasildefato.com.br/2026/12/18/salario-minimo-sera-de-r-1743-em-2027-com-ganho-real-de-25/",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Cedae tira PIS/Cofins da tarifa (-3,65%) e depois reajusta 4,5761% pelo IPCA",
+      "resumo": "A redução vale a partir de 1º de janeiro de 2027, e o reajuste anual, a partir de 22 de janeiro. Somados, os ajustes elevam a conta em cerca de 0,76% em cidades como Bom Jesus do Itabapoana e Itaperuna (RJ).",
+      "custos": "Caso prático para a disciplina: retirar PIS/Cofins e reajustar pelo IPCA mostra como separar tributo e custo na formação da tarifa de água.",
+      "fonte": "Folha BJI",
+      "url": "https://folhabji.com/2026/12/cedae-anuncia-reajuste-nas-tarifas-de-agua-e-esgoto-em-bom-jesus-do-itabapoana-e-outros-municipios/",
+      "data": "2026-12-18"
+    },
+    {
+      "titulo": "Governo propõe ao STF adiar para 1º de março de 2027 a cobrança plena de CBS e IBS",
+      "resumo": "Fazenda, AGU e Comitê Gestor do IBS aceitaram pedido das confederações: janeiro e fevereiro seriam de testes, com PIS, Cofins e IPI até 28/2. Sem homologação do STF, vale 1º de janeiro, e as empresas devem seguir se preparando.",
+      "custos": "Até a decisão do STF, sistemas, contratos e faturamento precisam estar prontos para janeiro; um eventual adiamento só daria mais prazo para testes.",
+      "fonte": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-propoe-acordo-para-adiar-inicio-de-novos-impostos-da-reforma-tributaria-para-marco/",
+      "data": "2026-12-19"
+    }
+  ]
+}
