@@ -1,46 +1,46 @@
 {
-  "data": "2026-12-21",
-  "gerado": "2026-12-21T08:56:02Z",
+  "data": "2026-12-22",
+  "gerado": "2026-12-22T08:50:24Z",
   "itens": [
     {
-      "titulo": "Semana de Natal tem IPCA-15 e INCC-M de dezembro na quarta-feira (23)",
-      "resumo": "O IPCA-15 de dezembro sai na quarta (23), às 9h, mesmo dia do INCC-M e da Sondagem da Construção da FGV. A semana abre com o Boletim Focus nesta segunda, e a B3 não opera na quinta (24).",
-      "custos": "O INCC-M serve de referência para reajustar contratos de obras; a prévia do IPCA ajuda a calibrar o orçamento de custeio de 2027.",
-      "fonte": "Money Times",
-      "url": "https://www.moneytimes.com.br/ainda-nao-acabou-ipca-15-e-inflacao-nos-eua-o-que-esperar-da-semana-de-natal-nos-mercados-jcav/",
-      "data": "2026-12-20"
-    },
-    {
-      "titulo": "Tesouro projeta dívida pública federal entre R$ 10,9 tri e R$ 11,5 tri no fim de 2027",
-      "resumo": "Pelo PAF 2027, o teto da faixa representa alta de até 16,2% sobre o fim de 2026, quando o estoque deve chegar a R$ 9,896 trilhões. De janeiro a outubro de 2026, os juros somaram R$ 897,6 bilhões à dívida.",
-      "custos": "Juros altos encarecem a dívida e disputam espaço no orçamento com investimentos, inclusive repasses federais para obras hídricas.",
-      "fonte": "TV Sim Brasil",
-      "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/19/por-que-divida-publica-deve-saltar-ate-115-tri",
-      "data": "2026-12-19"
-    },
-    {
-      "titulo": "Estudo do Ibre/FGV aponta transposição do São Francisco como seguro contra a seca",
-      "resumo": "Comparando 156 municípios atendidos desde 2017 com 241 que seriam beneficiados depois, o estudo estima valor da produção agrícola 16% acima do esperado e emprego agrícola formal 9% maior, além de menos internações infantis por desidratação.",
-      "custos": "Ajuda a medir o benefício econômico da infraestrutura hídrica, insumo para análises de custo-benefício e para justificar tarifas de água bruta.",
-      "fonte": "Agência Brasil (via Jornal Aurora)",
-      "url": "https://jornalaurora.com.br/ultimas-noticias/transposicao-do-velho-chico-agiu-como-seguro-durante-seca-diz-estudo/",
-      "data": "2026-12-19"
-    },
-    {
-      "titulo": "Adiar CBS e IBS para março depende do STF, que ainda não marcou data para decidir",
-      "resumo": "O acordo será apresentado nas ações relatadas por Dias Toffoli, e há recesso no Judiciário. Para 45% dos industriais ouvidos pela CNI, fornecedores não estão prontos para emitir documentos fiscais e recolher a CBS.",
-      "custos": "Fornecedores despreparados podem gerar erros de crédito de CBS e IBS nas compras; convém revisar cadastros e contratos antes de janeiro.",
-      "fonte": "O Globo (via Tribuna do Sertão)",
-      "url": "https://www.tribunadosertao.com.br/financas/2026/12/21/1049879-stf-deve-analisar-proposta-de-adiar-reforma-tributaria-apos-acordo-com-confederacoes-empresariais",
+      "titulo": "Focus: mercado eleva IPCA de 2027 para 5,38% e reduz Selic projetada para 12,75%",
+      "resumo": "No penúltimo Focus de 2026, a projeção do IPCA de 2026 ficou em 5,2%, acima do teto de 4,5%, e a de 2027 subiu de 5,32% para 5,38%. A Selic esperada para o fim de 2027 caiu de 13% para 12,75%.",
+      "custos": "IPCA projetado acima do teto pressiona contratos indexados e o custeio de 2027; Selic menor pode baratear o financiamento de obras.",
+      "fonte": "Agência Brasil (via O Povo)",
+      "url": "https://opovo.com.br/noticias/economia/2026/12/21/mercado-aumenta-expectativa-de-inflacao-em-2027-e-reduz-a-de-juros.html",
       "data": "2026-12-21"
     },
     {
-      "titulo": "Receita fecha transações tributárias de cerca de R$ 30 bilhões com Americanas e Raízen",
-      "resumo": "Os descontos atingiram só multas, juros e encargos, sem reduzir o principal. A Raízen tinha passivo de cerca de R$ 22,4 bilhões e recolheu de imediato cerca de R$ 2,5 bilhões; a Americanas negociou cerca de R$ 7,48 bilhões.",
-      "custos": "Mostra o peso de multas e juros sobre passivos tributários: manter obrigações em dia evita custos financeiros que não agregam valor ao serviço.",
-      "fonte": "Agência Brasil (via Panorama Inconfidentes)",
-      "url": "https://www.panoramainconfidentes.com.br/noticia/receita-recupera-r-30-bilhoes-em-negociacoes-tributarias",
-      "data": "2026-12-19"
+      "titulo": "Dólar cai 0,58% e fecha a R$ 5,6451 na segunda-feira (21)",
+      "resumo": "Segundo a Reuters, o dólar comercial recuou de R$ 5,6782 para R$ 5,6451, depois de oscilar entre R$ 5,6426 e R$ 5,6916 ao longo do pregão.",
+      "custos": "O câmbio afeta preços de equipamentos eletromecânicos e insumos importados; acompanhar a cotação ajuda a orçar compras e reajustes de contratos.",
+      "fonte": "Jovem Pan",
+      "url": "https://jovempan.com.br/economia/dolar-fecha-21-12-2026",
+      "data": "2026-12-21"
+    },
+    {
+      "titulo": "Aneel: reajustes elevaram tarifas de energia em 9,3%, em média, em 2026",
+      "resumo": "Segundo o boletim InfoTarifa da Aneel, o efeito médio de reajustes e revisões tarifárias foi de 9,3%, 4,1 pontos acima do IPCA de 5,2% projetado. A alta da CDE e o custo da energia estão entre os fatores citados.",
+      "custos": "Energia pesa no bombeamento e na adução de água bruta; reajuste acima da inflação exige revisar o orçamento e buscar eficiência energética.",
+      "fonte": "Aneel (via GuaíraNews)",
+      "url": "https://www.guairanews.com/2026/12/20/aneel-tarifas-energia-alta-2026/",
+      "data": "2026-12-20"
+    },
+    {
+      "titulo": "SINISA: investimentos em água e esgoto somam R$ 39,9 bilhões em 2025, alta de cerca de 41%",
+      "resumo": "Dados do Ministério das Cidades mostram investimentos de R$ 39,9 bilhões em 2025, ante R$ 28,3 bilhões em 2024: R$ 18,8 bilhões em água e R$ 21,1 bilhões em esgoto. As perdas na distribuição chegam a 40% do volume produzido.",
+      "custos": "Perdas de 40% são custo de produção sem receita; o SINISA dá base para comparar investimentos e eficiência no setor de saneamento.",
+      "fonte": "Ministério das Cidades (via Folha Estado)",
+      "url": "https://folhaestado.com.br/sinisa-2026-investimentos-em-agua-e-esgoto-crescem-41-e-alcancam-r-399-bilhoes/",
+      "data": "2026-12-21"
+    },
+    {
+      "titulo": "Toffoli homologa acordo e cobrança de CBS, IBS e Imposto Seletivo passa para 1º de março",
+      "resumo": "O acordo entre União, Comitê Gestor do IBS e confederações empresariais adia em dois meses a cobrança prevista para 1º/1/2027; até lá seguem PIS/Pasep, Cofins, IPI, ICMS e ISS. O Plenário do STF analisa o referendo até as 18h desta terça (22).",
+      "custos": "Dá mais dois meses para ajustar sistemas, contratos e cadastros de fornecedores antes que CBS e IBS entrem no custo das compras.",
+      "fonte": "Consultor Jurídico (ConJur)",
+      "url": "https://conjur.com.br/2026-dez-21/toffoli-homologa-acordo-que-adia-implementacao-da-reforma-tributaria-para-marco/",
+      "data": "2026-12-21"
     }
   ]
 }
