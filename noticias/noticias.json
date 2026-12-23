@@ -1,46 +1,38 @@
 {
-  "data": "2026-12-22",
-  "gerado": "2026-12-22T08:50:24Z",
+  "data": "2026-12-23",
+  "gerado": "2026-12-23T08:52:15Z",
   "itens": [
     {
-      "titulo": "Focus: mercado eleva IPCA de 2027 para 5,38% e reduz Selic projetada para 12,75%",
-      "resumo": "No penúltimo Focus de 2026, a projeção do IPCA de 2026 ficou em 5,2%, acima do teto de 4,5%, e a de 2027 subiu de 5,32% para 5,38%. A Selic esperada para o fim de 2027 caiu de 13% para 12,75%.",
-      "custos": "IPCA projetado acima do teto pressiona contratos indexados e o custeio de 2027; Selic menor pode baratear o financiamento de obras.",
-      "fonte": "Agência Brasil (via O Povo)",
-      "url": "https://opovo.com.br/noticias/economia/2026/12/21/mercado-aumenta-expectativa-de-inflacao-em-2027-e-reduz-a-de-juros.html",
+      "titulo": "IPCA-15 de dezembro sai hoje e deve levar a inflação em 12 meses acima de 5%",
+      "resumo": "O IBGE divulga nesta quarta (23) a prévia de dezembro; a XP projeta 0,72% no mês e 5,13% em 12 meses, e o Bradesco, 0,70% e 5,20%. Em novembro, a prévia foi de 0,22%, com 4,64% em 12 meses.",
+      "custos": "Inflação projetada acima de 5% eleva reajustes de contratos indexados ao IPCA; cabe confrontar o número oficial com o orçamento de custeio de 2027.",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/economia/ipca-15-de-dezembro-deve-mostrar-aceleracao-e-inflacao-anualizada-acima-de-5/",
+      "data": "2026-12-22"
+    },
+    {
+      "titulo": "Dólar recua 0,02% e fecha a R$ 5,6547 na terça (22), com reforma tributária no radar",
+      "resumo": "O dólar comercial terminou a sessão em R$ 5,6547, numa semana encurtada pelo Natal e com o adiamento da reforma tributária no foco do mercado. A moeda acumula alta de 1,55% em dezembro e de 3,02% no ano.",
+      "custos": "Com o dólar em alta no mês, equipamentos e insumos importados ficam mais caros; convém revisar compras dolarizadas previstas no orçamento de 2027.",
+      "fonte": "G1 (via Dourados News)",
+      "url": "https://www.douradosnews.com.br/noticias/economia/2026/12/22/dolar-fecha-em-queda-com-adiamento-da-reforma-tributaria-ibovespa-recua.html",
+      "data": "2026-12-22"
+    },
+    {
+      "titulo": "Arrecadação federal soma R$ 253,9 bilhões em novembro, alta real de 6,84%",
+      "resumo": "Segundo a Receita Federal, de janeiro a novembro a arrecadação chegou a R$ 2,899 trilhões, alta real de 6,99%. Em novembro pesaram receitas atípicas: R$ 8 bilhões de IRPJ/CSLL e R$ 3,605 bilhões de imposto de exportação de petróleo.",
+      "custos": "Parte do ganho é atípica: ao planejar repasses e convênios federais para obras hídricas, não convém tratar o resultado como permanente.",
+      "fonte": "Ministério da Fazenda",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/arrecadacao-das-receitas-federais-em-novembro-soma-r-253-9-bilhoes-mostra-levantamento-da-rfb",
       "data": "2026-12-21"
     },
     {
-      "titulo": "Dólar cai 0,58% e fecha a R$ 5,6451 na segunda-feira (21)",
-      "resumo": "Segundo a Reuters, o dólar comercial recuou de R$ 5,6782 para R$ 5,6451, depois de oscilar entre R$ 5,6426 e R$ 5,6916 ao longo do pregão.",
-      "custos": "O câmbio afeta preços de equipamentos eletromecânicos e insumos importados; acompanhar a cotação ajuda a orçar compras e reajustes de contratos.",
-      "fonte": "Jovem Pan",
-      "url": "https://jovempan.com.br/economia/dolar-fecha-21-12-2026",
-      "data": "2026-12-21"
-    },
-    {
-      "titulo": "Aneel: reajustes elevaram tarifas de energia em 9,3%, em média, em 2026",
-      "resumo": "Segundo o boletim InfoTarifa da Aneel, o efeito médio de reajustes e revisões tarifárias foi de 9,3%, 4,1 pontos acima do IPCA de 5,2% projetado. A alta da CDE e o custo da energia estão entre os fatores citados.",
-      "custos": "Energia pesa no bombeamento e na adução de água bruta; reajuste acima da inflação exige revisar o orçamento e buscar eficiência energética.",
-      "fonte": "Aneel (via GuaíraNews)",
-      "url": "https://www.guairanews.com/2026/12/20/aneel-tarifas-energia-alta-2026/",
-      "data": "2026-12-20"
-    },
-    {
-      "titulo": "SINISA: investimentos em água e esgoto somam R$ 39,9 bilhões em 2025, alta de cerca de 41%",
-      "resumo": "Dados do Ministério das Cidades mostram investimentos de R$ 39,9 bilhões em 2025, ante R$ 28,3 bilhões em 2024: R$ 18,8 bilhões em água e R$ 21,1 bilhões em esgoto. As perdas na distribuição chegam a 40% do volume produzido.",
-      "custos": "Perdas de 40% são custo de produção sem receita; o SINISA dá base para comparar investimentos e eficiência no setor de saneamento.",
-      "fonte": "Ministério das Cidades (via Folha Estado)",
-      "url": "https://folhaestado.com.br/sinisa-2026-investimentos-em-agua-e-esgoto-crescem-41-e-alcancam-r-399-bilhoes/",
-      "data": "2026-12-21"
-    },
-    {
-      "titulo": "Toffoli homologa acordo e cobrança de CBS, IBS e Imposto Seletivo passa para 1º de março",
-      "resumo": "O acordo entre União, Comitê Gestor do IBS e confederações empresariais adia em dois meses a cobrança prevista para 1º/1/2027; até lá seguem PIS/Pasep, Cofins, IPI, ICMS e ISS. O Plenário do STF analisa o referendo até as 18h desta terça (22).",
-      "custos": "Dá mais dois meses para ajustar sistemas, contratos e cadastros de fornecedores antes que CBS e IBS entrem no custo das compras.",
+      "titulo": "Dino pede destaque e adiamento da reforma tributária vai ao Plenário físico do STF",
+      "resumo": "O pedido de Flávio Dino interrompeu o julgamento virtual do acordo que adia CBS, IBS e Imposto Seletivo para 1º de março de 2027; o caso recomeça no Plenário físico, que só retoma sessões em fevereiro. A homologação de Toffoli segue valendo.",
+      "custos": "A data de março vale por ora, mas ainda pode mudar no STF; mantenha planos alternativos para sistemas, contratos e cadastros de fornecedores.",
       "fonte": "Consultor Jurídico (ConJur)",
-      "url": "https://conjur.com.br/2026-dez-21/toffoli-homologa-acordo-que-adia-implementacao-da-reforma-tributaria-para-marco/",
-      "data": "2026-12-21"
+      "url": "https://conjur.com.br/2026-dez-22/dino-pede-destaque-e-interrompe-julgamento-sobre-adiamento-da-reforma-tributaria/",
+      "data": "2026-12-22"
     }
   ]
 }
