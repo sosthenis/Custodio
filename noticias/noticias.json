@@ -1,38 +1,46 @@
 {
-  "data": "2026-12-23",
-  "gerado": "2026-12-23T08:52:15Z",
+  "data": "2026-12-24",
+  "gerado": "2026-12-24T08:50:56Z",
   "itens": [
     {
-      "titulo": "IPCA-15 de dezembro sai hoje e deve levar a inflação em 12 meses acima de 5%",
-      "resumo": "O IBGE divulga nesta quarta (23) a prévia de dezembro; a XP projeta 0,72% no mês e 5,13% em 12 meses, e o Bradesco, 0,70% e 5,20%. Em novembro, a prévia foi de 0,22%, com 4,64% em 12 meses.",
-      "custos": "Inflação projetada acima de 5% eleva reajustes de contratos indexados ao IPCA; cabe confrontar o número oficial com o orçamento de custeio de 2027.",
+      "titulo": "Prévia da inflação sobe 0,67% em dezembro e fecha 2026 em 5,08%, acima do teto da meta",
+      "resumo": "O IPCA-15 de dezembro foi de 0,67%, ante 0,22% em novembro, e acumulou 5,08% em 12 meses, acima do limite de 4,5%. Alimentação e bebidas subiu 1,34%; a energia elétrica residencial, 1,39%.",
+      "custos": "Contratos e orçamentos corrigidos pelo IPCA terão reajuste maior em 2027; a energia em alta também merece atenção no custo de bombeamento.",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
+      "data": "2026-12-23"
+    },
+    {
+      "titulo": "Dólar cai 0,13% e fecha a R$ 5,6475 no último pregão antes do Natal",
+      "resumo": "O dólar comercial encerrou a quarta (23) em R$ 5,6475, num dia marcado pelo anúncio da equipe do futuro ministro da Fazenda, Luiz Carlos Trabuco. A moeda ainda acumula alta de 1,42% em dezembro e de 2,89% no ano.",
+      "custos": "Com o câmbio acima do nível de janeiro, compras de bombas, equipamentos e peças importadas devem ser orçadas com margem para variação cambial.",
+      "fonte": "Campo Grande News",
+      "url": "https://www.campograndenews.com.br/economia/dolar-recua-a-r-5-65-no-ultimo-pregao-antes-do-feriado-de-natal",
+      "data": "2026-12-23"
+    },
+    {
+      "titulo": "Aneel mantém bandeira verde em janeiro de 2027, sem cobrança extra na conta de luz",
+      "resumo": "A Aneel manteve a bandeira verde para janeiro, citando chuvas e reservatórios favoráveis e menor necessidade de acionar termelétricas. A verde vigora desde outubro; a amarela acrescentaria R$ 1,885 por 100 kWh.",
+      "custos": "Energia pesa no bombeamento e na adução de água; janeiro sem adicional alivia o custeio, mas a bandeira é revista todo mês.",
+      "fonte": "Metrópoles",
+      "url": "https://www.metropoles.com/brasil/conta-de-luz-aneel-anuncia-bandeira-tarifaria-verde-para-janeiro",
+      "data": "2026-12-23"
+    },
+    {
+      "titulo": "Investimento em água e esgoto cresce 41% e chega a R$ 39,9 bilhões em 2025, diz SINISA",
+      "resumo": "O SINISA 2026, do Ministério das Cidades, registrou R$ 39,9 bilhões investidos em 2025, contra R$ 28,3 bilhões no ano anterior: R$ 18,8 bilhões em água e R$ 21,1 bilhões em esgoto.",
+      "custos": "Os dados servem de referência para comparar investimentos do setor e planejar a parcela de custos de capital em orçamentos e tarifas de água.",
+      "fonte": "Secom (Governo Federal)",
+      "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/investimentos-em-agua-e-esgoto-crescem-41-e-alcancam-r-39-9-bilhoes",
+      "data": "2026-12-22"
+    },
+    {
+      "titulo": "Reforma tributária deixa a fase de testes e passa a pesar no caixa das empresas em 2027",
+      "resumo": "Com cobrança prevista para 1º de março de 2027, a CBS terá alíquota-padrão de 10,4% e o IBS, de 0,1%. Em pesquisa Grant Thornton/Anefac, 81% das empresas esperavam impacto relevante ou moderado no fluxo de caixa.",
+      "custos": "Salários não geram crédito de CBS e IBS; atividades intensivas em mão de obra devem revisar custos, preços e contratos sem cláusula tributária.",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/economia/ipca-15-de-dezembro-deve-mostrar-aceleracao-e-inflacao-anualizada-acima-de-5/",
-      "data": "2026-12-22"
-    },
-    {
-      "titulo": "Dólar recua 0,02% e fecha a R$ 5,6547 na terça (22), com reforma tributária no radar",
-      "resumo": "O dólar comercial terminou a sessão em R$ 5,6547, numa semana encurtada pelo Natal e com o adiamento da reforma tributária no foco do mercado. A moeda acumula alta de 1,55% em dezembro e de 3,02% no ano.",
-      "custos": "Com o dólar em alta no mês, equipamentos e insumos importados ficam mais caros; convém revisar compras dolarizadas previstas no orçamento de 2027.",
-      "fonte": "G1 (via Dourados News)",
-      "url": "https://www.douradosnews.com.br/noticias/economia/2026/12/22/dolar-fecha-em-queda-com-adiamento-da-reforma-tributaria-ibovespa-recua.html",
-      "data": "2026-12-22"
-    },
-    {
-      "titulo": "Arrecadação federal soma R$ 253,9 bilhões em novembro, alta real de 6,84%",
-      "resumo": "Segundo a Receita Federal, de janeiro a novembro a arrecadação chegou a R$ 2,899 trilhões, alta real de 6,99%. Em novembro pesaram receitas atípicas: R$ 8 bilhões de IRPJ/CSLL e R$ 3,605 bilhões de imposto de exportação de petróleo.",
-      "custos": "Parte do ganho é atípica: ao planejar repasses e convênios federais para obras hídricas, não convém tratar o resultado como permanente.",
-      "fonte": "Ministério da Fazenda",
-      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/arrecadacao-das-receitas-federais-em-novembro-soma-r-253-9-bilhoes-mostra-levantamento-da-rfb",
-      "data": "2026-12-21"
-    },
-    {
-      "titulo": "Dino pede destaque e adiamento da reforma tributária vai ao Plenário físico do STF",
-      "resumo": "O pedido de Flávio Dino interrompeu o julgamento virtual do acordo que adia CBS, IBS e Imposto Seletivo para 1º de março de 2027; o caso recomeça no Plenário físico, que só retoma sessões em fevereiro. A homologação de Toffoli segue valendo.",
-      "custos": "A data de março vale por ora, mas ainda pode mudar no STF; mantenha planos alternativos para sistemas, contratos e cadastros de fornecedores.",
-      "fonte": "Consultor Jurídico (ConJur)",
-      "url": "https://conjur.com.br/2026-dez-22/dino-pede-destaque-e-interrompe-julgamento-sobre-adiamento-da-reforma-tributaria/",
-      "data": "2026-12-22"
+      "url": "https://www.infomoney.com.br/minhas-financas/reforma-tributaria-sai-da-fase-de-testes-e-desafia-o-caixa-das-empresas-em-2027/",
+      "data": "2026-12-23"
     }
   ]
 }

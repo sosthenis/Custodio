@@ -1,0 +1,46 @@
+{
+  "data": "2026-12-24",
+  "gerado": "2026-12-24T08:50:56Z",
+  "itens": [
+    {
+      "titulo": "Prévia da inflação sobe 0,67% em dezembro e fecha 2026 em 5,08%, acima do teto da meta",
+      "resumo": "O IPCA-15 de dezembro foi de 0,67%, ante 0,22% em novembro, e acumulou 5,08% em 12 meses, acima do limite de 4,5%. Alimentação e bebidas subiu 1,34%; a energia elétrica residencial, 1,39%.",
+      "custos": "Contratos e orçamentos corrigidos pelo IPCA terão reajuste maior em 2027; a energia em alta também merece atenção no custo de bombeamento.",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
+      "data": "2026-12-23"
+    },
+    {
+      "titulo": "Dólar cai 0,13% e fecha a R$ 5,6475 no último pregão antes do Natal",
+      "resumo": "O dólar comercial encerrou a quarta (23) em R$ 5,6475, num dia marcado pelo anúncio da equipe do futuro ministro da Fazenda, Luiz Carlos Trabuco. A moeda ainda acumula alta de 1,42% em dezembro e de 2,89% no ano.",
+      "custos": "Com o câmbio acima do nível de janeiro, compras de bombas, equipamentos e peças importadas devem ser orçadas com margem para variação cambial.",
+      "fonte": "Campo Grande News",
+      "url": "https://www.campograndenews.com.br/economia/dolar-recua-a-r-5-65-no-ultimo-pregao-antes-do-feriado-de-natal",
+      "data": "2026-12-23"
+    },
+    {
+      "titulo": "Aneel mantém bandeira verde em janeiro de 2027, sem cobrança extra na conta de luz",
+      "resumo": "A Aneel manteve a bandeira verde para janeiro, citando chuvas e reservatórios favoráveis e menor necessidade de acionar termelétricas. A verde vigora desde outubro; a amarela acrescentaria R$ 1,885 por 100 kWh.",
+      "custos": "Energia pesa no bombeamento e na adução de água; janeiro sem adicional alivia o custeio, mas a bandeira é revista todo mês.",
+      "fonte": "Metrópoles",
+      "url": "https://www.metropoles.com/brasil/conta-de-luz-aneel-anuncia-bandeira-tarifaria-verde-para-janeiro",
+      "data": "2026-12-23"
+    },
+    {
+      "titulo": "Investimento em água e esgoto cresce 41% e chega a R$ 39,9 bilhões em 2025, diz SINISA",
+      "resumo": "O SINISA 2026, do Ministério das Cidades, registrou R$ 39,9 bilhões investidos em 2025, contra R$ 28,3 bilhões no ano anterior: R$ 18,8 bilhões em água e R$ 21,1 bilhões em esgoto.",
+      "custos": "Os dados servem de referência para comparar investimentos do setor e planejar a parcela de custos de capital em orçamentos e tarifas de água.",
+      "fonte": "Secom (Governo Federal)",
+      "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/investimentos-em-agua-e-esgoto-crescem-41-e-alcancam-r-39-9-bilhoes",
+      "data": "2026-12-22"
+    },
+    {
+      "titulo": "Reforma tributária deixa a fase de testes e passa a pesar no caixa das empresas em 2027",
+      "resumo": "Com cobrança prevista para 1º de março de 2027, a CBS terá alíquota-padrão de 10,4% e o IBS, de 0,1%. Em pesquisa Grant Thornton/Anefac, 81% das empresas esperavam impacto relevante ou moderado no fluxo de caixa.",
+      "custos": "Salários não geram crédito de CBS e IBS; atividades intensivas em mão de obra devem revisar custos, preços e contratos sem cláusula tributária.",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/minhas-financas/reforma-tributaria-sai-da-fase-de-testes-e-desafia-o-caixa-das-empresas-em-2027/",
+      "data": "2026-12-23"
+    }
+  ]
+}
