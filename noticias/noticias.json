@@ -1,45 +1,53 @@
 {
-  "data": "2026-12-24",
-  "gerado": "2026-12-24T08:50:56Z",
+  "data": "2026-12-25",
+  "gerado": "2026-12-25T08:59:23Z",
   "itens": [
     {
-      "titulo": "Prévia da inflação sobe 0,67% em dezembro e fecha 2026 em 5,08%, acima do teto da meta",
-      "resumo": "O IPCA-15 de dezembro foi de 0,67%, ante 0,22% em novembro, e acumulou 5,08% em 12 meses, acima do limite de 4,5%. Alimentação e bebidas subiu 1,34%; a energia elétrica residencial, 1,39%.",
-      "custos": "Contratos e orçamentos corrigidos pelo IPCA terão reajuste maior em 2027; a energia em alta também merece atenção no custo de bombeamento.",
-      "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
+      "titulo": "IPC-S acelera a 0,82% na 3ª quadrissemana de dezembro, puxado pela conta de luz",
+      "resumo": "O IPC-S da FGV subiu 0,82% na terceira quadrissemana de dezembro, após 0,76% na leitura anterior, e acumula 4,91% em 12 meses. A tarifa de eletricidade residencial foi a maior influência, com alta de 6,68%.",
+      "custos": "Inflação ao consumidor em aceleração tende a pressionar reajustes de contratos indexados; a alta da energia merece atenção no orçamento de bombeamento.",
+      "fonte": "InfoMoney (Estadão Conteúdo)",
+      "url": "https://www.infomoney.com.br/economia/ipc-s-acelera-para-alta-de-082-na-3a-quadrissemana-de-dezembro/",
       "data": "2026-12-23"
     },
     {
-      "titulo": "Dólar cai 0,13% e fecha a R$ 5,6475 no último pregão antes do Natal",
-      "resumo": "O dólar comercial encerrou a quarta (23) em R$ 5,6475, num dia marcado pelo anúncio da equipe do futuro ministro da Fazenda, Luiz Carlos Trabuco. A moeda ainda acumula alta de 1,42% em dezembro e de 2,89% no ano.",
-      "custos": "Com o câmbio acima do nível de janeiro, compras de bombas, equipamentos e peças importadas devem ser orçadas com margem para variação cambial.",
-      "fonte": "Campo Grande News",
-      "url": "https://www.campograndenews.com.br/economia/dolar-recua-a-r-5-65-no-ultimo-pregao-antes-do-feriado-de-natal",
+      "titulo": "Juros futuros: taxas curtas caem e longas sobem no último pregão antes do Natal",
+      "resumo": "Na quarta (23), o DI para janeiro de 2028 recuou a 13,485%, ante 13,528% da sessão anterior, enquanto o de janeiro de 2035 subiu a 13,755%. Os agentes avaliaram o IPCA-15 de dezembro, de 0,67%.",
+      "custos": "Juros longos acima de 13% encarecem financiamentos de obras de longo prazo e elevam o custo de capital usado em análises de investimento hídrico.",
+      "fonte": "InfoMoney (Reuters)",
+      "url": "https://infomoney.com.br/mercados/taxas-curtas-dos-dis-caem-e-longas-sobem-com-ipca-15-no-foco",
       "data": "2026-12-23"
     },
     {
-      "titulo": "Aneel mantém bandeira verde em janeiro de 2027, sem cobrança extra na conta de luz",
-      "resumo": "A Aneel manteve a bandeira verde para janeiro, citando chuvas e reservatórios favoráveis e menor necessidade de acionar termelétricas. A verde vigora desde outubro; a amarela acrescentaria R$ 1,885 por 100 kWh.",
-      "custos": "Energia pesa no bombeamento e na adução de água; janeiro sem adicional alivia o custeio, mas a bandeira é revista todo mês.",
-      "fonte": "Metrópoles",
-      "url": "https://www.metropoles.com/brasil/conta-de-luz-aneel-anuncia-bandeira-tarifaria-verde-para-janeiro",
+      "titulo": "INCC-M desacelera para 0,22% em dezembro e fecha 2026 com alta de 6,78%",
+      "resumo": "O índice da FGV para a construção passou de 0,30% em novembro para 0,22% em dezembro. Materiais e equipamentos subiram 0,28%, serviços 0,35% e mão de obra 0,14%; no ano, a alta acumulada foi de 6,78%.",
+      "custos": "O INCC é referência para reajustar contratos de obras; a desaceleração em dezembro ajuda, mas o acumulado do ano pesa nos orçamentos de obras hídricas.",
+      "fonte": "InfoMoney (Estadão Conteúdo)",
+      "url": "https://infomoney.com.br/economia/inflacao-da-construcao-desacelera-para-022-em-dezembro-e-fecha-ano-em-678",
       "data": "2026-12-23"
     },
     {
-      "titulo": "Investimento em água e esgoto cresce 41% e chega a R$ 39,9 bilhões em 2025, diz SINISA",
-      "resumo": "O SINISA 2026, do Ministério das Cidades, registrou R$ 39,9 bilhões investidos em 2025, contra R$ 28,3 bilhões no ano anterior: R$ 18,8 bilhões em água e R$ 21,1 bilhões em esgoto.",
-      "custos": "Os dados servem de referência para comparar investimentos do setor e planejar a parcela de custos de capital em orçamentos e tarifas de água.",
-      "fonte": "Secom (Governo Federal)",
-      "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/investimentos-em-agua-e-esgoto-crescem-41-e-alcancam-r-39-9-bilhoes",
-      "data": "2026-12-22"
-    },
-    {
-      "titulo": "Reforma tributária deixa a fase de testes e passa a pesar no caixa das empresas em 2027",
-      "resumo": "Com cobrança prevista para 1º de março de 2027, a CBS terá alíquota-padrão de 10,4% e o IBS, de 0,1%. Em pesquisa Grant Thornton/Anefac, 81% das empresas esperavam impacto relevante ou moderado no fluxo de caixa.",
-      "custos": "Salários não geram crédito de CBS e IBS; atividades intensivas em mão de obra devem revisar custos, preços e contratos sem cláusula tributária.",
+      "titulo": "Trabuco confirma Felipe Salto no Tesouro e anuncia nova equipe da Fazenda",
+      "resumo": "O futuro ministro Luiz Carlos Trabuco anunciou Felipe Salto para o Tesouro Nacional, Samuel Pessôa para a Política Econômica, Laura Carvalho para Reformas Econômicas e George Santoro como secretário-executivo. Robinson Barreirinhas segue na Receita.",
+      "custos": "Mudanças na gestão do Tesouro e na regra de gastos podem afetar repasses federais a obras hídricas; vale acompanhar o orçamento de 2027.",
       "fonte": "InfoMoney",
-      "url": "https://www.infomoney.com.br/minhas-financas/reforma-tributaria-sai-da-fase-de-testes-e-desafia-o-caixa-das-empresas-em-2027/",
+      "url": "https://infomoney.com.br/politica/trabuco-confirma-felipe-salto-samuel-pessoa-e-laura-carvalho-na-equipe-da-fazenda",
+      "data": "2026-12-23"
+    },
+    {
+      "titulo": "BNDES seleciona cinco instituições para restaurar 12,5 mil hectares na Bacia do Rio Doce",
+      "resumo": "O edital, de até R$ 618,75 milhões do Fundo Rio Doce, ligado à reparação do desastre de Mariana, classificou cinco propostas, uma por região de MG e ES. As propostas ainda passam por análise técnica e jurídica.",
+      "custos": "Restaurar áreas degradadas em bacias protege mananciais; os valores por região servem de referência para orçar recuperação ambiental em outras bacias.",
+      "fonte": "Agência Brasil (via Acessa.com)",
+      "url": "https://www.acessa.com/noticias/2026/12/346778-bndes-seleciona-instituicoes-para-o-restaura-rio-doce.html",
+      "data": "2026-12-23"
+    },
+    {
+      "titulo": "Receita mantém CBS e IBS nas notas desde janeiro, mas cobrança só começa em março",
+      "resumo": "Comunicado da Receita Federal e do Comitê Gestor do IBS, de quarta (23), manteve o destaque de CBS (10,4%) e IBS (0,1%) nas notas a partir de janeiro, em caráter de teste. A cobrança fica para 1º de março.",
+      "custos": "Janeiro e fevereiro seguem com as regras de PIS/Cofins; a empresa deve ajustar sistemas fiscais, contratos e projeções de custo ao novo calendário.",
+      "fonte": "Times Brasil (CNBC)",
+      "url": "https://timesbrasil.com.br/brasil/reforma-tributaria-receita-detalha-regras-para-empresas-apos-adiamento-da-cobranca-de-novos-impostos/",
       "data": "2026-12-23"
     }
   ]
