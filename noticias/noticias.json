@@ -1,54 +1,22 @@
 {
-  "data": "2026-12-25",
-  "gerado": "2026-12-25T08:59:23Z",
+  "data": "2026-12-26",
+  "gerado": "2026-12-26T08:55:24Z",
   "itens": [
     {
-      "titulo": "IPC-S acelera a 0,82% na 3ª quadrissemana de dezembro, puxado pela conta de luz",
-      "resumo": "O IPC-S da FGV subiu 0,82% na terceira quadrissemana de dezembro, após 0,76% na leitura anterior, e acumula 4,91% em 12 meses. A tarifa de eletricidade residencial foi a maior influência, com alta de 6,68%.",
-      "custos": "Inflação ao consumidor em aceleração tende a pressionar reajustes de contratos indexados; a alta da energia merece atenção no orçamento de bombeamento.",
-      "fonte": "InfoMoney (Estadão Conteúdo)",
-      "url": "https://www.infomoney.com.br/economia/ipc-s-acelera-para-alta-de-082-na-3a-quadrissemana-de-dezembro/",
-      "data": "2026-12-23"
+      "titulo": "Decreto fixa salário mínimo de 2027 em R$ 1.743, alta de 7,5%",
+      "resumo": "Publicado em edição extra do Diário Oficial na quarta (23), o decreto eleva o mínimo de R$ 1.621 para R$ 1.743 a partir de 1º de janeiro. O valor diário passa a R$ 58,10 e a hora, a R$ 8,30 na jornada de 42 horas.",
+      "custos": "Salários vinculados ao piso e contratos de terceirização ficam mais caros em 2027; revise o orçamento de pessoal e de serviços contratados.",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
+      "data": "2026-12-24"
     },
     {
-      "titulo": "Juros futuros: taxas curtas caem e longas sobem no último pregão antes do Natal",
-      "resumo": "Na quarta (23), o DI para janeiro de 2028 recuou a 13,485%, ante 13,528% da sessão anterior, enquanto o de janeiro de 2035 subiu a 13,755%. Os agentes avaliaram o IPCA-15 de dezembro, de 0,67%.",
-      "custos": "Juros longos acima de 13% encarecem financiamentos de obras de longo prazo e elevam o custo de capital usado em análises de investimento hídrico.",
-      "fonte": "InfoMoney (Reuters)",
-      "url": "https://infomoney.com.br/mercados/taxas-curtas-dos-dis-caem-e-longas-sobem-com-ipca-15-no-foco",
-      "data": "2026-12-23"
-    },
-    {
-      "titulo": "INCC-M desacelera para 0,22% em dezembro e fecha 2026 com alta de 6,78%",
-      "resumo": "O índice da FGV para a construção passou de 0,30% em novembro para 0,22% em dezembro. Materiais e equipamentos subiram 0,28%, serviços 0,35% e mão de obra 0,14%; no ano, a alta acumulada foi de 6,78%.",
-      "custos": "O INCC é referência para reajustar contratos de obras; a desaceleração em dezembro ajuda, mas o acumulado do ano pesa nos orçamentos de obras hídricas.",
-      "fonte": "InfoMoney (Estadão Conteúdo)",
-      "url": "https://infomoney.com.br/economia/inflacao-da-construcao-desacelera-para-022-em-dezembro-e-fecha-ano-em-678",
-      "data": "2026-12-23"
-    },
-    {
-      "titulo": "Trabuco confirma Felipe Salto no Tesouro e anuncia nova equipe da Fazenda",
-      "resumo": "O futuro ministro Luiz Carlos Trabuco anunciou Felipe Salto para o Tesouro Nacional, Samuel Pessôa para a Política Econômica, Laura Carvalho para Reformas Econômicas e George Santoro como secretário-executivo. Robinson Barreirinhas segue na Receita.",
-      "custos": "Mudanças na gestão do Tesouro e na regra de gastos podem afetar repasses federais a obras hídricas; vale acompanhar o orçamento de 2027.",
-      "fonte": "InfoMoney",
-      "url": "https://infomoney.com.br/politica/trabuco-confirma-felipe-salto-samuel-pessoa-e-laura-carvalho-na-equipe-da-fazenda",
-      "data": "2026-12-23"
-    },
-    {
-      "titulo": "BNDES seleciona cinco instituições para restaurar 12,5 mil hectares na Bacia do Rio Doce",
-      "resumo": "O edital, de até R$ 618,75 milhões do Fundo Rio Doce, ligado à reparação do desastre de Mariana, classificou cinco propostas, uma por região de MG e ES. As propostas ainda passam por análise técnica e jurídica.",
-      "custos": "Restaurar áreas degradadas em bacias protege mananciais; os valores por região servem de referência para orçar recuperação ambiental em outras bacias.",
-      "fonte": "Agência Brasil (via Acessa.com)",
-      "url": "https://www.acessa.com/noticias/2026/12/346778-bndes-seleciona-instituicoes-para-o-restaura-rio-doce.html",
-      "data": "2026-12-23"
-    },
-    {
-      "titulo": "Receita mantém CBS e IBS nas notas desde janeiro, mas cobrança só começa em março",
-      "resumo": "Comunicado da Receita Federal e do Comitê Gestor do IBS, de quarta (23), manteve o destaque de CBS (10,4%) e IBS (0,1%) nas notas a partir de janeiro, em caráter de teste. A cobrança fica para 1º de março.",
-      "custos": "Janeiro e fevereiro seguem com as regras de PIS/Cofins; a empresa deve ajustar sistemas fiscais, contratos e projeções de custo ao novo calendário.",
-      "fonte": "Times Brasil (CNBC)",
-      "url": "https://timesbrasil.com.br/brasil/reforma-tributaria-receita-detalha-regras-para-empresas-apos-adiamento-da-cobranca-de-novos-impostos/",
-      "data": "2026-12-23"
+      "titulo": "Licença-paternidade sobe para 10 dias em janeiro com regulamentação do salário-paternidade",
+      "resumo": "O Decreto 13.213/2026 regulamenta a lei que amplia a licença-paternidade de 5 para 10 dias a partir de 1º de janeiro, com 15 dias em 2028 e 20 em 2029. Para quem tem carteira assinada, a empresa faz o pagamento.",
+      "custos": "Mais dias de afastamento exigem planejar a cobertura de escalas operacionais e acompanhar o efeito no custo de pessoal.",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-publica-decreto-que-regulamenta-salario-paternidade",
+      "data": "2026-12-24"
     }
   ]
 }
