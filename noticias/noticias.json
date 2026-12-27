@@ -1,22 +1,46 @@
 {
-  "data": "2026-12-26",
-  "gerado": "2026-12-26T08:55:24Z",
+  "data": "2026-12-27",
+  "gerado": "2026-12-27T09:01:02Z",
   "itens": [
     {
-      "titulo": "Decreto fixa salário mínimo de 2027 em R$ 1.743, alta de 7,5%",
-      "resumo": "Publicado em edição extra do Diário Oficial na quarta (23), o decreto eleva o mínimo de R$ 1.621 para R$ 1.743 a partir de 1º de janeiro. O valor diário passa a R$ 58,10 e a hora, a R$ 8,30 na jornada de 42 horas.",
-      "custos": "Salários vinculados ao piso e contratos de terceirização ficam mais caros em 2027; revise o orçamento de pessoal e de serviços contratados.",
-      "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
-      "data": "2026-12-24"
+      "titulo": "Inflação já é a 3ª maior preocupação dos brasileiros, citada por 32%, diz Ipsos",
+      "resumo": "Pesquisa Ipsos feita entre 20 de novembro e 4 de dezembro mostra a inflação citada por 32% dos brasileiros, 8 pontos acima de um ano antes, atrás de crime e violência (44%) e corrupção (34%). O IPCA acumula 4,82% em 12 meses até novembro.",
+      "custos": "Inflação persistente pressiona contratos reajustados por índice e a folha; revise as cláusulas de reajuste e as premissas do orçamento de 2027.",
+      "fonte": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/preocupacao-com-inflacao-sobe-8-pontos-em-um-ano-e-chega-a-32-dos-brasileiros-diz-pesquisa/",
+      "data": "2026-12-26"
     },
     {
-      "titulo": "Licença-paternidade sobe para 10 dias em janeiro com regulamentação do salário-paternidade",
-      "resumo": "O Decreto 13.213/2026 regulamenta a lei que amplia a licença-paternidade de 5 para 10 dias a partir de 1º de janeiro, com 15 dias em 2028 e 20 em 2029. Para quem tem carteira assinada, a empresa faz o pagamento.",
-      "custos": "Mais dias de afastamento exigem planejar a cobertura de escalas operacionais e acompanhar o efeito no custo de pessoal.",
+      "titulo": "Com PIB de US$ 1,977 tri, Brasil fecha 3º trimestre em 10º no ranking mundial",
+      "resumo": "O Brasil terminou o 3º trimestre em 10º lugar entre as maiores economias, cerca de US$ 11 bilhões atrás da Itália. O PIB recuou 0,4% no trimestre, e o dólar médio subiu de R$ 5,15 (jan-set) para R$ 5,47 (1º/10 a 22/12).",
+      "custos": "Dólar médio mais alto encarece equipamentos e insumos cotados em moeda estrangeira; inclua o câmbio nas premissas de custo de 2027.",
+      "fonte": "Diário do Grande ABC",
+      "url": "https://www.dgabc.com.br/Noticia/4376367/brasil-fica-perto-da-nona-posicao-entre-maiores-economias-do-mundo-no-3-trimestre",
+      "data": "2026-12-26"
+    },
+    {
+      "titulo": "Janeiro de 2027 terá bandeira verde, a 4ª seguida, sem cobrança extra na conta de luz",
+      "resumo": "A Aneel manteve a bandeira verde em janeiro, citando chuvas e reservatórios que reduzem o uso de termelétricas. Se acionadas, as bandeiras acrescentam R$ 1,885 (amarela), R$ 4,463 (vermelha 1) e R$ 7,877 (vermelha 2) a cada 100 kWh.",
+      "custos": "Sem acréscimo em janeiro, use os valores das bandeiras para simular o custo de energia do bombeamento nas unidades do mercado regulado.",
+      "fonte": "Brasil 61",
+      "url": "https://brasil61.com/n/conta-de-luz-2027-comeca-com-bandeira-tarifaria-verde-bras2617697.amp",
+      "data": "2026-12-25"
+    },
+    {
+      "titulo": "Pré-estação começa seca no Ceará: 75 municípios sem chuva em dezembro",
+      "resumo": "Segundo a Funceme, 75 dos 184 municípios cearenses não registraram chuva até 23 de dezembro. O acumulado estadual no mês é de 3,7 mm, cerca de 88% abaixo da média histórica de 31,3 mm.",
+      "custos": "Pouca chuva na pré-estação mantém os açudes sem recarga e pode elevar custos com bombeamento, poços e adutoras emergenciais no início de 2027.",
+      "fonte": "Diário do Nordeste",
+      "url": "https://diariodonordeste.verdesmares.com.br/ceara/75-municipios-do-ceara-nao-registraram-chuvas-em-dezembro-de-2026-veja-locais-1.3813946",
+      "data": "2026-12-25"
+    },
+    {
+      "titulo": "Dívidas previdenciárias de 4 milhões de MEIs serão perdoadas a partir de 1º de janeiro",
+      "resumo": "Segundo a PGFN, débitos de MEIs com o INSS vencidos até 13 de outubro de 2026, com juros e multas, serão cancelados automaticamente. Para manter o benefício, é preciso pagar em dia o DAS-MEI de janeiro a junho de 2027.",
+      "custos": "O perdão é renúncia de receita: na disciplina, um exemplo de benefício cujo custo fiscal precisa ser medido e acompanhado.",
       "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-publica-decreto-que-regulamenta-salario-paternidade",
-      "data": "2026-12-24"
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
+      "data": "2026-12-25"
     }
   ]
 }
