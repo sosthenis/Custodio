@@ -1,46 +1,46 @@
 {
-  "data": "2026-12-27",
-  "gerado": "2026-12-27T09:01:02Z",
+  "data": "2026-12-28",
+  "gerado": "2026-12-28T08:56:57Z",
   "itens": [
     {
-      "titulo": "Inflação já é a 3ª maior preocupação dos brasileiros, citada por 32%, diz Ipsos",
-      "resumo": "Pesquisa Ipsos feita entre 20 de novembro e 4 de dezembro mostra a inflação citada por 32% dos brasileiros, 8 pontos acima de um ano antes, atrás de crime e violência (44%) e corrupção (34%). O IPCA acumula 4,82% em 12 meses até novembro.",
-      "custos": "Inflação persistente pressiona contratos reajustados por índice e a folha; revise as cláusulas de reajuste e as premissas do orçamento de 2027.",
-      "fonte": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/preocupacao-com-inflacao-sobe-8-pontos-em-um-ano-e-chega-a-32-dos-brasileiros-diz-pesquisa/",
+      "titulo": "Prévia fecha 2026 com inflação de 5,08%, acima do teto, e Focus vê Selic a 12,75% em 2027",
+      "resumo": "O IPCA-15 de dezembro subiu 0,67% e fechou 2026 em 5,08%, acima do teto de 4,5% da meta. No Focus de 21/12, a projeção de IPCA para 2027 subiu para 5,38% e a de Selic no fim de 2027 caiu para 12,75%.",
+      "custos": "Inflação acima do teto e Selic alta por mais tempo encarecem contratos indexados e financiamentos; atualize as premissas de custo de 2027.",
+      "fonte": "Marcas e Mercados",
+      "url": "https://marcasemercados.com.br/inflacao-2026-acima-teto-juros-2027/",
+      "data": "2026-12-27"
+    },
+    {
+      "titulo": "PTAX de venda fica em R$ 5,6779 em 24/12, alta de 0,37% sobre o dia útil anterior",
+      "resumo": "Segundo o Banco Central, a PTAX de venda de 24 de dezembro ficou em R$ 5,6779, ante R$ 5,6568 em 23/12. A PTAX é taxa de referência, não cotação em tempo real, e não houve pregão no domingo (27).",
+      "custos": "A PTAX é a referência usual para converter contratos e compras em dólar; registre-a ao apurar o custo de equipamentos importados no fechamento do ano.",
+      "fonte": "Boca Notícias",
+      "url": "https://boca.com.br/economia/dolar/cotacao-dolar-ptax-fechamento-dezembro-2026",
+      "data": "2026-12-27"
+    },
+    {
+      "titulo": "Ipea: escala 5x2 e jornada de 40 horas podem tornar o emprego formal mais atrativo",
+      "resumo": "Estudo do Ipea com a PNAD Contínua de 2012 a 2025 indica que a redução da jornada pode favorecer a formalização. A EC 141/2026 baixou o limite semanal de 44 para 42 horas em 16/12/2026; em dezembro de 2027, chega a 40 horas.",
+      "custos": "Menos horas por empregado elevam o custo da hora trabalhada; recalcule folha, horas extras e escalas de operação de barragens e adutoras para 2027.",
+      "fonte": "O Povo (com Agência Gov)",
+      "url": "https://www.opovo.com.br/noticias/economia/2026/12/27/escala-5x2-novo-regime-pode-ampliar-atratividade-do-emprego-formal-diz-ipea.html",
+      "data": "2026-12-27"
+    },
+    {
+      "titulo": "Bahia soma R$ 6,5 bilhões em obras de água e esgoto entre 2023 e 2026, diz governo",
+      "resumo": "Segundo o governo baiano, foram R$ 4,3 bilhões em abastecimento de água e R$ 2,2 bilhões em esgotamento sanitário, com 405 mil novas ligações de água. Na zona rural, 2.082 poços receberam R$ 187 milhões.",
+      "custos": "Valores por ligação e por poço servem de referência de custo unitário para comparar projetos de abastecimento no semiárido, como poços e adutoras.",
+      "fonte": "Jornal da Mídia",
+      "url": "https://www.jornaldamidia.com.br/2026/12/26/bahia-investe-r65-bilhoes-em-agua-e-saneamento-em-quatro-anos/",
       "data": "2026-12-26"
     },
     {
-      "titulo": "Com PIB de US$ 1,977 tri, Brasil fecha 3º trimestre em 10º no ranking mundial",
-      "resumo": "O Brasil terminou o 3º trimestre em 10º lugar entre as maiores economias, cerca de US$ 11 bilhões atrás da Itália. O PIB recuou 0,4% no trimestre, e o dólar médio subiu de R$ 5,15 (jan-set) para R$ 5,47 (1º/10 a 22/12).",
-      "custos": "Dólar médio mais alto encarece equipamentos e insumos cotados em moeda estrangeira; inclua o câmbio nas premissas de custo de 2027.",
-      "fonte": "Diário do Grande ABC",
-      "url": "https://www.dgabc.com.br/Noticia/4376367/brasil-fica-perto-da-nona-posicao-entre-maiores-economias-do-mundo-no-3-trimestre",
-      "data": "2026-12-26"
-    },
-    {
-      "titulo": "Janeiro de 2027 terá bandeira verde, a 4ª seguida, sem cobrança extra na conta de luz",
-      "resumo": "A Aneel manteve a bandeira verde em janeiro, citando chuvas e reservatórios que reduzem o uso de termelétricas. Se acionadas, as bandeiras acrescentam R$ 1,885 (amarela), R$ 4,463 (vermelha 1) e R$ 7,877 (vermelha 2) a cada 100 kWh.",
-      "custos": "Sem acréscimo em janeiro, use os valores das bandeiras para simular o custo de energia do bombeamento nas unidades do mercado regulado.",
-      "fonte": "Brasil 61",
-      "url": "https://brasil61.com/n/conta-de-luz-2027-comeca-com-bandeira-tarifaria-verde-bras2617697.amp",
-      "data": "2026-12-25"
-    },
-    {
-      "titulo": "Pré-estação começa seca no Ceará: 75 municípios sem chuva em dezembro",
-      "resumo": "Segundo a Funceme, 75 dos 184 municípios cearenses não registraram chuva até 23 de dezembro. O acumulado estadual no mês é de 3,7 mm, cerca de 88% abaixo da média histórica de 31,3 mm.",
-      "custos": "Pouca chuva na pré-estação mantém os açudes sem recarga e pode elevar custos com bombeamento, poços e adutoras emergenciais no início de 2027.",
-      "fonte": "Diário do Nordeste",
-      "url": "https://diariodonordeste.verdesmares.com.br/ceara/75-municipios-do-ceara-nao-registraram-chuvas-em-dezembro-de-2026-veja-locais-1.3813946",
-      "data": "2026-12-25"
-    },
-    {
-      "titulo": "Dívidas previdenciárias de 4 milhões de MEIs serão perdoadas a partir de 1º de janeiro",
-      "resumo": "Segundo a PGFN, débitos de MEIs com o INSS vencidos até 13 de outubro de 2026, com juros e multas, serão cancelados automaticamente. Para manter o benefício, é preciso pagar em dia o DAS-MEI de janeiro a junho de 2027.",
-      "custos": "O perdão é renúncia de receita: na disciplina, um exemplo de benefício cujo custo fiscal precisa ser medido e acompanhado.",
-      "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
-      "data": "2026-12-25"
+      "titulo": "AGU: 43% das empresas fora do Simples ainda não destacavam a CBS em todas as notas",
+      "resumo": "Artigo de opinião no ConJur cita petição da AGU ao STF: até 17/12, 43% das empresas não optantes do Simples não destacavam a CBS em todos os documentos fiscais. Nas optantes, o destaque faltava em 83,8% dos documentos.",
+      "custos": "Adaptar sistemas e notas fiscais à CBS é custo administrativo real; inclua horas de TI e de contabilidade no orçamento de 2027.",
+      "fonte": "Consultor Jurídico (ConJur)",
+      "url": "https://conjur.com.br/2026-dez-27/tardio-mas-bem-vindo-o-acordo-da-reforma-tributaria-como-fato-superveniente-no-supremo/",
+      "data": "2026-12-27"
     }
   ]
 }
