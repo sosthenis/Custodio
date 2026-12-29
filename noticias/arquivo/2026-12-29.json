@@ -1,0 +1,38 @@
+{
+  "data": "2026-12-29",
+  "gerado": "2026-12-29T08:53:19Z",
+  "itens": [
+    {
+      "titulo": "Último Focus de 2026 eleva IPCA do ano a 5,21% e mantém Selic de 12,75% para 2027",
+      "resumo": "No boletim de 28/12, a mediana do IPCA de 2026 subiu de 5,20% para 5,21%, e a do PIB caiu de 1,69% para 1,67%. Para 2027, ficaram estáveis: IPCA de 5,38%, Selic de 12,75% e dólar a R$ 5,55.",
+      "custos": "Use as medianas do Focus (IPCA, Selic e câmbio) como premissas do orçamento de custos de 2027 e dos reajustes de contratos.",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-de-inflacao-e-reduz-de-crescimento-economico",
+      "data": "2026-12-28"
+    },
+    {
+      "titulo": "Dólar sobe 0,56% e fecha a R$ 5,68 após ataques dos EUA a Cuba",
+      "resumo": "Na segunda (28), o dólar à vista fechou a R$ 5,6806, alta de 0,56%, com busca por ativos seguros após ataques dos EUA a instalações em Cuba. O Ibovespa ficou estável, em 166.996 pontos.",
+      "custos": "Choques externos mexem no câmbio de um dia para outro; compras de bombas e equipamentos importados pedem cotação atualizada e margem de risco.",
+      "fonte": "O Repórter",
+      "url": "https://oreporter.com/economia/dolar-fecha-alta-56806-ibovespa-sobe-28-dezembro",
+      "data": "2026-12-28"
+    },
+    {
+      "titulo": "Cobrança da CBS e do Imposto Seletivo fica para 1º de março; janeiro e fevereiro são teste",
+      "resumo": "Acordo homologado por Toffoli em 21/12 adia para março a cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo. Até 28/02, CBS de 10,4% e IBS de 0,1% são só informativos na nota; o Plenário do STF ainda analisará.",
+      "custos": "Use janeiro e fevereiro para testar notas e sistemas e recalcular preços e caixa antes da troca de PIS/Cofins pela CBS em março.",
+      "fonte": "Crusoé",
+      "url": "https://crusoe.com.br/economia/reforma-tributaria-2027-calendario/",
+      "data": "2026-12-28"
+    },
+    {
+      "titulo": "Orçamentos de 2027: União prevê 50,7 mil vagas, e Ceará reserva R$ 394 mi para pessoal",
+      "resumo": "Tabela do O Povo mostra 50.722 vagas e R$ 4,42 bilhões na União. No Ceará, o total é de R$ 397,8 milhões, com R$ 393,8 milhões em reforço de pessoal; em Fortaleza, R$ 160,5 milhões.",
+      "custos": "Concursos, planos de cargos e acordos viram custo fixo recorrente; no orçamento de 2027 de uma empresa pública, projete o efeito na folha.",
+      "fonte": "O Povo",
+      "url": "https://mais.opovo.com.br/jornal/economia/2026/12/28/confira-o-que-esta-previsto-nos-orcamentos-de-2027.html",
+      "data": "2026-12-28"
+    }
+  ]
+}

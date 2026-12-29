@@ -1,46 +1,38 @@
 {
-  "data": "2026-12-28",
-  "gerado": "2026-12-28T08:56:57Z",
+  "data": "2026-12-29",
+  "gerado": "2026-12-29T08:53:19Z",
   "itens": [
     {
-      "titulo": "Prévia fecha 2026 com inflação de 5,08%, acima do teto, e Focus vê Selic a 12,75% em 2027",
-      "resumo": "O IPCA-15 de dezembro subiu 0,67% e fechou 2026 em 5,08%, acima do teto de 4,5% da meta. No Focus de 21/12, a projeção de IPCA para 2027 subiu para 5,38% e a de Selic no fim de 2027 caiu para 12,75%.",
-      "custos": "Inflação acima do teto e Selic alta por mais tempo encarecem contratos indexados e financiamentos; atualize as premissas de custo de 2027.",
-      "fonte": "Marcas e Mercados",
-      "url": "https://marcasemercados.com.br/inflacao-2026-acima-teto-juros-2027/",
-      "data": "2026-12-27"
+      "titulo": "Último Focus de 2026 eleva IPCA do ano a 5,21% e mantém Selic de 12,75% para 2027",
+      "resumo": "No boletim de 28/12, a mediana do IPCA de 2026 subiu de 5,20% para 5,21%, e a do PIB caiu de 1,69% para 1,67%. Para 2027, ficaram estáveis: IPCA de 5,38%, Selic de 12,75% e dólar a R$ 5,55.",
+      "custos": "Use as medianas do Focus (IPCA, Selic e câmbio) como premissas do orçamento de custos de 2027 e dos reajustes de contratos.",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-de-inflacao-e-reduz-de-crescimento-economico",
+      "data": "2026-12-28"
     },
     {
-      "titulo": "PTAX de venda fica em R$ 5,6779 em 24/12, alta de 0,37% sobre o dia útil anterior",
-      "resumo": "Segundo o Banco Central, a PTAX de venda de 24 de dezembro ficou em R$ 5,6779, ante R$ 5,6568 em 23/12. A PTAX é taxa de referência, não cotação em tempo real, e não houve pregão no domingo (27).",
-      "custos": "A PTAX é a referência usual para converter contratos e compras em dólar; registre-a ao apurar o custo de equipamentos importados no fechamento do ano.",
-      "fonte": "Boca Notícias",
-      "url": "https://boca.com.br/economia/dolar/cotacao-dolar-ptax-fechamento-dezembro-2026",
-      "data": "2026-12-27"
+      "titulo": "Dólar sobe 0,56% e fecha a R$ 5,68 após ataques dos EUA a Cuba",
+      "resumo": "Na segunda (28), o dólar à vista fechou a R$ 5,6806, alta de 0,56%, com busca por ativos seguros após ataques dos EUA a instalações em Cuba. O Ibovespa ficou estável, em 166.996 pontos.",
+      "custos": "Choques externos mexem no câmbio de um dia para outro; compras de bombas e equipamentos importados pedem cotação atualizada e margem de risco.",
+      "fonte": "O Repórter",
+      "url": "https://oreporter.com/economia/dolar-fecha-alta-56806-ibovespa-sobe-28-dezembro",
+      "data": "2026-12-28"
     },
     {
-      "titulo": "Ipea: escala 5x2 e jornada de 40 horas podem tornar o emprego formal mais atrativo",
-      "resumo": "Estudo do Ipea com a PNAD Contínua de 2012 a 2025 indica que a redução da jornada pode favorecer a formalização. A EC 141/2026 baixou o limite semanal de 44 para 42 horas em 16/12/2026; em dezembro de 2027, chega a 40 horas.",
-      "custos": "Menos horas por empregado elevam o custo da hora trabalhada; recalcule folha, horas extras e escalas de operação de barragens e adutoras para 2027.",
-      "fonte": "O Povo (com Agência Gov)",
-      "url": "https://www.opovo.com.br/noticias/economia/2026/12/27/escala-5x2-novo-regime-pode-ampliar-atratividade-do-emprego-formal-diz-ipea.html",
-      "data": "2026-12-27"
+      "titulo": "Cobrança da CBS e do Imposto Seletivo fica para 1º de março; janeiro e fevereiro são teste",
+      "resumo": "Acordo homologado por Toffoli em 21/12 adia para março a cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo. Até 28/02, CBS de 10,4% e IBS de 0,1% são só informativos na nota; o Plenário do STF ainda analisará.",
+      "custos": "Use janeiro e fevereiro para testar notas e sistemas e recalcular preços e caixa antes da troca de PIS/Cofins pela CBS em março.",
+      "fonte": "Crusoé",
+      "url": "https://crusoe.com.br/economia/reforma-tributaria-2027-calendario/",
+      "data": "2026-12-28"
     },
     {
-      "titulo": "Bahia soma R$ 6,5 bilhões em obras de água e esgoto entre 2023 e 2026, diz governo",
-      "resumo": "Segundo o governo baiano, foram R$ 4,3 bilhões em abastecimento de água e R$ 2,2 bilhões em esgotamento sanitário, com 405 mil novas ligações de água. Na zona rural, 2.082 poços receberam R$ 187 milhões.",
-      "custos": "Valores por ligação e por poço servem de referência de custo unitário para comparar projetos de abastecimento no semiárido, como poços e adutoras.",
-      "fonte": "Jornal da Mídia",
-      "url": "https://www.jornaldamidia.com.br/2026/12/26/bahia-investe-r65-bilhoes-em-agua-e-saneamento-em-quatro-anos/",
-      "data": "2026-12-26"
-    },
-    {
-      "titulo": "AGU: 43% das empresas fora do Simples ainda não destacavam a CBS em todas as notas",
-      "resumo": "Artigo de opinião no ConJur cita petição da AGU ao STF: até 17/12, 43% das empresas não optantes do Simples não destacavam a CBS em todos os documentos fiscais. Nas optantes, o destaque faltava em 83,8% dos documentos.",
-      "custos": "Adaptar sistemas e notas fiscais à CBS é custo administrativo real; inclua horas de TI e de contabilidade no orçamento de 2027.",
-      "fonte": "Consultor Jurídico (ConJur)",
-      "url": "https://conjur.com.br/2026-dez-27/tardio-mas-bem-vindo-o-acordo-da-reforma-tributaria-como-fato-superveniente-no-supremo/",
-      "data": "2026-12-27"
+      "titulo": "Orçamentos de 2027: União prevê 50,7 mil vagas, e Ceará reserva R$ 394 mi para pessoal",
+      "resumo": "Tabela do O Povo mostra 50.722 vagas e R$ 4,42 bilhões na União. No Ceará, o total é de R$ 397,8 milhões, com R$ 393,8 milhões em reforço de pessoal; em Fortaleza, R$ 160,5 milhões.",
+      "custos": "Concursos, planos de cargos e acordos viram custo fixo recorrente; no orçamento de 2027 de uma empresa pública, projete o efeito na folha.",
+      "fonte": "O Povo",
+      "url": "https://mais.opovo.com.br/jornal/economia/2026/12/28/confira-o-que-esta-previsto-nos-orcamentos-de-2027.html",
+      "data": "2026-12-28"
     }
   ]
 }
