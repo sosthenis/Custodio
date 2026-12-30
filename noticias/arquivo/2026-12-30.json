@@ -1,0 +1,46 @@
+{
+  "data": "2026-12-30",
+  "gerado": "2026-12-30T08:51:50Z",
+  "itens": [
+    {
+      "titulo": "IGP-M desacelera a 0,43% em dezembro e encerra 2026 com alta de 6,73%",
+      "resumo": "O índice da FGV passou de 1,24% em novembro para 0,43% em dezembro e acumulou 6,73% em 2026, depois de cair 1,05% em 2025. A queda das matérias-primas brutas explicou a desaceleração; os preços ao produtor (IPA) subiram 7,23% no ano.",
+      "custos": "Contratos de locação e serviços corrigidos pelo IGP-M com aniversário em janeiro terão reajuste de 6,73%; inclua isso no orçamento de 2027.",
+      "fonte": "O Repórter",
+      "url": "https://oreporter.com/economia/igpm-fecha-2026-alta-673-alugueis-2027",
+      "data": "2026-12-29"
+    },
+    {
+      "titulo": "Dólar fecha estável a R$ 5,68 e acumula alta de 3,46% em 2026",
+      "resumo": "No penúltimo pregão do ano, o dólar à vista fechou a R$ 5,6784, recuo de 0,01%, e acumula alta de 1,98% em dezembro. O Ibovespa subiu 0,74%, a 168.225 pontos, com desemprego de 5%, o menor da série do IBGE, no radar.",
+      "custos": "Com o dólar 3,46% mais caro no ano, peças e equipamentos importados encarecem; use câmbio atualizado nas estimativas das compras de 2027.",
+      "fonte": "Campo Grande News",
+      "url": "https://www.campograndenews.com.br/economia/dolar-fecha-perto-da-estabilidade-a-r-5-68-no-penultimo-pregao-do-ano",
+      "data": "2026-12-29"
+    },
+    {
+      "titulo": "Governo Central reduz déficit de novembro em 55%, para R$ 9,1 bilhões",
+      "resumo": "Tesouro, Banco Central e Previdência tiveram déficit primário de R$ 9,1 bilhões em novembro, ante R$ 20,1 bilhões um ano antes e abaixo dos R$ 11,9 bilhões previstos no Prisma Fiscal. De janeiro a novembro, o déficit soma R$ 47 bilhões.",
+      "custos": "Receita crescendo acima da despesa reduz o risco de cortes em transferências para obras hídricas; acompanhe o fechamento do ano antes de fixar o orçamento.",
+      "fonte": "Agora Litoral",
+      "url": "https://agoralitoral.com.br/2026/12/29/deficit-do-governo-central-cai-55-em-novembro/",
+      "data": "2026-12-29"
+    },
+    {
+      "titulo": "Corsan reajusta água e esgoto em 4,63% em 1º de janeiro, com tabelas sem tributos",
+      "resumo": "Aprovado pelas agências Agergs, Agesan, Ager e Agerst, o reajuste vale na maior parte dos municípios gaúchos atendidos; Erechim terá 6,8%. Por causa da reforma tributária, as novas tabelas trazem valores líquidos de tributos.",
+      "custos": "O reajuste regulado repõe custos do serviço, e a tabela sem tributos separa tarifa de imposto: boa referência ao revisar a tarifa da água bruta.",
+      "fonte": "O Timoneiro",
+      "url": "https://jornaltimoneiro.com.br/index.php/2026/12/29/corsan-anuncia-reajuste-tarifario-agua-esgoto-2027/",
+      "data": "2026-12-29"
+    },
+    {
+      "titulo": "CBS terá alíquota padrão de 10,4% em 2027, mas média efetiva deve ficar perto de 7,1%",
+      "resumo": "A CBS, que substitui PIS e Cofins, terá cobrança padrão de 10,4% a partir de março; o relator Eduardo Braga estima média efetiva de 7,1% por causa das reduções. Famílias de baixa renda terão devolução integral da CBS paga em luz, água e esgoto.",
+      "custos": "Simule desde já o efeito da troca de PIS/Cofins pela CBS no preço da água bruta, nos créditos sobre insumos e no fluxo de caixa.",
+      "fonte": "Agência Senado",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/29/como-a-cbs-vai-impactar-o-cidadao-em-2027",
+      "data": "2026-12-29"
+    }
+  ]
+}
