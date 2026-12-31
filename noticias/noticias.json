@@ -1,46 +1,54 @@
 {
-  "data": "2026-12-30",
-  "gerado": "2026-12-30T08:51:50Z",
+  "data": "2026-12-31",
+  "gerado": "2026-12-31T08:52:50Z",
   "itens": [
     {
-      "titulo": "IGP-M desacelera a 0,43% em dezembro e encerra 2026 com alta de 6,73%",
-      "resumo": "O índice da FGV passou de 1,24% em novembro para 0,43% em dezembro e acumulou 6,73% em 2026, depois de cair 1,05% em 2025. A queda das matérias-primas brutas explicou a desaceleração; os preços ao produtor (IPA) subiram 7,23% no ano.",
-      "custos": "Contratos de locação e serviços corrigidos pelo IGP-M com aniversário em janeiro terão reajuste de 6,73%; inclua isso no orçamento de 2027.",
-      "fonte": "O Repórter",
-      "url": "https://oreporter.com/economia/igpm-fecha-2026-alta-673-alugueis-2027",
+      "titulo": "Alimentos sobem 8,69% em 2026 e superam a inflação média das famílias, diz FGV",
+      "resumo": "Segundo a FGV, a alimentação acumulou alta de 8,69% em 2026, acima dos 4,89% do IPC da fundação. No varejo, a reportagem destaca as altas de tomate, cebola e batata.",
+      "custos": "Alta acima da média afeta vale-alimentação e contratos terceirizados com fornecimento de refeições; use índices específicos ao projetar esses gastos em 2027.",
+      "fonte": "Economic News Brasil",
+      "url": "https://economicnewsbrasil.com.br/2026/12/29/inflacao-dos-alimentos-em-2026/",
       "data": "2026-12-29"
     },
     {
-      "titulo": "Dólar fecha estável a R$ 5,68 e acumula alta de 3,46% em 2026",
-      "resumo": "No penúltimo pregão do ano, o dólar à vista fechou a R$ 5,6784, recuo de 0,01%, e acumula alta de 1,98% em dezembro. O Ibovespa subiu 0,74%, a 168.225 pontos, com desemprego de 5%, o menor da série do IBGE, no radar.",
-      "custos": "Com o dólar 3,46% mais caro no ano, peças e equipamentos importados encarecem; use câmbio atualizado nas estimativas das compras de 2027.",
-      "fonte": "Campo Grande News",
-      "url": "https://www.campograndenews.com.br/economia/dolar-fecha-perto-da-estabilidade-a-r-5-68-no-penultimo-pregao-do-ano",
-      "data": "2026-12-29"
+      "titulo": "DI para 2028 recua no último pregão e fecha 2026 a 13,365%, alta de 19 pontos no ano",
+      "resumo": "O contrato de juros futuros para janeiro de 2028 terminou o ano a 13,365%, ante 13,419% na véspera, e acumulou alta de 19 pontos-base em 2026. Pesaram o Caged de novembro, mais fraco que o previsto, e a ata do Fed.",
+      "custos": "Com juros longos acima de 13%, o custo de capital segue alto; reavalie a taxa de desconto usada na análise de investimentos hídricos.",
+      "fonte": "SpaceMoney",
+      "url": "https://www.spacemoney.com.br/investimentos/renda-fixa/juros-futuros-fecham-2026-em-leve-baixa",
+      "data": "2026-12-30"
     },
     {
-      "titulo": "Governo Central reduz déficit de novembro em 55%, para R$ 9,1 bilhões",
-      "resumo": "Tesouro, Banco Central e Previdência tiveram déficit primário de R$ 9,1 bilhões em novembro, ante R$ 20,1 bilhões um ano antes e abaixo dos R$ 11,9 bilhões previstos no Prisma Fiscal. De janeiro a novembro, o déficit soma R$ 47 bilhões.",
-      "custos": "Receita crescendo acima da despesa reduz o risco de cortes em transferências para obras hídricas; acompanhe o fechamento do ano antes de fixar o orçamento.",
-      "fonte": "Agora Litoral",
-      "url": "https://agoralitoral.com.br/2026/12/29/deficit-do-governo-central-cai-55-em-novembro/",
-      "data": "2026-12-29"
+      "titulo": "Dólar sobe 0,92% no último pregão e fecha 2026 a R$ 5,73, com alta de 4,39% no ano",
+      "resumo": "A moeda americana encerrou o pregão de 30 de dezembro a R$ 5,7300, com ganho de 2,91% no mês e de 4,39% em 2026. Liquidez reduzida de fim de ano, a ata do Fed e o Caged abaixo do esperado pesaram.",
+      "custos": "Com o real mais fraco no ano, revise orçamentos de bombas, tubos e produtos químicos com componente importado antes das licitações de 2027.",
+      "fonte": "Money Times",
+      "url": "https://www.moneytimes.com.br/dolar-fecha-ultimo-pregao-do-ano-em-alta-de-093-e-acumula-ganhos-de-439-em-2026-davs/",
+      "data": "2026-12-30"
     },
     {
-      "titulo": "Corsan reajusta água e esgoto em 4,63% em 1º de janeiro, com tabelas sem tributos",
-      "resumo": "Aprovado pelas agências Agergs, Agesan, Ager e Agerst, o reajuste vale na maior parte dos municípios gaúchos atendidos; Erechim terá 6,8%. Por causa da reforma tributária, as novas tabelas trazem valores líquidos de tributos.",
-      "custos": "O reajuste regulado repõe custos do serviço, e a tabela sem tributos separa tarifa de imposto: boa referência ao revisar a tarifa da água bruta.",
-      "fonte": "O Timoneiro",
-      "url": "https://jornaltimoneiro.com.br/index.php/2026/12/29/corsan-anuncia-reajuste-tarifario-agua-esgoto-2027/",
-      "data": "2026-12-29"
+      "titulo": "Aneel retifica homologações tarifárias para acompanhar adiamento da reforma para março",
+      "resumo": "A Aneel corrigiu uma série de atos de homologação de tarifas para ajustá-los ao adiamento da reforma tributária para março. As retificações, publicadas no Diário Oficial, alteram datas de vigência de regras de distribuidoras, transmissoras e hidrelétricas em regime de cotas.",
+      "custos": "Bombeamento de água bruta depende da energia: confira na fatura como os tributos aparecem em janeiro e fevereiro e a partir de março.",
+      "fonte": "CanalEnergia",
+      "url": "https://www.canalenergia.com.br/noticias/53363798/aneel-retifica-homologacao-de-tarifas-com-o-adiamento-da-reforma",
+      "data": "2026-12-30"
     },
     {
-      "titulo": "CBS terá alíquota padrão de 10,4% em 2027, mas média efetiva deve ficar perto de 7,1%",
-      "resumo": "A CBS, que substitui PIS e Cofins, terá cobrança padrão de 10,4% a partir de março; o relator Eduardo Braga estima média efetiva de 7,1% por causa das reduções. Famílias de baixa renda terão devolução integral da CBS paga em luz, água e esgoto.",
-      "custos": "Simule desde já o efeito da troca de PIS/Cofins pela CBS no preço da água bruta, nos créditos sobre insumos e no fluxo de caixa.",
-      "fonte": "Agência Senado",
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/29/como-a-cbs-vai-impactar-o-cidadao-em-2027",
-      "data": "2026-12-29"
+      "titulo": "Dívida pública federal sobe 1,82% em novembro e chega a R$ 9,67 trilhões",
+      "resumo": "Segundo o Tesouro, o estoque cresceu R$ 173,2 bilhões sobre outubro, com emissões de títulos e juros incorporados, e acumula alta de 12,03% no ano. O Plano Anual de Financiamento prevê fechar 2026 entre R$ 9,7 e R$ 10,3 trilhões.",
+      "custos": "Dívida crescendo com juros pressiona o orçamento da União e pode limitar transferências para obras hídricas; trate esse risco no planejamento de 2027.",
+      "fonte": "Agência Brasil (via O Povo)",
+      "url": "https://www.opovo.com.br/noticias/economia/2026/12/30/divida-publica-federal-sobre-182-em-novembro-e-vai-a-rs-967-tri.html",
+      "data": "2026-12-30"
+    },
+    {
+      "titulo": "Sanepar prevê investir R$ 13,8 bilhões em água e esgoto no Paraná entre 2027 e 2031",
+      "resumo": "Balanço da companhia aponta R$ 2,6 bilhões investidos em 2026 e coleta de esgoto em 83,7%, com meta de 90%. As tarifas Social e Água Solidária atendem 664 mil famílias de baixa renda, com descontos de até 70%.",
+      "custos": "Planos plurianuais de investimento exigem projetar depreciação, custo de capital e efeito dos subsídios tarifários; bom caso para comparar com a COGERH.",
+      "fonte": "Diário do Sudoeste",
+      "url": "https://diariodosudoeste.com.br/sanepar-preve-investir-r-138-bilhoes-ate-2031-no-parana",
+      "data": "2026-12-30"
     }
   ]
 }

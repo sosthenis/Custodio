@@ -1,0 +1,54 @@
+{
+  "data": "2026-12-31",
+  "gerado": "2026-12-31T08:52:50Z",
+  "itens": [
+    {
+      "titulo": "Alimentos sobem 8,69% em 2026 e superam a inflação média das famílias, diz FGV",
+      "resumo": "Segundo a FGV, a alimentação acumulou alta de 8,69% em 2026, acima dos 4,89% do IPC da fundação. No varejo, a reportagem destaca as altas de tomate, cebola e batata.",
+      "custos": "Alta acima da média afeta vale-alimentação e contratos terceirizados com fornecimento de refeições; use índices específicos ao projetar esses gastos em 2027.",
+      "fonte": "Economic News Brasil",
+      "url": "https://economicnewsbrasil.com.br/2026/12/29/inflacao-dos-alimentos-em-2026/",
+      "data": "2026-12-29"
+    },
+    {
+      "titulo": "DI para 2028 recua no último pregão e fecha 2026 a 13,365%, alta de 19 pontos no ano",
+      "resumo": "O contrato de juros futuros para janeiro de 2028 terminou o ano a 13,365%, ante 13,419% na véspera, e acumulou alta de 19 pontos-base em 2026. Pesaram o Caged de novembro, mais fraco que o previsto, e a ata do Fed.",
+      "custos": "Com juros longos acima de 13%, o custo de capital segue alto; reavalie a taxa de desconto usada na análise de investimentos hídricos.",
+      "fonte": "SpaceMoney",
+      "url": "https://www.spacemoney.com.br/investimentos/renda-fixa/juros-futuros-fecham-2026-em-leve-baixa",
+      "data": "2026-12-30"
+    },
+    {
+      "titulo": "Dólar sobe 0,92% no último pregão e fecha 2026 a R$ 5,73, com alta de 4,39% no ano",
+      "resumo": "A moeda americana encerrou o pregão de 30 de dezembro a R$ 5,7300, com ganho de 2,91% no mês e de 4,39% em 2026. Liquidez reduzida de fim de ano, a ata do Fed e o Caged abaixo do esperado pesaram.",
+      "custos": "Com o real mais fraco no ano, revise orçamentos de bombas, tubos e produtos químicos com componente importado antes das licitações de 2027.",
+      "fonte": "Money Times",
+      "url": "https://www.moneytimes.com.br/dolar-fecha-ultimo-pregao-do-ano-em-alta-de-093-e-acumula-ganhos-de-439-em-2026-davs/",
+      "data": "2026-12-30"
+    },
+    {
+      "titulo": "Aneel retifica homologações tarifárias para acompanhar adiamento da reforma para março",
+      "resumo": "A Aneel corrigiu uma série de atos de homologação de tarifas para ajustá-los ao adiamento da reforma tributária para março. As retificações, publicadas no Diário Oficial, alteram datas de vigência de regras de distribuidoras, transmissoras e hidrelétricas em regime de cotas.",
+      "custos": "Bombeamento de água bruta depende da energia: confira na fatura como os tributos aparecem em janeiro e fevereiro e a partir de março.",
+      "fonte": "CanalEnergia",
+      "url": "https://www.canalenergia.com.br/noticias/53363798/aneel-retifica-homologacao-de-tarifas-com-o-adiamento-da-reforma",
+      "data": "2026-12-30"
+    },
+    {
+      "titulo": "Dívida pública federal sobe 1,82% em novembro e chega a R$ 9,67 trilhões",
+      "resumo": "Segundo o Tesouro, o estoque cresceu R$ 173,2 bilhões sobre outubro, com emissões de títulos e juros incorporados, e acumula alta de 12,03% no ano. O Plano Anual de Financiamento prevê fechar 2026 entre R$ 9,7 e R$ 10,3 trilhões.",
+      "custos": "Dívida crescendo com juros pressiona o orçamento da União e pode limitar transferências para obras hídricas; trate esse risco no planejamento de 2027.",
+      "fonte": "Agência Brasil (via O Povo)",
+      "url": "https://www.opovo.com.br/noticias/economia/2026/12/30/divida-publica-federal-sobre-182-em-novembro-e-vai-a-rs-967-tri.html",
+      "data": "2026-12-30"
+    },
+    {
+      "titulo": "Sanepar prevê investir R$ 13,8 bilhões em água e esgoto no Paraná entre 2027 e 2031",
+      "resumo": "Balanço da companhia aponta R$ 2,6 bilhões investidos em 2026 e coleta de esgoto em 83,7%, com meta de 90%. As tarifas Social e Água Solidária atendem 664 mil famílias de baixa renda, com descontos de até 70%.",
+      "custos": "Planos plurianuais de investimento exigem projetar depreciação, custo de capital e efeito dos subsídios tarifários; bom caso para comparar com a COGERH.",
+      "fonte": "Diário do Sudoeste",
+      "url": "https://diariodosudoeste.com.br/sanepar-preve-investir-r-138-bilhoes-ate-2031-no-parana",
+      "data": "2026-12-30"
+    }
+  ]
+}
