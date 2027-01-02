@@ -1,46 +1,46 @@
 {
-  "data": "2027-01-01",
-  "gerado": "2027-01-01T08:52:59Z",
+  "data": "2027-01-02",
+  "gerado": "2027-01-02T08:54:17Z",
   "itens": [
     {
-      "titulo": "Governo prorroga desconto na gasolina até 31 de janeiro, mas reduz abatimento para R$ 0,79",
-      "resumo": "Decreto estende até 31 de janeiro a desoneração federal da gasolina, mas reduz o abatimento de R$ 0,89 para R$ 0,79 por litro, com impacto fiscal estimado de R$ 1,78 bilhão. A subvenção ao diesel, de R$ 2,12 por litro, foi renovada por 30 dias.",
-      "custos": "Veículos de operação e manutenção de adutoras usam gasolina e diesel: revise a previsão desse gasto para o primeiro trimestre de 2027.",
-      "fonte": "Mercado&Consumo (com Agência Brasil)",
-      "url": "https://mercadoeconsumo.com.br/31/12/2026/noticias/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-com-novo-valor/",
+      "titulo": "Pacote fiscal entra em vigor com corte maior de benefícios tributários e freio nos gastos",
+      "resumo": "Três normas aprovadas no fim de 2026 elevam a 20% o corte linear de benefícios fiscais e baixam de 2,5% para 2% o crescimento real das despesas se a meta primária ficar ameaçada. O governo estima economia de até R$ 56 bilhões em 2027.",
+      "custos": "Regras fiscais mais duras na União podem reduzir transferências e convênios; empresas públicas estaduais devem revisar projetos que dependem de verbas federais.",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-veja-mudancas-que-comecam-valer-nesta-sexta-feira",
+      "data": "2027-01-01"
+    },
+    {
+      "titulo": "Salário mínimo de R$ 1.743 vale desde 1º de janeiro, mas chega à folha só em fevereiro",
+      "resumo": "O piso subiu 7,53%, ou R$ 122, e o dia trabalhado passa a valer R$ 58,10. Como o pagamento de janeiro se refere a dezembro, o novo valor aparece em fevereiro; benefícios do INSS, BPC e abono também sobem.",
+      "custos": "O novo piso pressiona contratos terceirizados de mão de obra: atualize o custo-hora no orçamento de 2027 e preveja pedidos de repactuação.",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta",
+      "data": "2027-01-01"
+    },
+    {
+      "titulo": "ONS vai implantar em 2027 mecanismo automático para cortar geração em excesso",
+      "resumo": "O Esquema Regional de Alívio de Geração será implantado em duas etapas por 15 distribuidoras, que devem enviar seus planos até 15 de janeiro; a conclusão está prevista para 31 de março. A geração distribuída já passa de 56 GW.",
+      "custos": "Sobra de energia e cortes de geração são riscos para projetos de geração própria; inclua-os na análise do custo de energia do bombeamento.",
+      "fonte": "O Povo (Agência Brasil)",
+      "url": "https://www.opovo.com.br/noticias/economia/2026/12/31/ons-prepara-novas-medidas-para-controlar-excedente-de-energia.html",
       "data": "2026-12-31"
     },
     {
-      "titulo": "Reforma tributária: CBS e IBS só aparecem nas notas em janeiro; cobrança começa em março",
-      "resumo": "Pelo acordo homologado no STF, a cobrança de CBS, IBS e Imposto Seletivo começa em 1º de março de 2027. Até fevereiro, PIS, Cofins e IPI seguem as regras atuais, e as notas destacam CBS de 10,4% e IBS de 0,1% apenas como teste.",
-      "custos": "Janeiro e fevereiro ainda seguem PIS/Cofins: mantenha dois cenários de custo tributário nos contratos e prepare o controle de créditos da CBS.",
-      "fonte": "Jornal Contábil",
-      "url": "https://jornalcontabil.com.br/noticia/reforma-tributaria-veja-o-que-muda-em-janeiro-e-em-marco-de-2027/amp/",
-      "data": "2026-12-30"
+      "titulo": "CMN reduz juros do Minha Casa, Minha Vida para parte das famílias da Faixa 3",
+      "resumo": "Em reunião extraordinária no dia 30, o CMN baixou de 8,16% para 7,50% ao ano a taxa de não cotistas do FGTS com renda de R$ 5.000,01 a R$ 7.600, e de 7,66% para 7% a de cotistas, em financiamentos do Fundo Social.",
+      "custos": "Juro subsidiado altera o custo de capital de um projeto; em decisões de investimento, compare a taxa contratada com o custo de oportunidade.",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-reduz-juros-para-parte-de-familias-do-minha-casa-minha-vida",
+      "data": "2026-12-31"
     },
     {
-      "titulo": "Ptax fecha 2026 a R$ 5,6768, com alta de 2,28% em dezembro e de 3,17% no ano",
-      "resumo": "A Ptax de 30 de dezembro ficou em R$ 5,6768, queda de 0,05% no dia, e acumulou altas de 2,28% no mês e de 3,17% em 2026. Sem negócios na B3 em 31 de dezembro, a taxa será repetida.",
-      "custos": "A Ptax de fim de ano serve para converter saldos em moeda estrangeira no balanço; use-a ao atualizar contratos e dívidas indexados ao dólar.",
-      "fonte": "O Povo (Agência Estado)",
-      "url": "https://www.opovo.com.br/noticias/economia/2026/12/30/ptax-fecha-a-rs-56768-com-queda-de-005-no-dia-mas-sobe-228-em-dezembro-e-317-em-2026.html",
-      "data": "2026-12-30"
-    },
-    {
-      "titulo": "Setor público consolidado tem déficit primário de R$ 12,407 bilhões em novembro, diz BC",
-      "resumo": "O resultado veio após superávit de R$ 49,057 bilhões em outubro. O Governo Central teve déficit de R$ 10,162 bilhões e as estatais, de R$ 2,393 bilhões; estados e municípios somaram superávit de R$ 148 milhões.",
-      "custos": "O resultado fiscal inclui estatais: em empresas públicas como a COGERH, custos controlados reduzem a dependência de aportes do Tesouro estadual.",
-      "fonte": "InfoMoney (Estadão Conteúdo)",
-      "url": "https://infomoney.com.br/economia/setor-publico-tem-deficit-primario-de-r-12407-bi-em-novembro-revela-bc",
-      "data": "2026-12-30"
-    },
-    {
-      "titulo": "Sanesul prevê R$ 230,1 milhões investidos em 2026 e planeja R$ 375,3 milhões para 2027",
-      "resumo": "A companhia de saneamento de Mato Grosso do Sul elevou a cobertura de esgoto de 63,56% para 82,91% entre janeiro de 2023 e dezembro de 2026. Para 2027 a 2030, prevê R$ 1,3 bilhão, 84% com recursos próprios.",
-      "custos": "Investir com 84% de recursos próprios exige geração de caixa e tarifas que cubram custos; compare esse modelo de financiamento com o da COGERH.",
-      "fonte": "Enfoque MS",
-      "url": "https://www.enfoquems.com.br/com-ampliacao-na-cobertura-de-agua-e-esgoto-sanesul-investe-r-230-milhoes-em-2026/",
-      "data": "2026-12-30"
+      "titulo": "Quadra chuvosa no Ceará vai de fevereiro a maio, com El Niño forte no radar",
+      "resumo": "Meteorologista ouvido pelo jornal aponta 1º de fevereiro como referência para o início da quadra, com mais chuva em março e abril. A Funceme indicou que o El Niño pode seguir forte no 1º trimestre, com calor e estiagens mais longas.",
+      "custos": "Chuva abaixo da média tende a elevar custos de bombeamento e transferência de água: mantenha cenários de custo operacional para seca prolongada.",
+      "fonte": "O Povo",
+      "url": "https://www.opovo.com.br/noticias/ceara/2026/12/31/quando-comeca-o-inverno-no-ceara-veja-periodo-da-quadra-chuvosa-em-2027.html",
+      "data": "2026-12-31"
     }
   ]
 }

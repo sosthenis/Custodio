@@ -1,0 +1,46 @@
+{
+  "data": "2027-01-02",
+  "gerado": "2027-01-02T08:54:17Z",
+  "itens": [
+    {
+      "titulo": "Pacote fiscal entra em vigor com corte maior de benefícios tributários e freio nos gastos",
+      "resumo": "Três normas aprovadas no fim de 2026 elevam a 20% o corte linear de benefícios fiscais e baixam de 2,5% para 2% o crescimento real das despesas se a meta primária ficar ameaçada. O governo estima economia de até R$ 56 bilhões em 2027.",
+      "custos": "Regras fiscais mais duras na União podem reduzir transferências e convênios; empresas públicas estaduais devem revisar projetos que dependem de verbas federais.",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-veja-mudancas-que-comecam-valer-nesta-sexta-feira",
+      "data": "2027-01-01"
+    },
+    {
+      "titulo": "Salário mínimo de R$ 1.743 vale desde 1º de janeiro, mas chega à folha só em fevereiro",
+      "resumo": "O piso subiu 7,53%, ou R$ 122, e o dia trabalhado passa a valer R$ 58,10. Como o pagamento de janeiro se refere a dezembro, o novo valor aparece em fevereiro; benefícios do INSS, BPC e abono também sobem.",
+      "custos": "O novo piso pressiona contratos terceirizados de mão de obra: atualize o custo-hora no orçamento de 2027 e preveja pedidos de repactuação.",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta",
+      "data": "2027-01-01"
+    },
+    {
+      "titulo": "ONS vai implantar em 2027 mecanismo automático para cortar geração em excesso",
+      "resumo": "O Esquema Regional de Alívio de Geração será implantado em duas etapas por 15 distribuidoras, que devem enviar seus planos até 15 de janeiro; a conclusão está prevista para 31 de março. A geração distribuída já passa de 56 GW.",
+      "custos": "Sobra de energia e cortes de geração são riscos para projetos de geração própria; inclua-os na análise do custo de energia do bombeamento.",
+      "fonte": "O Povo (Agência Brasil)",
+      "url": "https://www.opovo.com.br/noticias/economia/2026/12/31/ons-prepara-novas-medidas-para-controlar-excedente-de-energia.html",
+      "data": "2026-12-31"
+    },
+    {
+      "titulo": "CMN reduz juros do Minha Casa, Minha Vida para parte das famílias da Faixa 3",
+      "resumo": "Em reunião extraordinária no dia 30, o CMN baixou de 8,16% para 7,50% ao ano a taxa de não cotistas do FGTS com renda de R$ 5.000,01 a R$ 7.600, e de 7,66% para 7% a de cotistas, em financiamentos do Fundo Social.",
+      "custos": "Juro subsidiado altera o custo de capital de um projeto; em decisões de investimento, compare a taxa contratada com o custo de oportunidade.",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-reduz-juros-para-parte-de-familias-do-minha-casa-minha-vida",
+      "data": "2026-12-31"
+    },
+    {
+      "titulo": "Quadra chuvosa no Ceará vai de fevereiro a maio, com El Niño forte no radar",
+      "resumo": "Meteorologista ouvido pelo jornal aponta 1º de fevereiro como referência para o início da quadra, com mais chuva em março e abril. A Funceme indicou que o El Niño pode seguir forte no 1º trimestre, com calor e estiagens mais longas.",
+      "custos": "Chuva abaixo da média tende a elevar custos de bombeamento e transferência de água: mantenha cenários de custo operacional para seca prolongada.",
+      "fonte": "O Povo",
+      "url": "https://www.opovo.com.br/noticias/ceara/2026/12/31/quando-comeca-o-inverno-no-ceara-veja-periodo-da-quadra-chuvosa-em-2027.html",
+      "data": "2026-12-31"
+    }
+  ]
+}
